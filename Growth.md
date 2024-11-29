@@ -33,7 +33,7 @@ L(a) = L_{egg}\ if\ a=0
 $$
 
 $$
-L(a) = L_{egg} + (L_{thres} - L_{egg}) \times \left(\frac{a}{a_{thres}}\right)\ if\ a>0\ \&\ a<a_{thres}
+L(a) = L_{egg} + (L_{thres} - L_{egg}) \times \left(\frac{a}{a_{thres}}\right)\ if\ a>0\ \\&\ a\lt a_{thres}
 $$
 
 $$
@@ -66,11 +66,11 @@ L(a) = L_{egg}\ if\ a=0
 $$
 
 $$
-L(a) = L_{start} \times exp^{K_e \times a}\ if\ a>0\ \& a<a_{exp}
+L(a) = L_{start} \times exp^{K_e \times a}\ if\ a \gt 0\ \\&\ a \lt a_{exp}
 $$
 
 $$
-L(a) = L_{exp} + (L_{gom} - L_{exp}) \frac{a - a_{exp}}{a_{gom} - a_{exp}}\  if\ a>a_{exp}\ \&\ a<a_{gom}
+L(a) = L_{exp} + (L_{gom} - L_{exp}) \frac{a - a_{exp}}{a_{gom} - a_{exp}}\  if\ a \gt a_{exp}\ \\&\ a \lt a_{gom}
 $$
 
 $$
