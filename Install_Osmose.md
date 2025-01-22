@@ -101,7 +101,7 @@ mvn package
 ```
 
 > [!TIP]
-> The Java compilation can also be performed using any Java IDE, such as [NetBeana](https://netbeans.org/downloads/) or [VSCode](https://code.visualstudio.com/)
+> The Java compilation can also be performed using any Java IDE, such as [NetBeans](https://netbeans.org/downloads/) or [VSCode](https://code.visualstudio.com/)
 
 
 This step will generate the ``osmose-X.Y.Z-jar-with-dependencies.jar`` executable and put it into the `inst` folder, which will be used in the R package
