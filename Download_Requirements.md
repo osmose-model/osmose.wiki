@@ -18,13 +18,12 @@ We strongly recommend the OpenJDK suite, available from <https://jdk.java.net/> 
 -   Extract the files to a dedicated folder.
 -   Set the `JAVA_HOME` environment variable to the location of the Java folder.
 
-<div class='alert alert-info'>
-To find out how to set environment variables in Windows, click <a href=https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html#GUID-DD6F9982-60D5-48F6-8270-A27EC53807D0>here</a>). For Linux/Mac Os users, click <a href=https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-set-environment-variables-in-linux/>here</a>
-</div>
+>[!TIP]
+> To find out how to set environment variables in Windows, click <a href=https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html#GUID-DD6F9982-60D5-48F6-8270-A27EC53807D0>here</a>. For Linux/Mac Os users, click <a href=https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-set-environment-variables-in-linux/>here</a>
 
-<div class='alert alert-info'>
-The OpenJDK version must be at least 8
-</div>
+> [!WARNING]
+> The OpenJDK version must be at least 8
+
 
 ## Installing NetCDF library
 
@@ -50,9 +49,8 @@ sudo apt install netcdf4
 
 Download and install the NetCDF library from the [Unidata website](https://www.unidata.ucar.edu/software/netcdf/docs/winbin.html). Select the `netCDFX.Y.Z-NC4-DAP-64.exe` install.
 
-<div class='alert alert-info'>
-Ensure that the NetCDF binaries are added to the PATH environment variable.
-</div>
+> [!WARNING]
+> Ensure that the NetCDF binaries are added to the PATH environment variable.
 
 ## Download R
 
@@ -62,9 +60,8 @@ Download instructions for R are available for [Windows](https://cran.r-project.o
 
 It is also recommended that you install the RStudio GUI (<https://rstudio.com/>).
 
-<div class='alert alert-info'>
-If you do not intend to use the R package, you can skip this part.
-</div>
+> [!NOTE]
+> If you do not intend to use the R package, you can skip this part.
 
 ## Installing R libraries
 
