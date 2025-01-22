@@ -91,7 +91,7 @@ git clone https://github.com/osmose-model/osmose.git
 ```
 
 > [!TIP]
-> It is strongly recommended that your Git installation was built with Large File Storage (LFS) support. This is the case on Windows, not on Linux or Mac Os X. Visit [LFS website](https://git-lfs.com/) for more informations
+> It is strongly recommended that your Git installation is built with Large File Storage (LFS) support. This is the case on Windows, not on Linux or Mac Os X. Visit [LFS website](https://git-lfs.com/) for more information
 
 
 When the code has been downloaded, go into the `osmose` folder and compile the Java code as follows:
