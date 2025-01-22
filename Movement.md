@@ -22,14 +22,15 @@ can live is initialized:
 - Else, one cell is first randomly picked up in the whole domain, and the domain is extended from neighbours to neighbours until the number of cells reaches `ncell` (cf. @fig-random-dis)
 
 ![Initialization process of species domain when random distribution is used with a limited number of cells.
-Black squares indicate land cells, colors and numbers indicate the iteration step when the cell is included in the domain.](submodel/_static/random_drift.png)
+Black squares indicate land cells, colors and numbers indicate the iteration step when the cell is included in the domain.](https://github.com/user-attachments/assets/f5f0b422-bce9-4171-863d-c9b01166482b)
 
 Then, at each time-step, schools are moved following a random walk method within this domain, with the range defined in the parameters.
 Unlocated schools are randomly put in one of the cell of the defined domain.
 
 ### Map definition
 
-Another way to define species distribution is to use distribution maps, which can generally be obtained from niche modelling.
+Another way to define 
+species distribution is to use distribution maps, which can generally be obtained from niche modelling.
 
 A single map distribution can be defined either using CSV (@tbl-csvmap-mov) or NetCDF (@tbl-ncmap-mov) files
 
