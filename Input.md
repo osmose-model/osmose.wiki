@@ -167,6 +167,8 @@ If the number of values is less than the total number of simulation time steps, 
 
 Secondly, the modelled system is driven by prey fields which are not explicitly represented as focus species in OSMOSE. For example, biomass fields of phytoplankton and zooplankton varying in space and time are typical input to OSMOSE. In the different OSMOSE applications, these prey fields were usually produced from coupled hydrodynamic and biogeochemical (BGC) models such as ROMS-NPZD<sup>[1](#myfootnote1)</sup>, ROMS-PISCES<sup>[2](#myfootnote2)</sup>, NEMOMed-ECO3M <sup>[1](#myfootnote3)</sup> or are derived from observational data <sup>[4](#myfootnote4),[5](#myfootnote5)</sup>. Benthic resources can also drive the dynamics of the system as in <sup>[3](#myfootnote3)</sup>.
 
+---
+
 <a name="myfootnote1">1</a>: M. Travers-Trolet, Y-J. Shin, and J. Field, “An end-to-end coupled model ROMS-n2p2z2d2-OSMOSE of the southern benguela foodweb: parameterisation, calibration and pattern-oriented validation,” African journal of marine science, vol. 36, iss. 1, p. 11{–}29, 2014.
 
 <a name="myfootnote2">2</a>: R. Oliveros-Ramos, “End–to–end modelling for an ecosystem approach to fisheries in the northern humboldt current ecosystem,” phd Master Thesis, 2014.
