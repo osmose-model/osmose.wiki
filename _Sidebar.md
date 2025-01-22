@@ -1,6 +1,6 @@
 # Sidebar
 * [Home][home]
-* [Growth][growth]
+* [User Guide][user_guide]
 
 [home]: https://github.com/osmose-model/osmose/wiki/Home
-[growth]: https://github.com/osmose-model/osmose/wiki/Growth
+[user_guide]: https://github.com/osmose-model/osmose/wiki/User_Guide
