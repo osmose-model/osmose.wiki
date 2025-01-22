@@ -36,7 +36,7 @@ Once the project is open, click on the
 > The ``devtools`` package need to be installed.
 
 
-## Java executable {#sec-java-executable}
+## Java executable
 
 When installing the Osmose R package, no java executable is provided. The latter is automatically downloaded by
 the R package when the ``run_osmose`` package function is called.
@@ -59,11 +59,8 @@ of the Github repository. The Java executables are named ``osmose-X.Y.Z-jar-with
 where ``X.Y.Z`` is the Osmose version. These Java executables contain all the external Java libraries required
 by Osmose (NetCDF, etc.).
 
-```{mermaid}
-%%| label: fig-run-osmose-diagram
-%%| fig-cap: "Process for downloading Osmose Java executable when running Osmose from R"
-%%| fig-align: "center"
-graph TD;
+```mermaid
+    flowchart TD
     id0("run_osmose(version='vX.Y.Z') function called")
     id1([Is OSMOSE_DIR defined?])
     id2("Download executable for vX.Y.Z<br>in temporary folder")
@@ -83,7 +80,7 @@ graph TD;
 ```
 
 
-## Install from source files {#sec-install-sources}
+## Install from source files
 
 To install Osmose from source files, you first need to download the Java compilation tool [Maven](https://maven.apache.org/install.html).
 
@@ -128,20 +125,16 @@ R CMD INSTALL .
 During this operation, the Java executable, which was stored in the `inst` folder, will be copied into the R libs folder. **Therefore,
 the R package must be reinstalled any time the Java core is recompiled**. These steps are summarized below.
 
-```{mermaid}
-%%| label: fig-install-sources
-%%| fig-cap: "Process for installing osmose from source files"
-%%| fig-align: "center"
+```mermaid
 graph TD;
     id4("GitHub sources")
     id0("Local sources")
-    id1("Create JAR executable\nin inst folder")
-    id2("Copy JAR executable\nin R libs folder.\nInstall R package")
+    id1("Create JAR executable<br>in inst folder")
+    id2("Copy JAR executable<br>in R libs folder.<br>Install R package")
 
     id0 -->|mvn package| id1
     id1 -->|R CMD INSTALL .| id2
-    id4 -->|git clone\ngit pull| id0
-
+    id4 -->|git clone<br>git pull| id0
 ```
 
 > [!TIP]
@@ -153,7 +146,7 @@ can be simply done by pulling changes from the remote folder using ``git pull``
 > Any time the Java sources are updated, both the Java and the R must be recompiled as shown in @fig-install-sources
 
 
-## For developers {#sec-install-dev}
+## For developers
 
 The development version of Osmose is available on a private GitHub repository: [https://github.com/osmose-model/osmose-private.git](https://github.com/osmose-model/osmose-private.git).
 
