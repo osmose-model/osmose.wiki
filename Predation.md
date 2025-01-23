@@ -147,7 +147,7 @@ $$
 B_{eaten} = min(B_{avail}, B_{eatable})
 $$
 
-The success rate for the given time-step ($S_R(t)$) is incremented by then the value computed for the given `sub time-step` as:
+The success rate for the given time-step $S_{R}(t)$  is incremented by then the value computed for the given `sub time-step` as:
 
 $$
 S_R(t) = S_R(t) + \frac{B_{eaten}} {B_{eatable}}
