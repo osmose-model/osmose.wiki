@@ -209,19 +209,19 @@ fisheries.seasonality.fsh0;0.1,0.2,0.5,0.2,0,0,0,0
 
 | Parameter                              | Description                                                                                        |
 | -------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| fisheries.selectivity.tiny.fsh#        |  Selectivities values below which selectivity if forced to 0 (:math:`\epsilon`)                    |
+| fisheries.selectivity.tiny.fsh#        |  Selectivities values below which selectivity if forced to 0 ($\epsilon$)                    |
 | fisheries.selectivity.type.file.fsh#   |  File containing the selectivity types                                                             |
 | fisheries.selectivity.type.shift.fsh#  |  Array containing the selectivity periods                                                          |
 | fisheries.selectivity.type.fsh#        |  Selectivity types (one value per shift period). Must be 0, 1 or 2                                 |
 | fisheries.selectivity.a50.file.fsh#    |  File containing the age selectivities.                                                            |
-| fisheries.selectivity.a50.shift.fsh#   |  Array containing the :math:`A_{50}` shift periods                                                 |
+| fisheries.selectivity.a50.shift.fsh#   |  Array containing the $A_{50}$ shift periods                                                 |
 | fisheries.selectivity.a50.fsh#         |  Age selectity (one value per shift period). If set, assumes that fishery selectivity is age-based |
-| fisheries.selectivity.l50.file.fsh#    |  File containing the :math:`L_{50}`.                                                               |
-| fisheries.selectivity.l50.shift.fsh#   |  Array containing the :math:`L_{50}` shift periods                                                 |
-| fisheries.selectivity.l50.fsh#         |  :math:`L_{50}` (one value per shift period).                                                      |
-| fisheries.selectivity.l75.file.fsh#    |  File containing the :math:`L_{75}`                                                                |
-| fisheries.selectivity.l75.shift.fsh#   |  Array containing the :math:`L_{75}` shift periods                                                 |
-| fisheries.selectivity.l75.fsh#         |  :math:`L_{75}` (one value per shift period).                                                      |
+| fisheries.selectivity.l50.file.fsh#    |  File containing the $L_{50}$.                                                               |
+| fisheries.selectivity.l50.shift.fsh#   |  Array containing the $L_{50}$ shift periods                                                 |
+| fisheries.selectivity.l50.fsh#         |  $L_{50}$ (one value per shift period).                                                      |
+| fisheries.selectivity.l75.file.fsh#    |  File containing the $L_{75}$                                                                |
+| fisheries.selectivity.l75.shift.fsh#   |  Array containing the $L_{75}$ shift periods                                                 |
+| fisheries.selectivity.l75.fsh#         |  $L_{75}$ (one value per shift period).                                                      |
 
 Note that `type`, `a50`, `l50` and `l75` are parameterized in the same way.
 If the `.file` parameter is defined, then it is used. If it is not set, then values are defined by using the other two parameters.
