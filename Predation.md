@@ -116,10 +116,9 @@ parameters must end with `.acc#`, with `#` the number of the accessibility matri
 | predation.accessibility.years.acc#        |  List of years when to use the accessibility matrix  ``#`` (instead of setting initial and final years) |
 | predation.accessibility.steps.acc#        |  List of time steps when to use the accessibility matrix ``#``                                          |
 
-:::{.callout-warming}
-If the `predation.accessibility.file` (with no `.acc` suffix) is found, Osmose will assume constant
+> [!WARNING]
+> If the `predation.accessibility.file` (with no `.acc` suffix) is found, Osmose will assume constant
 predation accessibility matrix.
-:::
 
 ## Predation rate
 
@@ -156,7 +155,7 @@ $$
 Finally, for each prey, the biomass eaten by the predator is given by:
 
 $$
-B_{lost} = 
+B_{lost} =
 B_{eaten} \times \frac{A(pred, prey) \times B_{prey}}{B_{avail}}
 $$
 
