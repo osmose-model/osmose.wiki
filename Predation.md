@@ -156,7 +156,8 @@ $$
 Finally, for each prey, the biomass eaten by the predator is given by:
 
 $$
-B_{{lost}_{prey}} = B_{eaten} \times \frac{A(pred, prey) \times B_{prey}}{B_{avail}}
+B_{lost} = 
+B_{eaten} \times \frac{A(pred, prey) \times B_{prey}}{B_{avail}}
 $$
 
 and used to increment the number of dead individuals by predation (`nDead` attribute).
