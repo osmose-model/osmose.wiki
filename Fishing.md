@@ -12,7 +12,7 @@ On Osmose versions **previous** to 4.0.0, fishing mortality was species-specific
 
 | Parameter                               | Description                                                                |
 | --------------------------------------- | -------------------------------------------------------------------------- |
-| mortality.fishing.type                  |  Whether fishing mortality is provided as `rate` or `catches`` |
+| mortality.fishing.type                  |  Whether fishing mortality is provided as `rate` or `catches` |
 | mortality.fishing.recruitment.age.sp#   |  Age at which a species can be fished (years)                              |
 | mortality.fishing.recruitment.size.sp#  |  Size at which a species can be fished (cm)                                |
 
@@ -100,7 +100,7 @@ $$
 
 
 Since the parameterisation is a bit tricky, a parameter (`fisheries.check.enabled`) allows to control whether the values of $F$,
-$F_{period}$, $F_season$ and : math:`F_base` should be saved. It allows to control that the given time-series are as expcted.
+$F_{period}$, $F_{season}$ and $F_{base}$ should be saved. It allows to control that the given time-series are as expcted.
 
 ### Fishing base
 
