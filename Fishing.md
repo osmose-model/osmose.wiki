@@ -80,7 +80,7 @@ a new MPA to be activated or deactivated, Osmose updates the correction
 factor that will be applied to the fishing mortality rates in order to take
 into account the uniform redistribution of the fishing effort outside the MPAs.
 
-## By-gear fishing mortality
+# By-gear fishing mortality
 
 ## Fishing mortality rates
 
