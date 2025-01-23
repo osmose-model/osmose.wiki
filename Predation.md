@@ -43,10 +43,10 @@ $$
 | predation.predPrey.sizeRatio.max.sp#    |  Array of :math:`R_{max}` values                                                               |
 | predation.predPrey.sizeRatio.min.sp#    |  Array of :math:`R_{min}` values                                                               |
 
-:::{danger}
-To make sure that  $L_{max} < L_{min}$, the `predation.predPrey.sizeRatio.max.sp#` and `predation.predPrey.sizeRatio.min.sp#`
+> [!CAUTION]
+> To make sure that  $L_{max} < L_{min}$, the `predation.predPrey.sizeRatio.max.sp#` and `predation.predPrey.sizeRatio.min.sp#`
 must verify $R_{min} > R_{max}$
-:::
+
 
 Since resource groups are defined by a range of sizes, and not by a single sizes, the predator will feed on a given percentage of the resource:
 
