@@ -116,7 +116,7 @@ ical modelling, 172(2-4):109–139, 2004.
 Rebecca E Holt and Christian Jørgensen. Climate warming causes life-history evolution in a model
 for atlantic cod (gadus morhua). Conservation Physiology, 2(1):cou050, 2014.
 
-<a name="SC04">SC04</a>YJ Shin and P Cury. Using an individual-based model of fish assemblages to study the response of
+<a name="SC04">SC04</a> YJ Shin and P Cury. Using an individual-based model of fish assemblages to study the response of
 size spectra to changes in fishing. CANADIAN JOURNAL OF FISHERIES AND AQUATIC SCIENCES,
 61(3):414–431, MAR 2004. doi:10.1139/F03-154.
 
