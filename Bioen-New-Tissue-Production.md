@@ -37,7 +37,7 @@ $$
  (1 - \rho(i, t)) E_P(i,t) & \text{ if $E_P \geq 0$}\\
  0 & \text{ otherwise }
  \end{cases}
-$$ (eq_somatic_growth)
+$$
 
 and gonadic growth as:
 
@@ -48,7 +48,7 @@ $$
  \eta E_P(i,t) &  \text{ if $-g(i,t) \leq \eta E_P(i,t) < 0$}\\
  -g(i,t) & \text{ if $\eta E_P(i,t) < -g(i, t)$}\\
  \end{cases}
-$$ (eq_gonad_growth)
+$$
 
 where $\eta$ is the ratio of energy density between somatic and gonadic tissues, and the second and third expressions account for maintenance coverage by energy reserves contained in gonads. In the former case, gonads’ energy can fully cover maintenance costs but in the latter it cannot, so that individuals undergo energetic starvation and incur additional starvation mortality (see section 5 Mortality for more details).
 
