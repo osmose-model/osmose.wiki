@@ -33,9 +33,8 @@ $$
 
 where $w_{i,s}$ is the weight of fish species $i$ in size class $s$ and $N_{i,s,t}$ is the number of fish in that size class in a given year.
 
-% When harvesting a total biomass of :math:`H_{i,t}`, this is distributed to the size classes according to the retainment, therefore
-% h_{i,s,t}=q_{i,s}(\sigma_{i,t}) \, w_{i,s} \, N_{i,s,t}\frac{H_{i,t}}{B_{i,t}}.
-% is the biomass of fish harvested from each size class in a given year.
+When harvesting a total biomass of $H_{i,t}$, this is distributed to the size classes according to the retainment, therefore
+$ h_{i,s,t}=q_{i,s}(\sigma_{i,t}) \, w_{i,s} \, N_{i,s,t}\frac{H_{i,t}}{B_{i,t}}$ is the biomass of fish harvested from each size class in a given year.
 
 The costs of harvesting fish increases with harvest and decreases when more fish are accessible.
 
