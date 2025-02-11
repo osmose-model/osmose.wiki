@@ -111,7 +111,7 @@ We estimate parameters of the cost function given catch, accessible biomass and 
 Rearranging the definition of the profit margin we get
 
 $$
-\ln(1-\pi_{i,t}) \+ \ln \left(\frac{\sum_s \, p_{i,s,t} h_{i,s,t}}{H_{i,t}} \right)= \ln(c_{i0}) -\chi_i \, \ln(B_{it}) + \tau_i \, t,
+\ln(1-\pi_{i,t}) \+ \ln \left(\frac{\sum_s \, p_{i,s,t} h_{i,s,t}}{H_{i,t}} \right)= \ln(c_{i0}) -\chi_i \* \ln(B_{it}) + \tau_i \, t,
 $$
 
 and we can estimate baseline costs $c_{i,0}$, stock elasticity $\chi_{i}$ and the time trend on fishing costs $\tau_{i}$.
@@ -121,7 +121,7 @@ and we can estimate baseline costs $c_{i,0}$, stock elasticity $\chi_{i}$ and th
 Rearranging the inverse demand function we get
 
 $$
-p_{i,s, t} \, h_{i,s,t}^{\frac{1}{\mu_i}} =\beta_{i,s} \,  \sum_j p_{i,j,t} \, h_{i,j,t}^ {\frac{1}{\mu_i}}
+p_{i,s, t} \, h_{i,s,t}^{\frac{1}{\mu_i}} =\beta_{i,s} \,  \sum_j p_{i,j,t} \* h_{i,j,t}^ {\frac{1}{\mu_i}}
 $$
 
 and
