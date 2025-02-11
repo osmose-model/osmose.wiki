@@ -47,7 +47,7 @@ Here, $c_{i,t}$ are baseline harvesting costs that may increase over time (with 
 Fishermen's profit is the revenue from selling fish minus costs of harvesting.
 
 $$
-\Pi_{i,t} &=  \sum_{s} p_{i,s,t} \,h_{i,s,t} - C_{i,t} 
+\Pi_{i,t} =  \sum_{s} p_{i,s,t} \,h_{i,s,t} - C_{i,t} 
 $$
 
 The profit margin is the fraction of profits with respect to revenues
