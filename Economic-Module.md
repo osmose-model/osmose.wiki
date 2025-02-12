@@ -93,7 +93,7 @@ In total, the utility derived from fish consumption is the benefit obtained from
 Since individuals discount future utility (we prefer to have something today rather than tomorrow), the total net present value is
 
 $$
-NPV = u(\nu_t) + \Pi_{i,t} = \sum_{t=t_0}^{t_0+T} \delta^t \left( \left(\gamma \, \frac{\eta}{\eta-1} \, \nu_t^{\frac{\eta-1}{\eta}} - \sum_i \sum_s p_{i,s,t} \, h_{i,s,t} \right) - \left( \sum_i \sum_s p_{i,s,t} \, h_{i,s,t}  - \sum_i C_{i,t}\right) \right) \\ &= \sum_{t=t_0}^{t_0+T} \delta^t \left(\gamma \, \frac{\eta}{\eta-1} \, \nu_t^{\frac{\eta-1}{\eta}} - \sum_i C_{i,t}\right)
+NPV = u(\nu_t) + \sum_i \Pi_{i,t} = \sum_{t=t_0}^{t_0+T} \delta^t \left( \left(\gamma \, \frac{\eta}{\eta-1} \, \nu_t^{\frac{\eta-1}{\eta}} - \sum_i \sum_s p_{i,s,t} \, h_{i,s,t} \right) + \left( \sum_i \sum_s p_{i,s,t} \, h_{i,s,t}  - \sum_i C_{i,t}\right) \right) \\ &= \sum_{t=t_0}^{t_0+T} \delta^t \left(\gamma \, \frac{\eta}{\eta-1} \, \nu_t^{\frac{\eta-1}{\eta}} - \sum_i C_{i,t}\right)
 $$
 
 with discount factor $\delta$. The fist term is the consumers' utility and the last term is fishermen's profit.
