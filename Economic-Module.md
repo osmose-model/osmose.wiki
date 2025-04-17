@@ -216,4 +216,4 @@ Biology, 22(1):264–270, 2016.
 <a name="GQ16">GQ16</a>: Rolf A. Groeneveld and Martin F. Quaas. Promoting selective fisheries through certification? an analysis
 of the PNA unassociated-sets purse seine fishery. Fisheries Research, 182:69 – 78, 2016.
 
-<a name="SZQ23">GQ16</a>: Hanna Schenk, Fabian Zimmermann and Martin F. Quaas. The economics of reversing fisheries-induced evolution. Nature Sustainability, 6:706 – 711, 2023.
+<a name="SZQ23">SZQ23</a>: Hanna Schenk, Fabian Zimmermann and Martin F. Quaas. The economics of reversing fisheries-induced evolution. Nature Sustainability, 6:706 – 711, 2023.
