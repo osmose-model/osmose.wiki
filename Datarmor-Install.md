@@ -75,7 +75,7 @@ file
 
 Once Conda is set up, activate the Git environment by typing:
 
-```
+```bash
 conda activate git
 ```
 
@@ -83,7 +83,7 @@ This will give you access to a ``git`` executable configured with the LFS suppor
 
 Finally, type the following:
 
-```
+```bash
 git clone https://github.com/osmose-model/osmose.git
 conda deactivate  # leave the conda environment
 ```
@@ -130,6 +130,32 @@ Leave the R console and download and install calibrar as follows:
 wget https://github.com/roliveros-ramos/calibrar/archive/refs/heads/master.zip -O calibrar.zip
 unzip calibrar.zip
 R CMD INSTALL calibrar-master/
+```
+
+## Compiling the code {#sec-java-compile-datarmor}
+
+To compile the Osmose Java code on Datarmor, you will need to use the ``maven`` conda environment. To activate it:
+
+```bash
+conda activate maven
+```
+
+Then, go in the ``osmose`` folder and type:
+
+```bash
+mvn package
+```
+
+The Java executable file is created in the ``inst/java/`` folder of the ``osmose`` directory.
+
+## Installing the package
+
+Once the Java code is compiled and the external R libraries installed, you can install the Osmose R package.
+
+Go to the cloned ``osmose`` folder and type:
+
+```R
+R CMD INSTALL .
 ```
 
 ## Creating Jupyter kernel
