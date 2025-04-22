@@ -132,16 +132,6 @@ wget https://github.com/roliveros-ramos/calibrar/archive/refs/heads/master.zip -
 unzip calibrar.zip
 R CMD INSTALL calibrar-master/
 ```
-## Installing calibrar
-
-
-Leave the R console and download and install calibrar as follows:
-
-```bash
-wget https://github.com/roliveros-ramos/calibrar/archive/refs/heads/master.zip -O calibrar.zip
-unzip calibrar.zip
-R CMD INSTALL calibrar-master/
-```
 
 ## Creating Jupyter kernel
 
