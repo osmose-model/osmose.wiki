@@ -86,32 +86,92 @@ Finally, type the following:
 
 ```
 git clone https://github.com/osmose-model/osmose.git
+conda deactivate  # leave the conda environment
 ```
 
-## Compiling the code
+## Installing external libraries
 
-To compile the Osmose Java code on Datarmor, you will need to use the ``maven`` conda environment. To activate it:
+Some external libraries are no longer available from CRAN and must be manually installed. Download them by typing, from the terminal:
 
-```
-conda activate maven
-```
-
-Then, go in the ``osmose`` folder and type:
-
-```
-mvn package
+```bash
+wget https://cran.r-project.org/src/contrib/Archive/optimr/optimr_2019-12.16.tar.gz
+wget https://cran.r-project.org/src/contrib/Archive/Rcgmin/Rcgmin_2022-4.30.tar.gz
+wget https://cran.r-project.org/src/contrib/Archive/Rvmmin/Rvmmin_2018-4.17.tar.gz
+wget https://cran.r-project.org/src/contrib/Archive/XML/XML_3.98-1.20.tar.gz
+wget https://cran.r-project.org/src/contrib/Archive/lbfgsb3c/lbfgsb3c_2020-3.3.tar.gz
 ```
 
-The Java executable file is created in the ``inst/java/`` folder of the ``osmose`` directory.
-
-## Installing the package
-
-Once the Java code is compiled, you can install the Osmose R package.
-
-First, install the required libraries as described in @sec-install-libraries.
-
-Then, install the Osmose R package from the ``osmose`` folder:
+Open an R console and type:
 
 ```R
-R CMD INSTALL .
+install.packages(c("optextras", "setRNG"))
+ ```
+
+Quit R and type:
+
+```bash
+R CMD INSTALL Rvmmin_2018-4.17.tar.gz
+R CMD INSTALL Rcgmin_2022-4.30.tar.gz
+R CMD INSTALL optimr_2019-12.16.tar.gz
+R CMD INSTALL XML_3.98-1.20.tar.gz
+R CMD INSTALL lbfgsb3c_2020-3.3.tar.gz
 ```
+
+Open an R console and type:
+
+```R
+install.packages(c("BB", "cmaes", "DEoptim", "dfoptim", "GenSA", "optimx", "pso", "rgenoud", "soma", "rlist", "rmarkdown"))
+```
+
+## Installing calibrar
+
+Leave the R console and download and install calibrar as follows:
+
+```bash
+wget https://github.com/roliveros-ramos/calibrar/archive/refs/heads/master.zip -O calibrar.zip
+unzip calibrar.zip
+R CMD INSTALL calibrar-master/
+```
+## Installing calibrar
+
+
+Leave the R console and download and install calibrar as follows:
+
+```bash
+wget https://github.com/roliveros-ramos/calibrar/archive/refs/heads/master.zip -O calibrar.zip
+unzip calibrar.zip
+R CMD INSTALL calibrar-master/
+```
+
+## Creating Jupyter kernel
+
+If you plan using the Datarmor JupyterHub, first activate the `jupyterhub` environment:
+
+```bash
+conda activate jupyterhub
+```
+
+open an R console and type:
+
+```R
+install.packages("IRkernel")
+```
+
+When done, type:
+
+```R
+IRkernel::installspec(name="osmose-R", displayname="Osmose R")
+```
+
+Open the `$HOME/.local/share/jupyter/kernels/osmose-r/kernel.json` file and edit the file as follows:
+
+```json
+{
+  "argv": ["/appli/R/3.6.3-intel-cc-17.0.2.174/lib64/R/bin/R", "--slave", "-e", "IRkernel::main()", "--args", "{connection_file}"],
+  "display_name": "R/3.6.3-intel-cc-17.0.2.174",
+  "language": "R",
+  "env": {"LD_LIBRARY_PATH": "/appli/intel/parallel_studio/parallel_studio_xe_2017_update2/compilers_and_libraries_2017.2.174/linux/mkl/lib/intel64_lin:/appli/intel/parallel_studio/parallel_studio_xe_2017_update2/compilers_and_libraries_2017.2.174/linux/mkl/lib/intel64:/appli/intel/parallel_studio/parallel_studio_xe_2017_update2/impi/2017.2.174/intel64/lib:/usr/X11R6/lib64:/appli/java//jdk1.8.0_66/lib:/appli/intel/parallel_studio/parallel_studio_xe_2017_update2/compilers_and_libraries_2017.2.174/linux/compiler/lib/intel64:/opt/intel/mic/coi/host-linux-release/lib:/opt/intel/mic/myo/lib:/appli/R/3.6.3-intel-cc-17.0.2.174/notR/lib:/appli/R/3.6.3-intel-cc-17.0.2.174/lib:/appli/conda-env/2.7/nco//lib"}
+}
+```
+
+Now the Osmose R kernel should be visible on the Jupyter Hub.
