@@ -132,7 +132,7 @@ unzip calibrar.zip
 R CMD INSTALL calibrar-master/
 ```
 
-## Compiling the code {#sec-java-compile-datarmor}
+## Compiling the code
 
 To compile the Osmose Java code on Datarmor, you will need to use the ``maven`` conda environment. To activate it:
 
