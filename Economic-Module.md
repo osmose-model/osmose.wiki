@@ -152,7 +152,7 @@ with $P_{i,t}:=\sum_k \frac{p_{i,k,t} \, h_{i,k,t}^{\frac 1 \mu_i}}{\beta_{i,k}}
 and for s = 1:
 
 $$
-p_{i,s, t} h_{i,s,t}^{\frac{1}{\sigma}} =\alpha_{i}  \sum_j p_{i,j,t} h_{i,j,t}^ {\frac{1}{\sigma}}
+p_{i,s,t} h_{i,s,t}^{\frac{1}{\sigma}} =\alpha_{i}  \sum_i p_{i,j,t} h_{i,j,t}^ {\frac{1}{\sigma}}
 $$
 
 The elasticities of substitution between size classes $\mu_{i}$ and between species $\sigma$ are either taken from the literature or assumed.
