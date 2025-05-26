@@ -15,8 +15,8 @@ index of individuals $\dfrac{g(i,t)}{w(i,t)}$  is constant throughout their adul
 ([BDE+14](#BDE+14),[LSA04](#LSA04),[QASL08](#QASL08)) :
 
 $$
-\rho(i,t) = m(i,t) \dfrac{r(i)}{\eta \overline{E_P}(i)} w(i, t)
-$$ (eq_rho)
+\rho(i,t) = m(i,t) \dfrac{r(i)}{\eta \overline{E_P}(i)} w(i, t)^{1 - \beta}
+$$
 
 where
 
