@@ -30,7 +30,7 @@ a multiplicative factor that depends of their life stage according to:
 
 $$
 \psi(i, t) =
-\Biggl \{
+\Biggl \\{
 {
  \theta \text{ if } a(i,t) < a_l
  \atop
