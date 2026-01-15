@@ -59,7 +59,7 @@ of the Github repository. The Java executables are named ``osmose-X.Y.Z-jar-with
 where ``X.Y.Z`` is the Osmose version. These Java executables contain all the external Java libraries required
 by Osmose (NetCDF, etc.).
 
-```mermaid
+```{mermaid
     flowchart TD
     id0("run_osmose(version='vX.Y.Z') function called")
     id1([Is OSMOSE_DIR defined?])
