@@ -10,6 +10,36 @@ Each school moves at each time step to a neighbouring grid cell, with transition
 
 The model is designed as an alternative to the legacy random movement algorithm in OSMOSE, providing finer control of **local movement**, **exploration rate**, and **sensitivity to spatial gradients**.
 
+Therefore, the same map parameters are used:
+
+A single map distribution can be defined either using CSV or NetCDF files
+
+*CSV maps parameters*
+
+| Parameter                      | Description                                                                             |
+| ------------------------------ | --------------------------------------------------------------------------------------- |
+| movement.randomwalk.range.sp#  |  Number of adjacent cells a species can use during random walk (foraging)               |
+| movement.file.map#             |  Name of the CSV file that contains the distribution map                                |
+| movement.species.map#          |  Name of the species associated with the map.                                           |
+| movement.initialAge.map#       |  Minimum age (in years) when to use the map.                                            |
+| movement.lastAge.map#          |  Maximum age (in years) when to use the map.                                            |
+| movement.initialYear.map#      |  Minimum simulation time (in years) when to use the map.                                |
+| movement.lastYear.map#         |  Maximum simulation time (in years) when to use the map.                                |
+| movement.years.map#            |  Array of years during when to use the map. (instead of setting initial and final year) |
+| movement.steps.map#            |  Array of time-steps during when to use the map                                         |
+
+*NetCDF maps parameters*
+
+| Parameter                          | Description                                                            |
+| ---------------------------------- | ---------------------------------------------------------------------- |
+|         movement.netcdf.enabled    |  True if NetCDF maps are provided                                      |
+|         movement.species.map#      |  Species to which the movement map is associated                       |
+|         movement.file.map#         |  NetCDF file containing the spatial distribution maps                  |
+|         movement.nsteps.year.map#  |  Number of time steps per year associated with the file.               |
+|         movement.initialAge.map#   |  Minimum age (in years) when to use the map.                           |
+|         movement.lastAge.map#      |  Maximum age (in years) when to use the map.                           |
+|         movement.variable.map#     |  Name of the NetCDF variable containing the spatial distribution file. |
+
 ### Model Description
 
 Let:
