@@ -1,9 +1,12 @@
 ### Map definition
 
-Another way to define 
-species distribution is to use distribution maps, which can generally be obtained from niche modelling.
+Maps distribution is activated when the `movement.distribution.method.spX` parameter is set to `maps`.
 
-A single map distribution can be defined either using CSV (@tbl-csvmap-mov) or NetCDF (@tbl-ncmap-mov) files
+Species distribution maps can generally be obtained from niche modelling.
+
+A single map distribution can be defined either using CSV or NetCDF files
+
+*CSV maps parameters*
 
 | Parameter                      | Description                                                                             |
 | ------------------------------ | --------------------------------------------------------------------------------------- |
@@ -17,8 +20,7 @@ A single map distribution can be defined either using CSV (@tbl-csvmap-mov) or N
 | movement.years.map#            |  Array of years during when to use the map. (instead of setting initial and final year) |
 | movement.steps.map#            |  Array of time-steps during when to use the map                                         |
 
-: CSV map distribution parameter {#tbl-csvmap-mov .striped .hover tbl-colwidths="[50, 40]"}
-
+*NetCDF maps parameters*
 
 | Parameter                          | Description                                                            |
 | ---------------------------------- | ---------------------------------------------------------------------- |
@@ -29,8 +31,6 @@ A single map distribution can be defined either using CSV (@tbl-csvmap-mov) or N
 |         movement.initialAge.map#   |  Minimum age (in years) when to use the map.                           |
 |         movement.lastAge.map#      |  Maximum age (in years) when to use the map.                           |
 |         movement.variable.map#     |  Name of the NetCDF variable containing the spatial distribution file. |
-
-: NetCDF map distribution parameter {#tbl-ncmap-mov .striped .hover tbl-colwidths="[50, 40]"}
 
 One map is associated to a unique species for a given age span, year span and season. The full spatial distribution of a species can be represented using as many maps as necessary to cover different age spans and/or year spans and/or seasons. Let's now have a look at each parameter in detail.
 
