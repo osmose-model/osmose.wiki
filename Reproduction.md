@@ -8,18 +8,47 @@ spawning stock biomass gets depleted. In that case Osmose resumes the seeding by
 eggs until there are again mature individuals in the system for carrying on the reproduction process. Osmose
 completely ceases the seeding when the simulation reaches the maximal number of years for seeding (user-defined).
 
-For a given species:
+There are several modes of reproduction, which are defined for each species by the `species.reproduction.mode.spX` parameter.
+
+- `oviparity` is the default mode. 
+- `viviparity`. In this mode, reproduction will be based on the abundance. The *absolute* fecundity is provided by the `species.absolutefecundity.spX` parameter.
+
+### Reproduction with `oviparity` mode:
+
+In this case, reproduction will be based on the biomass of mature individuals. This mode is adpated to fish. *Relative* fecundity $\alpha_{rel}$ is provided with the `species.relativefecundity.spX` parameter.
+
+For a given species $S$, we loop over all the schools belonging to the species and 
+we compute the total number of eggs as follows:
 
 $$
-B_{mat} = \sum_{mature\ sch.}B
+N_{eggs} = \sum_{i \in S} \delta_i \times F_{fem} \times \alpha_{rel} \times S(t) \times B_{i}.
 $$
 
-$$
-N_{eggs} = FRAC_{fem} \times \alpha \times season \times B_{mat}\ \ if\ SSB > 0
-$$
+with $\delta_i$ a value which is  if the school is mature and 0 if not, $F_{fem}$ the fraction of females, $\alpha_{rel}$ the relative fecundity, $S(t)$ the seasonal modulation of reproduction and $B_i$ the school biomass **in grams**.
+
+If the number of eggs is 0, then eggs are added by using a seeding biomass value (`population.seeding.biomass.spX` parameter
 
 $$
-N_{eggs} = FRAC_{fem} \times \alpha \times season \times B_{seeding}\ \ if\ SSB=0
+N_{eggs} = F_{fem} \times \alpha_{rel} \times S(t) \times B^{seeding}_{i}.
+$$
+
+### Reproduction with `oviparity` mode:
+
+In this case, reproduction will be based on the abundance of mature individuals. This mode is adpated to sharks for example. *Absolute* fecundity $\alpha_{abs}$ is provided with the `species.absolutefecundity.spX` parameter.
+
+For a given species $S$, we loop over all the schools belonging to the species and 
+we compute the total number of eggs as follows:
+
+$$
+N_{eggs} = \sum_{i \in S} \delta_i \times F_{fem} \times \alpha_{abs} \times S(t) \times N_{i}.
+$$
+
+with $\delta_i$ a value which is  if the school is mature and 0 if not, $F_{fem}$ the fraction of females, $\alpha_{abs}$ the absolute fecundity, $S(t)$ the seasonal modulation of reproduction and $N_i$ the school abundance.
+
+If the number of eggs is 0, then eggs are added by using a seeding abundance value (`population.seeding.abundance.spX` parameter)
+
+$$
+N_{eggs} = F_{fem} \times \alpha_{rel} \times S(t) \times N^{seeding}_{i}.
 $$
 
 By following this approach:
@@ -58,7 +87,7 @@ $$
 | simulation.nschool              |  Number of schools to create during reproduction ($N_s$). Used if no species specific value provided |
 | population.seeding.biomass.sp#  |  Seeding biomass ($B_{seeding}$, tons)                                                               |
 | reproduction.season.file.sp#    |  File providing the seeding distribution within a year                                                     |
-| species.sexratio.sp#            |  Fraction of females ($FRAC_{fem}$)                                                                  |
+| species.sexratio.sp#            |  Fraction of females ($F_{fem}$)                                                                  |
 | species.relativefecundity.sp#   |  Number of eggs per gram of mature female (relative fecundity)                                             |
 | population.seeding.year.max     |  Number of years when the artificial seeding is activated                                                  |
 
