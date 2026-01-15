@@ -8,10 +8,17 @@ spawning stock biomass gets depleted. In that case Osmose resumes the seeding by
 eggs until there are again mature individuals in the system for carrying on the reproduction process. Osmose
 completely ceases the seeding when the simulation reaches the maximal number of years for seeding (user-defined).
 
+By following this approach:
+
+- No assumption is made about the structure of the populations but it emerges from individual interactions
+- it reduces computing requirements for the spin-up as the first years are the fastest to run
+- it reduces the number of time steps for the spin-up
+- it minimizes the amplitude of population oscillations
+
 There are several modes of reproduction, which are defined for each species by the `species.reproduction.mode.spX` parameter.
 
-- `oviparity` is the default mode. 
-- `viviparity`. In this mode, reproduction will be based on the abundance. The *absolute* fecundity is provided by the `species.absolutefecundity.spX` parameter.
+- `oviparity` is the default mode, which is adapted to fish
+- `viviparity`, which is adapted to species like sharks
 
 ### Reproduction with `oviparity` mode:
 
@@ -51,14 +58,9 @@ $$
 N_{eggs} = F_{fem} \times \alpha_{rel} \times S(t) \times N^{seeding}_{i}.
 $$
 
-By following this approach:
+### Creation of new school
 
-- No assumption is made about the structure of the populations but it emerges from individual interactions
-- it reduces computing requirements for the spin-up as the first years are the fastest to run
-- it reduces the number of time steps for the spin-up
-- it minimizes the amplitude of population oscillations
-
-Finally, the seeding biomass is then used to add new schools to the system, depending on the value of $N_{eggs}$.
+Finally, the number of eggs is converted into new schools as follows, depending on the number of new schools, per species, that are created every reproductive ($N^s$, `simulation.nschool.spX` parameter) 
 
 If $N_{eggs} < N_s$:
 
@@ -70,7 +72,9 @@ $$
 A_{sch} = N_{eggs}
 $$
 
-else:
+with $A_{sch}$ the abundance of the new school that is added to the system. In other words, all the offsprings are used to create one new school.
+
+If $N_{eggs} \gt N_s$:
 
 $$
 N_{sch} = N_s
@@ -80,15 +84,17 @@ $$
 A_{sch} = \frac{N_{eggs}}{N_s}
 $$
 
+In this case, the maximum number of school is created ($N_s$) and the abundance of the offsprings is equally distributed among all the schools
 
 | Parameter                       | Description                                                                                                |
 | ------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | simulation.nschool.sp#          |  Number of schools of species # to create during reproduction ($N_s$)                                |
 | simulation.nschool              |  Number of schools to create during reproduction ($N_s$). Used if no species specific value provided |
-| population.seeding.biomass.sp#  |  Seeding biomass ($B_{seeding}$, tons)                                                               |
+| species.reproduction.mode.sp#   |  Reproduction mode (`oviparity` or `viviparity`) |
+| population.seeding.biomass.sp#  |  Seeding biomass ($B_{seeding}$, tons). Used if `oviparity` mode
+| population.seeding.abundance.sp#  |  Seeding abundance ($N_{seeding}$, number of individuals). Used if `viparity` mode                                                           |
 | reproduction.season.file.sp#    |  File providing the seeding distribution within a year                                                     |
 | species.sexratio.sp#            |  Fraction of females ($F_{fem}$)                                                                  |
-| species.relativefecundity.sp#   |  Number of eggs per gram of mature female (relative fecundity)                                             |
+| species.relativefecundity.sp#   |  Number of eggs per gram of mature female (relative fecundity). Used if `oviparity` mode    
+| species.absolutefecundity.sp#   |  Number of offsprings per mature female (absolute fecundity)  . Used if `viparity` mode                                           |
 | population.seeding.year.max     |  Number of years when the artificial seeding is activated                                                  |
-
-: Reproduction paramters {.hover .striped #tbl-repro-params}
