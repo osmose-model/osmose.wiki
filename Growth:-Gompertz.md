@@ -28,7 +28,7 @@ $$
 L_{gom} = L_{inf} \times exp^{-exp^{-K_g (a_{gom} - t_g)}}
 $$
 
-<img src="img/gom.svg" align="center" alt="Gompertz growth curve" />
+<img src="img/gom.svg" width="20%" align="center" alt="Gompertz growth curve" />
 
 | Parameter                       | Description               |
 | ------------------------------- | ------------------------- |
