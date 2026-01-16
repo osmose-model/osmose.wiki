@@ -1,6 +1,13 @@
 # Fisheries 
 
-Osmose includes a fisheries module that allows to compute a by-gear fishing mortality rather than a by-species mortality
+Osmose includes a fisheries module that allows to compute a by-gear fishing mortality rather than a by-species mortality.
+
+It is activated if the parameter `module.multispecies.fisheries.enabled` is to True and if the `simulation.nfisheries` parameter is $> 0$.
+
+In this mode, each fisheries should be parameterized. 
+
+>[!CAUTION]
+>Using this mode is compulsory to use the new calibration methodology
 
 ## Fishing mortality rates
 
