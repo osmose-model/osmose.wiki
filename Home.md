@@ -5,19 +5,21 @@
 
 # Welcome to the osmose wiki!
 
-* [Home][home]
-* [User Guide][user_guide]
-* [Osmose Submodel][osmose_submodel]
-
-- [Mortality](https://github.com/osmose-model/osmose/wiki/Mortality)
-    - [Starvation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Starvation)
-    - [Predation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation)
-    - [Fishing mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing)
-        - [By-species mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-By-species-mortality)
-        -   [Fisheries](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-Fisheries)
-
-
-
-[home]: https://github.com/osmose-model/osmose/wiki/Home
-[user_guide]: https://github.com/osmose-model/osmose/wiki/User-Guide
-[osmose_submodel]: https://github.com/osmose-model/osmose/wiki/Submodel
+- [Home](https://github.com/osmose-model/osmose/wiki/Home)
+- [User Guide](https://github.com/osmose-model/osmose/wiki/User-Guide)
+- [Processes](Submodel.md)
+    - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
+    - [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction)
+    - [Incoming flux](https://github.com/osmose-model/osmose/wiki/Influx)
+    - [School initialisation](https://github.com/osmose-model/osmose/wiki/School-Init)
+    - [LTL Update](https://github.com/osmose-model/osmose/wiki/LTL-Update)
+    - [Mortality](https://github.com/osmose-model/osmose/wiki/Mortality)
+        - [Starvation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Starvation)
+        - [Predation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation)
+        - [Fishing mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing)
+            - [By-species mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-By-species-mortality)
+            -   [Fisheries](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-Fisheries)
+    - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
+        - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
+        - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
+        - [Gradient based distribution](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements)
