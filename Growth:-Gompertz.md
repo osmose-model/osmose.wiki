@@ -31,6 +31,7 @@ $$
 <center>
 <img src="img/gom.svg" width="50%" align="center" alt="Gompertz growth curve" />
 </center>
+<br>
 
 | Parameter                       | Description               |
 | ------------------------------- | ------------------------- |
