@@ -9,6 +9,8 @@
 - [User Guide](https://github.com/osmose-model/osmose/wiki/User-Guide)
 - [Processes](Submodel.md)
     - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
+        - [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy)
+        - [Gompertz](https://github.com/osmose-model/osmose/wiki/Growth:-Gompertz)
     - [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction)
     - [Incoming flux](https://github.com/osmose-model/osmose/wiki/Influx)
     - [School initialisation](https://github.com/osmose-model/osmose/wiki/School-Init)
