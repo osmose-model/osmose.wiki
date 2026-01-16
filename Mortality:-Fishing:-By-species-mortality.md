@@ -1,6 +1,8 @@
 # By species fishing mortality
 
-The default implementation of Osmose fishing mortality is a by providing a by-species mortality rate or catches.
+This mode is the default default implementation of Osmose fishing mortality. It is activated if the parameter `module.multispecies.fisheries.enabled` is not defined or set to False, or if the `simulation.nfisheries` parameter is 0. 
+
+The  is a by providing a by-species mortality rate or catches.
 
 It is parameterized as follows:
 
