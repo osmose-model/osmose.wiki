@@ -1,4 +1,4 @@
-### Spatial maps
+# Spatial maps
 
 The spatial dynamics of Osmose (species distribution, fishing dynamics, etc.) can be configured either using CSV or NetCDF files
 
