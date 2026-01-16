@@ -1,4 +1,4 @@
-# User Guide
+# Getting started
 * [Download Requirements][download]
 * [Osmose install][install]
 * [Datarmor install][datarmor]
