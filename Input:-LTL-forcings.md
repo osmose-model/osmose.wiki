@@ -1,5 +1,4 @@
-
-# Building LTL forcings
+# LTL forcings
 
 ## Vertical interpolation and regridding
 
