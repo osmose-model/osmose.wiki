@@ -7,7 +7,7 @@
 
 - [Home](https://github.com/osmose-model/osmose/wiki/Home)
 - [User Guide](https://github.com/osmose-model/osmose/wiki/User-Guide)
-- [Processes](Submodel.md)
+- [Processes](https://github.com/osmose-model/osmose/wiki/Submodel)
     - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
         - [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy)
         - [Gompertz](https://github.com/osmose-model/osmose/wiki/Growth:-Gompertz)
