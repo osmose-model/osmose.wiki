@@ -23,23 +23,31 @@ Additional parameters can be provided:
 
 - `mortality.additional.larva.rate.seasonality.file.spX` or `mortality.additional.larva.rate.seasonality` provides a CSV file or a time-series containing multiplier, for each time-step, to modulate the annual larva time-series. When none of these parameters are defined, the multiplier will be set to 0.
 
-- `mortality.additional.larva.referencedensity.spX` allows to take into account density dependance in the larval mortality. This parameter $K$ is the spawning stock biomass (SSB) used to define the strength of density-dependent larval mortality. At $SSB = K$, larval survival is reduced by 50% relative to the low-density survival. For the purpose of this calculation, SSB is the sum of biomass of all mature schools (male and female) of the species.
-
-The reduction factor is given by:
+With all these parameters, the larva mortality rate for a given time-step is given by:
 
 $$
-R(t) = exp( \frac{-F_{add}(t) \times a(t) \times SSB(t)}{ K} )
-$$
-
-with $a(t) = \log(2)/L$
-
-For each time-step, the larva mortality rate that will be applied to a school is:
-
-$$
-F_{add}(t) = \frac{R(t) \times M \times S(t) \times F_{add}(y)}{N_{step/year}}
+L(t) = \frac{M \times S(t) \times F_{add}(y)}{N_{step/year}}
 $$
 
 with $M$ the multiplier, $S(t)$ the seasonal modulation of mortality, $t$ the time-step and $y$ the current year, and $N_{step/year}$ the number of time steps in a year.
+
+An additional parameter allows to consider density-dependent mortality rate:
+
+- `mortality.additional.larva.referencedensity.spX` allows to take into account density dependance in the larval mortality. This parameter $K$ is the spawning stock biomass (SSB) used to define the strength of density-dependent larval mortality. At $SSB = K$, larval survival is reduced by 50% relative to the low-density survival. For the purpose of this calculation, SSB is the sum of biomass of all mature schools (male and female) of the species.
+
+In this case, a correction is applied to the larval mortality:
+
+$$
+C(t) = L(t) \times a(t) \times \frac{SSB}{K}
+$$
+
+with $a(t) = \log(2)/L(t)$
+
+and the new larva mortality rate is given by
+
+$$
+L_{cor}(t) = L(t) + C(t)
+$$
 
 >[!TIP]
 > For more details on density-dependence mortality, see issue #59
