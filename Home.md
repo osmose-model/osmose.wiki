@@ -12,6 +12,11 @@
     - [Datarmor install][datarmor]
     - [Running Osmose][running]
     - [Osmose inputs][inputs]
+
+- [Initialization](https://github.com/osmose-model/osmose/wiki/Initialization)
+    - [Seeding](https://github.com/osmose-model/osmose/wiki/Initialization:-Seeding)
+    - [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization:-NetCDF)
+    - [Relative biomass](https://github.com/osmose-model/osmose/wiki/Initialization:-Relative-biomass)
 - [Processes](https://github.com/osmose-model/osmose/wiki/Submodel)
     - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
         - [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy)
