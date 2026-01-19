@@ -28,7 +28,7 @@ Additional parameters can be provided:
 The reduction factor is given by:
 
 $$
-R(t) = exp( -F_{add}(t) * a(t) * SSB(t) / K )
+R(t) = exp( \frac{-F_{add}(t) \times a(t) \times SSB(t)}{ K} )
 $$
 
 with $a(t) = \log(2)/L$
@@ -36,10 +36,10 @@ with $a(t) = \log(2)/L$
 For each time-step, the larva mortality rate that will be applied to a school is:
 
 $$
-F_{add}(t) = \frac{R(t) M \times S(t) \times F_add(y)}{N_{step/year}}
+F_{add}(t) = \frac{R(t) \times M \times S(t) \times F_{add}(y)}{N_{step/year}}
 $$
 
-with $t$ the time-step and $y$ the current year, and $N_{step/year}$ the number of time steps in a year.
+with $M$ the multiplier, $S(t)$ the seasonal modulation of mortality, $t$ the time-step and $y$ the current year, and $N_{step/year}$ the number of time steps in a year.
 
 >[!TIP]
 > For more details on density-dependence mortality, see issue #59
