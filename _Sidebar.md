@@ -6,7 +6,12 @@
     - [Osmose install][install]
     - [Datarmor install][datarmor]
     - [Running Osmose][running]
-    - [Osmose inputs][inputs]
+- [Osmose inputs][inputs]
+    - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
+    - [LTL forcings](https://github.com/osmose-model/osmose/wiki/Input:-LTL-forcings)
+    - [Spatial maps](https://github.com/osmose-model/osmose/wiki/Input:-Spatial-maps)
+    - [Accessibility and catchability matrix](https://github.com/osmose-model/osmose/wiki/Input:-Accessibility-and-catchability-matrix)
+    - [Time series](https://github.com/osmose-model/osmose/wiki/Input:-Time-series)
 - [Initialization](https://github.com/osmose-model/osmose/wiki/Initialization)
     - [Seeding](https://github.com/osmose-model/osmose/wiki/Initialization:-Seeding)
     - [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization:-NetCDF)
@@ -33,7 +38,26 @@
         - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
         - [Gradient based distribution](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements)
 
+---
 
+- [Bioenergetic module](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module)
+    - [Maintenance](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Maintenance)
+    - [Maturation](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Maturation)
+    - [Mortality](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Mortality)
+    - [New-Tissue-Production](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--New-Tissue-Production)
+    - [Reproduction](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Reproduction)
+    - [Energy update](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:-Energy-Uptake)
+
+---
+
+- Evolutionary module:
+    - [Genetic Inheritance](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Genetic-Inheritance)
+    - [Genetic Structure](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Genetic-Structure)
+    - [Trait Determinism](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Trait-Determinism)
+
+---
+
+- [Economic module](https://github.com/osmose-model/osmose/wiki/Economic-Module)
 
 [download]: https://github.com/osmose-model/osmose/wiki/Download-Requirements
 [install]: https://github.com/osmose-model/osmose/wiki/Install-Osmose
