@@ -8,8 +8,7 @@ The scenario of larva mortality is defined by one of the following parameters:
 
 ##  Constant larva mortality rate
 
-In this case, larva mortality rate is provided using the
-`mortality.additional.larva.rate.spX` and
+In this case, larva mortality rate is provided using the `mortality.additional.larva.rate.spX` and
 `mortality.additional.larva.rate.shift.spX` parameters.
 
 The first parameter defines the larva mortality rates, in $year^{-1}$, and the second parameter defines the years when the values change.
