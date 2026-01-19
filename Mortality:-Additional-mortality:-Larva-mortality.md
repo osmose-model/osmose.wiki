@@ -91,3 +91,6 @@ If `mortality.additional.larva.rate.bytDt.file.spX` is defined, then annual larv
 
 > [!CAUTION]
 > This will be deprecated soon. It is strongly advised to use the constant larva mortality rate framework with the multiplier and the saeasonality file.
+
+> [!CAUTION]
+> Using this method, rates are still expected in $year^{-1}$, in order to facilitate a change in time-stepping.
