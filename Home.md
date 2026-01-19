@@ -30,6 +30,8 @@
         - [Fishing mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing)
             - [By-species mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-By-species-mortality)
             -   [Fisheries](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-Fisheries)
+        - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality)
+            - [Additional larval mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Larva-mortality)
     - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
         - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
         - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
