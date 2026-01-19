@@ -12,7 +12,6 @@
     - [Datarmor install][datarmor]
     - [Running Osmose][running]
     - [Osmose inputs][inputs]
-
 - [Initialization](https://github.com/osmose-model/osmose/wiki/Initialization)
     - [Seeding](https://github.com/osmose-model/osmose/wiki/Initialization:-Seeding)
     - [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization:-NetCDF)
