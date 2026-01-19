@@ -50,7 +50,10 @@ L_{cor}(t) = L(t) + C(t)
 $$
 
 >[!TIP]
-> For more details on density-dependence mortality, see issue #59
+> For more details on density-dependence mortality, see issue [#59](https://github.com/osmose-model/osmose-private/issues/59)
+
+>[!WARNING]
+> In the following implementation, the value of $C(t)$ is independent of $L(t)$. However, the current implementation allows for future new parameterizations of $a(t)$
 
 ##  Constant neonate mortality rate
 
