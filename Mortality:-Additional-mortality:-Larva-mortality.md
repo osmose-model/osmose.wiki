@@ -87,8 +87,8 @@ with $t$ the time-step and $y$ the current year, and $N_{step/year}$ the number 
 
 If `mortality.additional.larva.rate.bytDt.file.spX` is defined, then annual larva mortality rates will be provided in a CSV file.
 
->[!WARNING]
+> [!WARNING]
 > Using this method, no multiplier is provided.
 
->[CAUTION]
+> [!CAUTION]
 > This will be deprecated soon. It is strongly advised to use the constant larva mortality rate framework with the multiplier and the saeasonality file.
