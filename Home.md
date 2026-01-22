@@ -11,6 +11,7 @@
     - [Osmose install][install]
     - [Datarmor install][datarmor]
     - [Running Osmose][running]
+    - [Updating a configuration](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Updating-a-configuration-file)
 - [Osmose inputs][inputs]
     - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
     - [LTL forcings](https://github.com/osmose-model/osmose/wiki/Input:-LTL-forcings)
