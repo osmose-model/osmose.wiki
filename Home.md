@@ -54,6 +54,7 @@
     - [New-Tissue-Production](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--New-Tissue-Production)
     - [Reproduction](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Reproduction)
     - [Energy update](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:-Energy-Uptake)
+    - [Simplified energy](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module:-Simplified-equations)
 
 ---
 
