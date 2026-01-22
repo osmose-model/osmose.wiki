@@ -39,6 +39,7 @@
         - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality)
             - [Additional larva mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Larva-mortality)
             - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Adult-mortality)
+        - [Post-reproduction mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Post%E2%80%90reproduction-mortality)
     - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
         - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
         - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
