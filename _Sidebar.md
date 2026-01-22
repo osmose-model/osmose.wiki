@@ -6,6 +6,7 @@
     - [Osmose install][install]
     - [Datarmor install][datarmor]
     - [Running Osmose][running]
+    - [Updating a configuration](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Updating-a-configuration-file)
 - [Osmose inputs][inputs]
     - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
     - [LTL forcings](https://github.com/osmose-model/osmose/wiki/Input:-LTL-forcings)
@@ -33,6 +34,7 @@
         - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality)
             - [Additional larva mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Larva-mortality)
             - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Adult-mortality)
+        - [Post-reproduction mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Post%E2%80%90reproduction-mortality)
     - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
         - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
         - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
@@ -47,6 +49,7 @@
     - [New-Tissue-Production](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--New-Tissue-Production)
     - [Reproduction](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Reproduction)
     - [Energy update](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:-Energy-Uptake)
+    - [Simplified energy](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module:-Simplified-equations)
 
 ---
 
@@ -58,6 +61,7 @@
 ---
 
 - [Economic module](https://github.com/osmose-model/osmose/wiki/Economic-Module)
+
 
 [download]: https://github.com/osmose-model/osmose/wiki/Download-Requirements
 [install]: https://github.com/osmose-model/osmose/wiki/Install-Osmose
