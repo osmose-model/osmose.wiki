@@ -27,7 +27,8 @@ This is defined by the parameter `species.maturity.mode`, which can take two val
 
 The "deterministic" mode is the one by default. It is managed by either the `species.maturity.size.spX` or `species.maturity.age.spX` parameter, which provide the size (in $cm$) or the age (in $years$) when a school becomes mature.
 
-> \[!CAUTION\] If both parameters exist, the maturity size will be used!
+>[!CAUTION] 
+> If both parameters exist, the maturity size will be used!
 
 #### Stochastic maturity
 
