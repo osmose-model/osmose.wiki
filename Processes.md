@@ -1,4 +1,4 @@
-# Submodel description
+# Processes description
 * [Incoming flux][incoming]
 * [School initialisation][school_init]
 * [Growth][growth]
