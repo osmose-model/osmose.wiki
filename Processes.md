@@ -17,4 +17,4 @@
 [ltl_update]: https://github.com/osmose-model/osmose/wiki/LTL-Update
 
 [reproduction]: https://github.com/osmose-model/osmose/wiki/Reproduction
-[mortality](https://github.com/osmose-model/osmose/wiki/Mortality)
+[mortality]: https://github.com/osmose-model/osmose/wiki/Mortality
