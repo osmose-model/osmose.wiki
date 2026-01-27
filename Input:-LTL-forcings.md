@@ -5,7 +5,7 @@
 Usually, LTL forcings are provided from coupled physical/biogeochemical models (for example NEMO/PISCES, NEMO/Eco3M, etc.). These models are 3D (depth, latitude and longitude) and usually use higher resolution grid than Osmose. Aditionnally, they provide LTL forcings in concentrations (mol/L, mol/m3, mmol/L, etc.).
 
 In the following, we provide some insights into how to prepare LTL forcing files, which will be used in resource species
-definition (see [Resource species](https://github.com/osmose-model/osmose/wiki/Species:-LTL-species) for details)
+definition (see [Resource species](https://github.com/osmose-model/osmose/wiki/Species:-LTL-species) for details).
 
 ### Vertical integration
 
