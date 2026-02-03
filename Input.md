@@ -1,6 +1,6 @@
 # Input data
 
-The Osmose model requires different types of input files to be able to run. These forcing files are described as follow:
+The Osmose model requires five main types of input files to be able to run. These files are as follow:
 
 - [Osmose configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files) are plain text files that contain all required Osmose parameters and model set up. These files need to be saved into either a `.csv` or a `.R` extension. 
 - [LTL forcings files](https://github.com/osmose-model/osmose/wiki/Input:-LTL-forcings), standing for *low-trophic-level* forcing files. These files consist of NetCDF files (`.nc` extension) containing the biomass of all resource species. 
