@@ -1,41 +1,32 @@
 # Configuration files
 
-Running Osmose requires specifying the path to an Osmose configuration file.
+Running Osmose requires specifying the path to an Osmose configuration file. An Osmose configuration file is a text based file that will gather all essential parameters required for the model.
 
-An Osmose configuration file is a text based file. The name of the file doesn'nt matter, but we recommend that you avoid any special characters and spaces in the name of the file as this may cause IO errors when you'll be running Osmose from the command line or calibrating the model in a UNIX environment. The extension of the file does not matter either.
+The configuration file name does not matter, but we recommend avoiding any special characters and spaces in the file name as it may cause IO errors when running Osmose from the command line, or when calibrating the model in a UNIX environment. The file extension does not matter either to run the model, even though the `.R` format file is currently the preferred extension.
 
-We call the **main** configuration file the file that is passed as an argument. The main configuration file can contain comments, empty lines and parameters. Osmose scans each line of the main configuration file looking for parameters and automatically discards:
-
--   empty lines (regardless of blank or tab characters).
--   lines that start with a punctuation character, one of `!"#$%&'()*+,-./:;<=>?@[\]^_{|}~`
-
+Any configuration file can contain comments, empty lines and parameters. When running, Osmose will scan each line of the configuration file looking for parameters and will automatically discard: empty lines (regardless of blank or tab characters), and lines that start with a punctuation character (i.e. with `!"#$%&'()*+,-./:;<=>?@[\]^_{|}~`)
 
 > [!TIP]
 > For comments, it is recommended to start the line with `#` or `//`
 
-A parameter is formed by the juxtaposition of three elements: **key**, **separator** and **value**.
+# Parameters
 
-### Key
+Any parameter in the configuration file is formed by the juxtaposition of three elements: a **key**, a **separator** and a **value**.
 
-The **key** can be any sequence of characters, without blank or any special characters (dot, hyphen and underscore are accepted). Example of keys:
+## Key
+
+Parameters **key** can be any sequence of characters, without blank or any special characters (dot, hyphen and underscore are accepted). Example of keys:
 
 ``` bash
 simulation.ncpu
 predation.ingestion.rate.max.sp6
 ```
 
-Osmose makes no difference between upper and lower case: `simulation.ncpu`, `simulation.Ncpu`, `Simulation.nCPU`, `SIMULATION.NCPU` designate the same key.
+Osmose makes no difference between upper and lower cases in keys name; `simulation.ncpu`, `simulation.Ncpu`, `Simulation.nCPU`, `SIMULATION.NCPU` refer to the same key.
 
-Keys starting with *`osmose.configuration.`* have a special meaning for the configuration manager. It means that the value of this parameter is the path to another Osmose configuration file and the parameters in that file are to be loaded into the current configuration. This way, instead of having one big configuration file with all the parameters, it is possible to split the parameters into as many files as the user wants.
+## Separators
 
-This process works recursively: a file can contain one or several `osmose.configuration` parameters that point to embedded configuration files, which may also contain one or several `osmose.configuration`parameters, and so on. Osmose handles the sub-configuration file exactly the same way as it handles the main configuration file (same convention for comments, special characters and naming of).
-
-> [!WARNING]
-> Paths parameters are always defined relative to the configuration file in which they are defined
-
-### Separators
-
-The separator can be any of the following characters:
+Separators can be any of the following characters:
 
 -   equals `=`
 -   semicolon `;`
@@ -45,7 +36,7 @@ The separator can be any of the following characters:
 
 Parameters in the same configuration file can have different separators (although it is advisable to be consistent and use the same one). The configuration manager will work out what the delimiter for each parameter.
 
-### Value
+## Value
 
 The value can be any sequence of characters (even empty). The configuration manager does not attempt to interpret the value when loading the configuration files. It simply stores it as a string object. A value can be passed to the configuration manager as:
 
@@ -69,13 +60,15 @@ movement.map0.season = 0, 1, 2, 3, 4, 5
 movement.map0.season : 0 ; 1 ; 2;3;4;5
 ```
 
-and are equivalent for the configuration manager. It can be summarize as:
+These examples are all identical for the configuration manager, and can be summarized as:
 
 ``` bash
 key separator1 value1 separator2 value2 separator2 value3 separator2 value4
 ```
 
 with `separator1` either equal or different from `separator2`.
+
+## Specific cases
 
 ### Decimal separator
 
@@ -87,7 +80,7 @@ Example given: 3.14159265 or 1.618
 
 Any other decimal separator (COMMA for instance as in French locale) will be misunderstood and will unmistakably lead to errors. One must be careful when editing CSV input files (either parameters or time series) with tools such as spreadsheets that may automatically replace decimal separator depending on the locale settings. Future Osmose release might allow the use of specific locale but for now remember that DOT is the only accepted decimal separator.
 
-## CSV input file separator
+### CSV input file separator
 
 Many Osmose parameters are paths to CSV file, for instance:
 
@@ -106,3 +99,15 @@ CSV input file separators can be any of the following characters:
 -   tab `\\t`
 
 Osmose will detect the separator automatically and independently for every CSV file. It means that one CSV input file may be comma separated and an other one may be tab-separated.
+
+# Single or multiple configuration files
+
+Finally, the Osmose offers users the choice to either structure the model parameters into either an unique configuration file or into multiple configuration files. Because the Osmose model requires a lengthy number of parameters that quickly increase according to the number of species involved in the model, module implemented, and other specificity, splitting the configuration file into multiple smaller ones can be more more convenient as it will ease the flow structure, for example by grouping similar parameters together into a specific configuration file. 
+
+This procedure is done by using specific keys starting with *`osmose.configuration.`* in a *main* configuration file. These keys have a special meaning for the configuration manager as their values refer to the path of other *auxiliaries* Osmose configuration files. When running Osmose, the configuration manager will therefore load all parameters from these *auxiliaries* configuration files, and other linked configuration file in presence of one or several `osmose.configuration` key parameter.
+
+> [!WARNING]
+> Paths parameters are always defined relative to the configuration file in which they are defined
+
+> [!TIP]
+> Find the guideline to build your own Osmose configuration script [here](https://github.com/osmose-model/osmose-guidelines/tree/main/Osmose%20Configuration) (Guideline for an Osmose configuration v4.3.3).
