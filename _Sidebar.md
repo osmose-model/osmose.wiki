@@ -64,7 +64,7 @@
 
 ---
 
-- [tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
+- [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
 
 [download]: https://github.com/osmose-model/osmose/wiki/Download-Requirements
 [install]: https://github.com/osmose-model/osmose/wiki/Install-Osmose
