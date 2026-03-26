@@ -6,7 +6,7 @@ The central assumption in OSMOSE is that predation is an opportunistic process, 
 -   size adequacy between the predators and the potential prey (determined by **predator/prey size ratios**); and when the information is available
 -   the accessibility of prey items to predators, which depends on their vertical distribution (this being determined by means of **accessibility coefficients**). Thus, in OSMOSE, the food web structure emerges from local predation and competition interactions.
 
-During the predation mortality process, the predation success rate (`predSuccessRate` attribute) is updated.
+During the predation mortality process, the [predation success rate] (`predSuccessRate` attribute) is updated.
 
 ## Size predation
 
