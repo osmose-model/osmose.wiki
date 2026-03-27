@@ -66,10 +66,10 @@
 ---
 
 - [Calibration](https://github.com/osmose-model/osmose/wiki/Calibration)
-    - ['Install'](https://github.com/osmose-model/osmose/wiki/Calibration:-Install)
-    - ['Optimization method'](https://github.com/osmose-model/osmose/wiki/Calibration:-Optimization)
-    - ['Calibrar description'](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibrar)
-    - ['Calibration process'](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibration)
+    - [Install](https://github.com/osmose-model/osmose/wiki/Calibration:-Install)
+    - [Optimization method](https://github.com/osmose-model/osmose/wiki/Calibration:-Optimization)
+    - [Calibrar description](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibrar)
+    - [Calibration process](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibration)
 
 ---
 
