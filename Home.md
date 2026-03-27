@@ -1,6 +1,6 @@
 
 <div align=center>
-<img src="https://raw.githubusercontent.com/osmose-model/osmose-logos/refs/heads/master/logos-cynara/new-osmose-logo-small.png" >
+<img src="https://raw.githubusercontent.com/osmose-model/osmose-logos/refs/heads/master/logos-cynara/new-osmose-logo-small-nobkg.png" >
 </div>
 
 # Welcome to the Osmose documentation!
