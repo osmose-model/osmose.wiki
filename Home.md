@@ -7,7 +7,7 @@
 
 - [Home](https://github.com/osmose-model/osmose/wiki/Home)
 - [Equations synthesis of Osmose model and modules](https://github.com/osmose-model/osmose-guidelines/blob/main/Osmose_Synthesis_equations-and-parameters/Osmose-model_Equation_and_parameters.md)
-- [Getting started](https://github.com/osmose-model/osmose/wiki/User-Guide)
+- [Getting started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
     - [Download Requirements][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Download-Requirements]
     - [Osmose install][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Osmose-Install]
     - [Datarmor install][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Datarmor-Install]
