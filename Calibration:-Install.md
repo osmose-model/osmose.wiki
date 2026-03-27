@@ -1,4 +1,4 @@
-# Package Install {#sec-package-install}
+# Package Install
 
 To run the calibration, the following packages need to be installed manually.
 
