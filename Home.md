@@ -8,10 +8,10 @@
 - [Home](https://github.com/osmose-model/osmose/wiki/Home)
 - [Equations synthesis of Osmose model and modules](https://github.com/osmose-model/osmose-guidelines/blob/main/Osmose_Synthesis_equations-and-parameters/Osmose-model_Equation_and_parameters.md)
 - [Getting started](https://github.com/osmose-model/osmose/wiki/User-Guide)
-    - [Download Requirements][download]
-    - [Osmose install][install]
-    - [Datarmor install][datarmor]
-    - [Running Osmose][running]
+    - [Download Requirements][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Download-Requirements]
+    - [Osmose install][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Osmose-Install]
+    - [Datarmor install][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Datarmor-Install]
+    - [Running Osmose][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Running-Osmose]
     - [Updating a configuration](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Updating-a-configuration-file)
 - [Osmose inputs][inputs]
     - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
@@ -70,10 +70,12 @@
 
 ---
 
-- [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
+- [Calibration](https://github.com/osmose-model/osmose/wiki/Calibration)
+    - ['Install'](https://github.com/osmose-model/osmose/wiki/Calibration:-Install)
+    - ['Optimization method'](https://github.com/osmose-model/osmose/wiki/Calibration:-Optimization)
+    - ['Calibrar description'](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibrar)
+    - ['Calibration process'](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibration)
 
-[download]: https://github.com/osmose-model/osmose/wiki/Download-Requirements
-[install]: https://github.com/osmose-model/osmose/wiki/Install-Osmose
-[datarmor]: https://github.com/osmose-model/osmose/wiki/Datarmor-Install
-[running]: https://github.com/osmose-model/osmose/wiki/Running-Osmose
-[inputs]: https://github.com/osmose-model/osmose/wiki/Input
+---
+
+- [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)

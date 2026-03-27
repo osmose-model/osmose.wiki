@@ -3,10 +3,10 @@
 - [Home](https://github.com/osmose-model/osmose/wiki/Home)
 - [Equations synthesis of Osmose model and modules](https://github.com/osmose-model/osmose-guidelines/blob/main/Osmose_Synthesis_equations-and-parameters/Osmose-model_Equation_and_parameters.md)
 - [Getting started](https://github.com/osmose-model/osmose/wiki/User-Guide)
-    - [Download Requirements][download]
-    - [Osmose install][install]
-    - [Datarmor install][datarmor]
-    - [Running Osmose][running]
+    - [Download Requirements][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Download-Requirements]
+    - [Osmose install][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Osmose-Install]
+    - [Datarmor install][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Datarmor-Install]
+    - [Running Osmose][https://github.com/osmose-model/osmose/wiki/Getting-Started:-Running-Osmose]
     - [Updating a configuration](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Updating-a-configuration-file)
 - [Osmose inputs][inputs]
     - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
@@ -19,17 +19,13 @@
     - [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization:-NetCDF)
     - [Relative biomass](https://github.com/osmose-model/osmose/wiki/Initialization:-Relative-biomass)
 - [Processes](https://github.com/osmose-model/osmose/wiki/Submodel)
-    - [Incoming flux](https://github.com/osmose-model/osmose/wiki/Influx)
-    - [School initialisation](https://github.com/osmose-model/osmose/wiki/School-Init)
     - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
         - [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy)
         - [Gompertz](https://github.com/osmose-model/osmose/wiki/Growth:-Gompertz)
-    - [LTL Update](https://github.com/osmose-model/osmose/wiki/LTL-Update)
-    - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
-        - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
-        - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
-        - [Gradient based distribution](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements)
     - [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction)
+    - [Incoming flux](https://github.com/osmose-model/osmose/wiki/Influx)
+    - [School initialisation](https://github.com/osmose-model/osmose/wiki/School-Init)
+    - [LTL Update](https://github.com/osmose-model/osmose/wiki/LTL-Update)
     - [Mortality](https://github.com/osmose-model/osmose/wiki/Mortality)
         - [Starvation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Starvation)
         - [Predation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation)
@@ -40,6 +36,10 @@
             - [Additional larva mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Larva-mortality)
             - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Adult-mortality)
         - [Post-reproduction mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Post%E2%80%90reproduction-mortality)
+    - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
+        - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
+        - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
+        - [Gradient based distribution](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements)
 
 ---
 
@@ -65,10 +65,12 @@
 
 ---
 
-- [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
+- [Calibration](https://github.com/osmose-model/osmose/wiki/Calibration)
+    - ['Install'](https://github.com/osmose-model/osmose/wiki/Calibration:-Install)
+    - ['Optimization method'](https://github.com/osmose-model/osmose/wiki/Calibration:-Optimization)
+    - ['Calibrar description'](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibrar)
+    - ['Calibration process'](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibration)
 
-[download]: https://github.com/osmose-model/osmose/wiki/Download-Requirements
-[install]: https://github.com/osmose-model/osmose/wiki/Install-Osmose
-[datarmor]: https://github.com/osmose-model/osmose/wiki/Datarmor-Install
-[running]: https://github.com/osmose-model/osmose/wiki/Running-Osmose
-[inputs]: https://github.com/osmose-model/osmose/wiki/Input
+---
+
+- [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
