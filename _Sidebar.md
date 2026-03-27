@@ -8,7 +8,7 @@
     - [Datarmor install](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Datarmor-Install)
     - [Running Osmose](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Running-Osmose)
     - [Updating a configuration](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Updating-a-configuration-file)
-- [Osmose inputs][inputs]
+- [Osmose inputs](https://github.com/osmose-model/osmose/wiki/Input)
     - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
     - [LTL forcings](https://github.com/osmose-model/osmose/wiki/Input:-LTL-forcings)
     - [Spatial maps](https://github.com/osmose-model/osmose/wiki/Input:-Spatial-maps)
