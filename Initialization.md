@@ -1,4 +1,4 @@
-< this page initially created by Nico (and related pages) should be merged with the new initialisation pages by Ricardo
+<!-- this page initially created by Nico (and related pages) should be merged with the new initialisation pages by Ricardo -->
 # Initialization
 
 In Osmose, there are several initialisation methods:
