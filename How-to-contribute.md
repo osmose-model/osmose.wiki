@@ -13,6 +13,22 @@ There are several good ways to contribute to the wiki:
 - **Add links to missing topics.** Even if you do not want to write the full page yet, adding a link to a page that should exist is a useful way to signal missing documentation and encourage future contributions.
 - **Add helpful callout boxes.** Notes, tips, warnings, and similar remarks are a simple way to make pages easier to skim and more useful to other users.
 
+> [!IMPORTANT]
+> The wiki is now the main source of OSMOSE documentation, so keeping pages clear, accurate, and connected is an important contribution to the project.
+
+> [!NOTE]
+> The wiki does not need to be complete from the start. Pages can begin as short notes and improve progressively as more contributors add details, examples, and clarifications.
+
+> [!TIP]
+> You do not need to write a lot to help. Adding one clarification, one example, or one missing link is already a valuable contribution.
+
+> [!WARNING]
+> Before making major changes to a page, make sure you are not accidentally removing information that may still be useful to others.
+
+> [!CAUTION]
+> Avoid creating duplicate pages on the same topic, as this can make the documentation harder to navigate and maintain.
+
+
 ## If you do not want to edit directly
 
 That is completely fine. A simple way to leave a remark, question, or suggested correction is to add an HTML comment in the page source, for example:
@@ -73,22 +89,21 @@ The OSMOSE wiki uses Markdown, so most edits only need a few simple conventions.
 
 ### Internal wiki links
 
-You can link to another wiki page with standard Markdown:
-
-```md
-[Installation](Installation)
-[Life cycle](Life-cycle)
-```
-
-GitHub wiki links also support the wiki-style syntax:
+GitHub wiki support the wiki-style syntax:
 
 ```md
 [[Installation]]
 [[Life-cycle|Life cycle]]
 [[How-to-contribute|How to contribute]]
 ```
-
 This is especially useful when you want to create a link to a page that does not exist yet, since it helps signal that the topic should eventually be documented.
+
+You can also link to another wiki page with standard Markdown:
+
+```md
+[Installation](Installation)
+[Life cycle](Life-cycle)
+```
 
 ### Comments in page source
 
