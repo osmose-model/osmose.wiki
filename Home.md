@@ -58,7 +58,7 @@
 
 ---
 
-- [Evolutionary module](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module)
+- [Genetic module](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module)
     - [Genetic Inheritance](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Genetic-Inheritance)
     - [Genetic Structure](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Genetic-Structure)
     - [Trait Determinism](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Trait-Determinism)
@@ -71,6 +71,10 @@
 
 - [Equations synthesis of Osmose model and modules](https://github.com/osmose-model/osmose-guidelines/blob/main/Osmose_Synthesis_equations-and-parameters/Osmose-model_Equation_and_parameters.md)
 - [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
+
+---
+
+[[Initialisation]]
 
 ---
 
