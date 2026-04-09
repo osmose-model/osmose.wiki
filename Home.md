@@ -1,94 +1,41 @@
-
 <div align=center>
-<img src="https://raw.githubusercontent.com/osmose-model/osmose-logos/refs/heads/master/logos-cynara/new-osmose-logo-small-nobkg.png" >
+<img src="https://raw.githubusercontent.com/osmose-model/osmose-logos/refs/heads/master/logos-cynara/new-osmose-logo-small-nobkg.png">
 </div>
 
-# Welcome to the Osmose documentation!
+# Welcome to the OSMOSE documentation
 
-Welcome to the OSMOSE documentation wiki. This is a collaborative space, and all contributions are welcome. Whether you want to expand a page, add a useful note, suggest a clarification, or start a new topic, please see [[How-to-contribute|How to contribute]] for a quick guide to the different ways you can help.
+Welcome to the documentation wiki for the [[OSMOSE|OSMOSE]] marine ecosystem model. This wiki is the main place to find documentation on the model itself, its inputs and outputs, its main processes and modules, and the tools needed to develop, run and understand OSMOSE configurations. It is intended both for new users discovering OSMOSE and for more advanced users looking for technical details on a specific component of the model.
 
-[[Full documentation index|Documentation-index]]
+If you are new to OSMOSE, a good place to begin is the [[Getting started|Getting-Started]] section. There you will find the main practical information needed to get started, including [[Download requirements|Getting-Started:-Download-Requirements]], [[OSMOSE install|Getting-Started:-Osmose-Install]], [[Running OSMOSE|Getting-Started:-Running-Osmose]], [[Updating a configuration|Getting-Started:-Updating-a-configuration-file]], and [[Datarmor install|Getting-Started:-Datarmor-Install]].
 
-- [Home](https://github.com/osmose-model/osmose/wiki/Home)
-- [Getting started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
-    - [Download Requirements](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Download-Requirements)
-    - [Osmose install](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Osmose-Install)
-    - [Datarmor install](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Datarmor-Install)
-    - [Running Osmose](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Running-Osmose)
-    - [Updating a configuration](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Updating-a-configuration-file)
-- [Osmose inputs](https://github.com/osmose-model/osmose/wiki/Input)
-    - [Configuration files](https://github.com/osmose-model/osmose/wiki/Input:-Osmose-configuration-files)
-    - [LTL forcings](https://github.com/osmose-model/osmose/wiki/Input:-LTL-forcings)
-    - [Spatial maps](https://github.com/osmose-model/osmose/wiki/Input:-Spatial-maps)
-    - [Accessibility and catchability matrix](https://github.com/osmose-model/osmose/wiki/Input:-Accessibility-and-catchability-matrix)
-    - [Time series](https://github.com/osmose-model/osmose/wiki/Input:-Time-series)
-- [Initialization](https://github.com/osmose-model/osmose/wiki/Initialization)
-    - [Seeding](https://github.com/osmose-model/osmose/wiki/Initialization:-Seeding)
-    - [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization:-NetCDF)
-    - [Relative biomass](https://github.com/osmose-model/osmose/wiki/Initialization:-Relative-biomass)
-- [Processes](https://github.com/osmose-model/osmose/wiki/Submodel)
-    - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
-        - [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy)
-        - [Gompertz](https://github.com/osmose-model/osmose/wiki/Growth:-Gompertz)
-    - [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction)
-    - [Incoming flux](https://github.com/osmose-model/osmose/wiki/Influx)
-    - [School initialisation](https://github.com/osmose-model/osmose/wiki/School-Init)
-    - [LTL Update](https://github.com/osmose-model/osmose/wiki/LTL-Update)
-    - [Mortality](https://github.com/osmose-model/osmose/wiki/Mortality)
-        - [Starvation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Starvation)
-        - [Predation mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation)
-        - [Fishing mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing)
-            - [By-species mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-By-species-mortality)
-            -   [Fisheries](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-Fisheries)
-        - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality)
-            - [Additional larva mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Larva-mortality)
-            - [Additional mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Additional-mortality:-Adult-mortality)
-        - [Post-reproduction mortality](https://github.com/osmose-model/osmose/wiki/Mortality:-Post%E2%80%90reproduction-mortality)
-    - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
-        - [Random distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Random-Distribution)
-        - [Map distribution](https://github.com/osmose-model/osmose/wiki/Movement:-Map-distribution)
-        - [Gradient based distribution](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements)
+This wiki is also a collaborative space, and all contributions are welcome. Whether you want to improve an existing page, add a useful note, clarify a section, or start a new topic, please see [[How to contribute|How-to-contribute]]. The documentation is meant to grow progressively, and contributors should not hesitate to expand pages, improve explanations, or create links to topics that still need to be developed.
 
----
+## About OSMOSE
 
-- [Bioenergetic module](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module)
-    - [Maintenance](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Maintenance)
-    - [Maturation](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Maturation)
-    - [Mortality](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Mortality)
-    - [New-Tissue-Production](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--New-Tissue-Production)
-    - [Reproduction](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:--Reproduction)
-    - [Energy update](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module:-Energy-Uptake)
-    - [Simplified energy](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module:-Simplified-equations)
+If you are looking for a general introduction to the model, start with [[OSMOSE|OSMOSE]]. This page serve as the main entry point for understanding the overall structure, scope, and philosophy of the model. Another useful pages are [[Model concepts|Model-concepts]], [[Glossary|Glossary]], [[Frequently asked questions|FAQ]], or [[Troubleshooting|Troubleshooting]].
 
----
+## Exploring the documentation
 
-- [Genetic module](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module)
-    - [Genetic Inheritance](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Genetic-Inheritance)
-    - [Genetic Structure](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Genetic-Structure)
-    - [Trait Determinism](https://github.com/osmose-model/osmose/wiki/Evolutionary-Module:-Trait-Determinism)
+The documentation is organised around a few main themes. If you are working on model setup and inputs, the [[OSMOSE inputs|Input]] section brings together the main required files and forcing data, including [[Configuration files|Input:-Osmose-configuration-files]], [[LTL forcings|Input:-LTL-forcings]], [[Spatial maps|Input:-Spatial-maps]], [[Accessibility and catchability matrix|Input:-Accessibility-and-catchability-matrix]], and [[Time series|Input:-Time-series]].
 
----
+If you want to understand how the model works internally, the [[Processes|Submodel]] section describes the main simulated processes, including [[Growth|Growth]], [[Reproduction|Reproduction]], [[Incoming flux|Influx]], [[School initialisation|School-Init]], [[LTL update|LTL-Update]], [[Mortality|Mortality]], and [[Movement|Movement]]. For a more general view, see [[Life cycle overview|Life-cycle-overview]] and [[Process interactions|Process-interactions]].
 
-- [Economic module](https://github.com/osmose-model/osmose/wiki/Economic-Module)
+## Advanced modules
 
----
+OSMOSE also includes several specialised modules that extend the core model. These are documented in the pages for the [[Bioenergetic module|Bioenergetic-Module]], [[Genetic module|Evolutionary-Module]], [[Economic module|Economic-Module]], [[Initialisation module|Initialisation]], [[Observation module|Observation]] and [[Fisheries module|Fisheries-Module]]. These sections are especially useful for users interested in more advanced or specific implementations.
 
-- [Equations synthesis of Osmose model and modules](https://github.com/osmose-model/osmose-guidelines/blob/main/Osmose_Synthesis_equations-and-parameters/Osmose-model_Equation_and_parameters.md)
-- [Osmose Tutorials](https://github.com/osmose-model/osmose/wiki/Osmose-tutorials)
+## Calibration
 
----
+For users working on parameter estimation and model fitting, the [[OSMOSE calibration|Calibration]] section gathers the relevant material on calibration workflows and tools. This includes [[Install|Calibration:-Install]], [[Optimisation method|Calibration:-Optimization]], [[Calibrar description|Calibration:-Calibrar]], and [[Calibration process|Calibration:-Calibration]]. You can also see [[Calibration examples|Calibration-examples]] and [[Good practices for calibration|Calibration-good-practices]].
 
-[[Initialisation]]
+## Tutorials and learning material
 
----
+If you prefer to learn through worked examples, the [[OSMOSE tutorials|Osmose-tutorials]] and [[worked case studies|Worked-case-studies]] pages are the main place to look.
 
-- [Calibration](https://github.com/osmose-model/osmose/wiki/Calibration)
-    - [Install](https://github.com/osmose-model/osmose/wiki/Calibration:-Install)
-    - [Optimization method](https://github.com/osmose-model/osmose/wiki/Calibration:-Optimization)
-    - [Calibrar description](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibrar)
-    - [Calibration process](https://github.com/osmose-model/osmose/wiki/Calibration:-Calibration)
+## Release notes
 
----
+Information on model updates and recent changes is available in the [[release notes|Release-Notes]], including notes for specific versions such as [[v4.4.0|Release-Notes:-v4.4.0]]. This part of the wiki helps track how the model and its documentation evolve over time.
 
-- [Release notes](https://github.com/osmose-model/osmose/wiki/Release-Notes)
-    - [v4.4.0](https://github.com/osmose-model/osmose/wiki/Release-Notes:-v4.4.0)
+## Full documentation index
+
+For a complete page tree, see the [[full documentation|Documentation-index]] index. This index is intended as a more exhaustive map of the wiki, while the present page serves as a general entry point to the documentation.
