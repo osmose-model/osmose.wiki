@@ -6,18 +6,19 @@ The wiki is meant to grow collaboratively over time, and contributors should not
 
 There are several good ways to contribute to the wiki:
 
-- **Expand an existing page.** Add explanations, examples, clarifications, references, or missing details.
-- **Fix or improve wording.** If something is hard to follow, make it clearer.
-- **Leave a note for others.** If you are not comfortable editing the text directly, you can leave an HTML comment in the source as a lightweight editorial note.
-- **Create a new page.** If a topic deserves its own page, go ahead and make one.
-- **Add links to missing topics.** Even if you do not want to write the full page yet, adding a link to a page that should exist is a useful way to signal missing documentation and encourage future contributions.
-- **Add helpful callout boxes.** Notes, tips, warnings, and similar remarks are a simple way to make pages easier to skim and more useful to other users.
+- **Expand an existing page.** If a page is incomplete or unclear, you can open it and click **Edit** to add explanations, examples, clarifications, references, or missing details.
+- **Fix or improve wording.** If something is hard to follow, feel free to rephrase it to make it clearer and easier to read.
+- **Leave a note for others.** If you are not comfortable editing the text directly, you can leave an HTML comment in the source as a lightweight editorial note, for example: `<!-- This section may need an example -->`
+- **Create a new page.** If a topic deserves its own page, you can create it from the wiki by clicking **New Page**, then adding a title and content.
+- **Add links to missing topics.** Even if you do not want to write the full page yet, adding a link to a page that should exist is already a useful contribution. In GitHub wikis, you can do this with `[[Page-name]]`, or with `[[Page-name|display text]]` if you want the link text to read differently. This is a simple way to highlight missing documentation and encourage someone to develop that page later.
+- **Add helpful callouts.** Notes, tips, warnings, and similar callouts are also a useful way to improve pages by highlighting key information for readers.
+
 
 > [!IMPORTANT]
 > The wiki is now the main source of OSMOSE documentation, so keeping pages clear, accurate, and connected is an important contribution to the model.
 
 > [!NOTE]
-> The wiki does not need to be complete from the start. Pages can begin as short notes and improve progressively as more contributors add details, examples, and clarifications.
+> The wiki does not need to be complete from the start. Pages can begin as short notes and improve progressively as more contributors add details, examples, and clarifications. 
 
 > [!TIP]
 > You do not need to write a lot to help. Adding one clarification, one example, or one missing link is already a valuable contribution.
