@@ -1,7 +1,3 @@
-# OSMOSE initialisation
-
-Technical description and user documentation for the OSMOSE initialisation module.
-
 ## Overview
 
 - [[Summary]]
