@@ -14,7 +14,7 @@ There are several good ways to contribute to the wiki:
 - **Add helpful callout boxes.** Notes, tips, warnings, and similar remarks are a simple way to make pages easier to skim and more useful to other users.
 
 > [!IMPORTANT]
-> The wiki is now the main source of OSMOSE documentation, so keeping pages clear, accurate, and connected is an important contribution to the project.
+> The wiki is now the main source of OSMOSE documentation, so keeping pages clear, accurate, and connected is an important contribution to the model.
 
 > [!NOTE]
 > The wiki does not need to be complete from the start. Pages can begin as short notes and improve progressively as more contributors add details, examples, and clarifications.
