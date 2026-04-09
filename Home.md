@@ -7,6 +7,8 @@
 
 Welcome to the OSMOSE documentation wiki. This is a collaborative space, and all contributions are welcome. Whether you want to expand a page, add a useful note, suggest a clarification, or start a new topic, please see [[How-to-contribute|How to contribute]] for a quick guide to the different ways you can help.
 
+[[Documentation-index|Full documentation index]]
+
 - [Home](https://github.com/osmose-model/osmose/wiki/Home)
 - [Getting started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
     - [Download Requirements](https://github.com/osmose-model/osmose/wiki/Getting-Started:-Download-Requirements)
