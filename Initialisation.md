@@ -1,14 +1,14 @@
 ## Overview
 
 - [[Summary]]
-- [[1.-Introduction]]
-- [[2.-Conceptual-background]]
-- [[3.-Overview-of-initialisation-methods-in-OSMOSE-4.4]]
-- [[4.-Reconstructed-population-level-initialisation]]
-- [[5.-Other-implemented-initialisation-methods]]
-- [[6.-User-guidance-and-parameter-documentation]]
-- [[7.-Limitations-and-outlook]]
-- [[8.-Conclusion]]
+- [[Introduction]]
+- [[Conceptual-background]]
+- [[Overview-of-initialisation-methods-in-OSMOSE-4.4]]
+- [[Reconstructed-population-level-initialisation]]
+- [[Other-implemented-initialisation-methods]]
+- [[User-guidance-and-parameter-documentation]]
+- [[Limitations-and-outlook]]
+- [[Conclusion]]
 
 ## Appendices
 
