@@ -18,7 +18,7 @@ It follows (see justification in the next section) that the allelic
 values $A_{Z, l, k}$  of the $n_{Z, l}$  alleles of locus $l$  initially present in the population are randomly drawn from a normal
 distribution $N\left(0, \dfrac{\sigma^2_{A, Z}(0)}{2 l_Z}\right)$
 ([SK12](#SK12)). This allelic model defines allelic values as deviations
-around the initial genotypvic mean $\overline{G_Z}(0)$ of the population and allows for heterogeneous allelic values
+around the initial genotypic mean $\overline{G_Z}(0)$ of the population and allows for heterogeneous allelic values
 across loci coding for the same trait, many of them with minor effects and a few ones with major effects.
 
 Similarly, the neutral part of the genome is described by $l_b$  neutral loci, each of which has a pool
