@@ -1,9 +1,7 @@
 ## Incoming flux
 
-Some species might not do the full life cycle within the simulated domain (reproduce outside the domain for example). For such species, one way
-to take them into account is to include a flux of schools with user-defined age or length at specific time of the year. This is done by setting either the
-`flux.incoming.byDt.byAge.file.sp#` or `flux.incoming.byDt.bySize.file.sp#` parameters,
-which are the paths of the CSV files containing the input flux.
+Some species might not complete their full life cycle within the simulated domain (reproduce outside the domain for example). For such species, one way
+to take them into account is to include a flux of schools with user-defined age or length at a specific time of the year. This is done by setting either the `flux.incoming.byDt.byAge.file.sp#` or `flux.incoming.byDt.bySize.file.sp#` parameters, which are the paths of the CSV files containing the input flux.
 
 It provides the biomass (in tons) for the given size or age classes and must be as follows:
 
@@ -48,7 +46,7 @@ graph TD;
 
 In the above example, there are 4 age classes: `[0 2[`, `[2 3[`, `[3 4[` and `[4 lifespan[`. Osmose will compute the
 incoming age at the middle of the interval (i.e. 1 year, 2.5 year, 3.5 year, etc). For the first time step, Osmose will
-therefore input 500 tons of 2.5 year-old school and 800 tons of 3.5 year school.
+therefore input 500 tons of 2.5 year-old schools and 800 tons of 3.5 year schools.
 
 The values of the time step (leftmost column) does not matter. Osmose assumes there is one line per time step. The number of time
 steps in the CSV file must be a multiple of the number of time steps per year. If the time series is shorter than the duration
@@ -64,7 +62,7 @@ abundance $\dfrac{A}{N_{school}}$ are created (cf. @fig-mermaid-influx).
 
 {{< include  submodel/_static/mermaid/influx.md >}}
 
-Size-classes are handled the same way than age classes, except that the last size-class covers the `[4, Linf[` interval.
+Size-classes are handled the same way as age classes, except that the last size-class covers the `[4, Linf[` interval.
 
 >[!CAUTION]
 >The incoming biomass should be calibrated.
