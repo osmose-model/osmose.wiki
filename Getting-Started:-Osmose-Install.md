@@ -1,7 +1,7 @@
 
 # Installing Osmose
 
-The Osmose model is provided as a combination of a Java numerical core (referred to as Osmose Java), linked to an Osmose R package (referred to as Osmose R). The code is available on a [GitHub repository](https://github.com/osmose-model/osmose).
+The Osmose model is provided as a combination of a Java numerical core (referred to as Osmose Java) linked to an Osmose R package (referred to as Osmose R). The code is available on a [GitHub repository](https://github.com/osmose-model/osmose).
 
 It is strongly recommended to install Osmose from R, in order to have access to all the features provided
 by the package. There are several ways to install Osmose from the Git repository.
@@ -15,11 +15,19 @@ First, open an R session (by typing ``R`` from a terminal or CMD prompt). In the
 library(devtools)
 install_github("osmose-model/osmose/")
 ```
+## Install using ``pak``
 
-This will download the latest commit from the ``master`` branch and use it to compile the Osmose package.
+As ``devtools::install_github()`` was deprecated in version 2.5.0, the suggested install method is to use ``pak()`` from the ``pak`` library. As above, open an R session (by typing ``R`` from a terminal or CMD prompt). In the R console, type:
+
+```R
+library(pak)
+pak("osmose-model/osmose/")
+```
+
+Both of these methods will download the latest commit from the ``master`` branch and use it to compile the Osmose package.
 
 > [!NOTE]
-> The ``devtools`` package is required
+> The ``devtools`` or ``pak`` packages are required.
 
 
 ## Install from RStudio
@@ -33,7 +41,7 @@ Once the project is open, click on the
 `Build & Reload` button to install the package.
 
 > [!NOTE]
-> The ``devtools`` package need to be installed.
+> The ``devtools`` package needs to be installed.
 
 
 ## Java executable
@@ -42,8 +50,7 @@ When installing the Osmose R package, no java executable is provided. The latter
 the R package when the ``run_osmose`` package function is called.
 
 The location where the executables are to be downloaded must be specified in a ``.Renviron`` file (see
-[this article](https://support.posit.co/hc/en-us/articles/360047157094-Managing-R-with-Rprofile-Renviron-Rprofile-site-Renviron-site-rsession-conf-and-repos-conf) for a description of ``.Renviron``
-files).
+[this article](https://support.posit.co/hc/en-us/articles/360047157094-Managing-R-with-Rprofile-Renviron-Rprofile-site-Renviron-site-rsession-conf-and-repos-conf) for a description of ``.Renviron`` files).
 
 Create or edit the ``.Renviron`` file and set the ``OSMOSE_DIR`` variable to your destination folder. For example:
 
@@ -51,8 +58,7 @@ Create or edit the ``.Renviron`` file and set the ``OSMOSE_DIR`` variable to you
 OSMOSE_DIR=/home/barrier/Work/codes/osmose-executables
 ```
 
-If no ``.Renviron`` file exists or if the ``OSMOSE_DIR`` variable does not exist, the Java executables are downloaded to a temporary folder anytime the ``run_osmose``
-function is called.
+If no ``.Renviron`` file exists or if the ``OSMOSE_DIR`` variable does not exist, the Java executables are downloaded to a temporary folder anytime the ``run_osmose`` function is called.
 
 Note that the Java executables are available in the [Releases](https://github.com/osmose-model/osmose/releases) section
 of the Github repository. The Java executables are named ``osmose-X.Y.Z-jar-with-dependencies.jar``,
@@ -69,13 +75,13 @@ by Osmose (NetCDF, etc.).
     id4([Does executable for vX.Y.Z exist?])
     id5(Use executable for vX.Y.Z)
     id0 --> id1
-    id1 -->|no| id2
-    id1 -->|yes| id4
-    id4 -->|no| id3
+    id1 -->|No| id2
+    id1 -->|Yes| id4
+    id4 -->|No| id3
 
     id3 --> id5
     id2 --> id5
-    id4 -->|yes| id5
+    id4 -->|Yes| id5
 
 ```
 
@@ -119,7 +125,7 @@ R CMD INSTALL .
 
 
 > [!NOTE]
-> The ``devtools`` package need to be installed.
+> The ``devtools`` package needs to be installed.
 
 
 During this operation, the Java executable, which was stored in the `inst` folder, will be copied into the R libs folder. **Therefore,
