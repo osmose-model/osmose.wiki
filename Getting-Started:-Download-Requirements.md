@@ -1,16 +1,20 @@
 # Download requirements
 
-In this section you will find the list of softwares and libraries that are required to use the full capabilities of the Osmose model.
+In this section you will find the list of software and libraries that are required to access the full capabilities of the Osmose model.
 
 ## Download Java
 
-Since the Osmose numerical core is coded in Java, let us clarify some of the acronyms related to the Java technologies.
+Since the Osmose numerical core is coded in Java you will need to download a version of this, but first let us clarify some of the acronyms related to the Java technologies.
+
+### Definitions
 
 -   `JVM`: Java Virtual Machine. This is a set of software programs that interprets the Java byte code.
 
 -   `JRE`: Java Runtime Environment. This is a kit distributed by Sun for running Java programs. A `JRE` provides a `JVM` and some basic Java libraries. **A JRE is required to run Osmose**.
 
 -   `JDK` or `SDK`: Java (or Software) Development Kit used by the programmer. It provides a `JRE`, a compiler, useful programs, examples and the source of the API (Application Programming Interface: some standard libraries). **A JDK is required if the precompiled Java binaries are not used**
+
+### Download Suggestions
 
 We strongly recommend the OpenJDK suite, available from <https://jdk.java.net/> :
 
