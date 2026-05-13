@@ -1,6 +1,6 @@
 ## Spatial distribution
 
-At each time-step, the spatial distribution of fished is randomly changed based either based on distribution maps or based on random walk processes.
+At each time-step, the spatial distribution of fish is randomly changed either based on distribution maps or based on random walk processes.
 
 The displacement mode is defined through the `movement.distribution.method.sp#`, whose values are either `random`, `maps` or `gradients`.
 
