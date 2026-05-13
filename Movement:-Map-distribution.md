@@ -1,10 +1,10 @@
 ### Map definition
 
-Maps distribution is activated when the `movement.distribution.method.spX` parameter is set to `maps`.
+Map distributions are activated when the `movement.distribution.method.spX` parameter is set to `maps`.
 
 Species distribution maps can generally be obtained from niche modelling.
 
-A single map distribution can be defined either using CSV or NetCDF files
+A single map distribution can be defined either using CSV or NetCDF files.
 
 *CSV maps parameters*
 
@@ -34,7 +34,7 @@ A single map distribution can be defined either using CSV or NetCDF files
 
 One map is associated to a unique species for a given age span, year span and season. The full spatial distribution of a species can be represented using as many maps as necessary to cover different age spans and/or year spans and/or seasons. Let's now have a look at each parameter in detail.
 
-Note that the CSV file has the same number of lines and columns as the OSMOSE grid. The distribution area can be defined using either a presence/absence map (1 for presence, 0 for absence) or a map of probability of presence (containing values ranging from 0 to values \<1).
+Note that the CSV file has the same number of rows and columns as the OSMOSE grid. The distribution area can be defined using either a presence/absence map (1 for presence, 0 for absence) or a map of probability of presence (containing values ranging from 0 to values \<1).
 
 The same CSV file can be used to define different maps.
 
@@ -88,7 +88,7 @@ same map or should "jump" to an other map (e.g. eggs map to juvenile map or adul
 
 In the latter case (change of map), the schools are relocated randomly in the new map. The cell selection algorithm is as follows:
 
-- A random cell ocean is selected, whose probability value is $P(i, j)$
+- A random cell is selected, whose probability value is $P(i, j)$
 - A random number is drafted, which is called $R$.
 - If $P(i, j) < R \times P_{max}$, the operation is repeated. Else, the cell is selected.
 
