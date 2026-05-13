@@ -1,10 +1,10 @@
 # Spatial maps
 
-The spatial dynamics of Osmose (species distribution, fishing dynamics, etc.) can be configured either using CSV or NetCDF files
+The spatial dynamics of Osmose (species distribution, fishing dynamics, etc.) can be configured either using CSV or NetCDF files.
 
-Each line of the CSV file represents a given latitude, and each column represents a given longitude.
+Each line of the CSV file represents a given latitude and each column represents a given longitude.
 
-In the CSV file, the land cell must either have negative or `NA` values.
+In the CSV file, the land cells must either have negative or `NA` values.
 
 > [!WARNING]
 > The land cells (`NA`values), the number of lines (longitudes) and columns (latitudes) must be consistent with the lower trophic level (LTL) forcing file!
