@@ -20,7 +20,7 @@ Additional parameters can be provided:
 
 - `mortality.additional.larva.rate.multiplier.spX` provides a multiplier to the mortality rate. If not defined, then the multiplier value is 1.
 
-- `mortality.additional.larva.rate.seasonality.file.spX` or `mortality.additional.larva.rate.seasonality` provides a CSV file or a time-series containing multiplier, for each time-step, to modulate the annual larva time-series. When none of these parameters are defined, the multiplier will be set to 0.
+- `mortality.additional.larva.rate.seasonality.file.spX` or `mortality.additional.larva.rate.seasonality` provides a CSV file or a time-series containing multipliers, for each time-step, to modulate the annual larva time-series. When none of these parameters are defined, the multiplier will be set to 0.
 
 With all these parameters, the larva mortality rate for a given time-step is given by:
 
@@ -28,11 +28,11 @@ $$
 L(t) = \frac{M \times S(t) \times F_{add}(y)}{N_{step/year}}
 $$
 
-with $M$ the multiplier, $S(t)$ the seasonal modulation of mortality, $t$ the time-step and $y$ the current year, and $N_{step/year}$ the number of time steps in a year.
+where $M$ is the multiplier, $S(t)$ the seasonal modulation of mortality, $t$ the time-step and $y$ the current year and $N_{step/year}$ the number of time steps in a year.
 
 An additional parameter allows to consider density-dependent mortality rate:
 
-- `mortality.additional.larva.referencedensity.spX` allows to take into account density dependance in the larval mortality. This parameter $K$ is the spawning stock biomass (SSB) used to define the strength of density-dependent larval mortality. At $SSB = K$, larval survival is reduced by 50% relative to the low-density survival. For the purpose of this calculation, SSB is the sum of biomass of all mature schools (male and female) of the species.
+- `mortality.additional.larva.referencedensity.spX` takes into account density dependance in the larval mortality. This parameter $K$ is the spawning stock biomass (SSB) used to define the strength of density-dependent larval mortality. At $SSB = K$, larval survival is reduced by 50% relative to the low-density survival. For the purpose of this calculation, SSB is the sum of biomass of all mature schools (male and female) of the species.
 
 In this case, a correction is applied to the larval mortality:
 
@@ -40,7 +40,7 @@ $$
 C(t) = L(t) \times a(t) \times \frac{SSB}{K}
 $$
 
-with $a(t) = \log(2)/L(t)$
+where $a(t) = \log(2)/L(t)$
 
 and the new larva mortality rate is given by
 
@@ -49,10 +49,10 @@ L_{cor}(t) = L(t) + C(t)
 $$
 
 >[!TIP]
-> For more details on density-dependence mortality, see issue [#59](https://github.com/osmose-model/osmose-private/issues/59)
+> For more details on density-dependence mortality, see issue [#59](https://github.com/osmose-model/osmose-private/issues/59).
 
 >[!WARNING]
-> In the following implementation, the value of $C(t)$ is independent of $L(t)$. However, the current implementation allows for future new parameterizations of $a(t)$
+> In the following implementation, the value of $C(t)$ is independent of $L(t)$. However, the current implementation allows for future new parameterisations of $a(t)$
 
 ##  Constant neonate mortality rate
 
@@ -69,7 +69,7 @@ Additional parameters can be provided:
 
 - `mortality.additional.neonate.rate.multiplier.spX` provides a multiplier to the mortality rate. If not defined, then the multiplier value is 1.
 
-- `mortality.additional.neonate.rate.seasonality.file.spX` or `mortality.additional.neonate.rate.seasonality` provides a CSV file or a time-series containing multiplier, for each time-step, to modulate the annual neonate time-series. When none of these parameters are defined, the multiplier will be set to 0.
+- `mortality.additional.neonate.rate.seasonality.file.spX` or `mortality.additional.neonate.rate.seasonality` provides a CSV file or a time-series containing multipliers, for each time-step, to modulate the annual neonate time-series. When none of these parameters are defined, the multiplier will be set to 0.
 
 For each time-step, the neonate mortality rate that will be applied to a school is:
 
@@ -77,7 +77,7 @@ $$
 F_{add}(t) = \frac{M \times S(t) \times F_add(y)}{N_{step/year}}
 $$
 
-with $t$ the time-step and $y$ the current year, and $N_{step/year}$ the number of time steps in a year.
+where $t$ is the time-step, $y$ the current year and $N_{step/year}$ the number of time steps in a year.
 
 >[!WARNING]
 > No density-dependence is possible with `neonate` mortality.
