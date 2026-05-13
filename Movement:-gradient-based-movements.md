@@ -4,11 +4,11 @@ The discrete gradient movement model is activated when the `movement.distributio
 
 ### Rationale
 
-This movement formulation provides a spatially explicit, probabilistic approach that combines **directed displacement** toward areas of higher local suitability with a **random walk** that allows diffusion and exploration.
+This movement formulation provides a spatially explicit, probabilistic approach that combines **directed displacement** towards areas of higher local suitability with a **random walk** that allows diffusion and exploration.
 
 Each school moves at each time step to a neighbouring grid cell, with transition probabilities depending on the habitat-suitability field. This allows for emergent collective patterns such as aggregation in high-suitability regions and dispersal when conditions deteriorate.
 
-The model is designed as an alternative to the legacy random movement algorithm in OSMOSE, providing finer control of **local movement**, **exploration rate**, and **sensitivity to spatial gradients**.
+The model is designed as an alternative to the legacy random movement algorithm in OSMOSE, providing finer control of **local movement**, **exploration rate** and **sensitivity to spatial gradients**.
 
 Therefore, the same map parameters are used:
 
