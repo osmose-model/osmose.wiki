@@ -67,8 +67,7 @@ If using BASH, type:
 ```
 
 > [!TIP]
-> To make Conda permanently available, you can add the line above commands to your `~/.cshrc` or `~/.bashrc` files.
-file
+> To make Conda permanently available, you can add the lines above to your `~/.cshrc` or `~/.bashrc` files.
 
 
 ## Cloning the code
@@ -124,7 +123,7 @@ install.packages(c("BB", "cmaes", "DEoptim", "dfoptim", "GenSA", "optimx", "pso"
 
 ## Installing calibrar
 
-Leave the R console and download and install calibrar as follows:
+Leave the R console to download and install calibrar as follows:
 
 ```bash
 wget https://github.com/roliveros-ramos/calibrar/archive/refs/heads/master.zip -O calibrar.zip
@@ -140,7 +139,7 @@ To compile the Osmose Java code on Datarmor, you will need to use the ``maven`` 
 conda activate maven
 ```
 
-Then, go in the ``osmose`` folder and type:
+Then, go to the ``osmose`` folder and type:
 
 ```bash
 mvn package
@@ -166,7 +165,7 @@ If you plan using the Datarmor JupyterHub, first activate the `jupyterhub` envir
 conda activate jupyterhub
 ```
 
-open an R console and type:
+Open an R console and type:
 
 ```R
 install.packages("IRkernel")
