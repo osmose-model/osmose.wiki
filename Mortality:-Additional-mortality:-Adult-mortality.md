@@ -12,8 +12,8 @@ There are different ways to implement additional mortality for feeding fish:
 In this case, additional mortality varies on a yearly basis. Three parameters control this yearly variability:
 
 - `mortality.additional.rate.spX` provides the mortality rate (in $year^{-1}$)
-- `mortality.additional.rate.log.spX`: provides the value **in log** mode
-- `mortality.additional.rate.shift.spX` provides the years when the value change
+- `mortality.additional.rate.log.spX` provides the value **in log** mode
+- `mortality.additional.rate.shift.spX` provides the years when the value changes
 
 >[!CAUTION]
 > Only one of the `mortality.additional.rate.spX` or `mortality.additional.rate.log.spX` must be defined!
@@ -28,7 +28,7 @@ Additional parameters can be provided:
 
 - `mortality.additional.rate.multiplier.spX` provides a multiplier to the mortality rate. If not defined, then the multiplier value is 1.
 
-- `mortality.additional.rate.seasonality.file.spX` or `mortality.additional.rate.seasonality` provides a CSV file or a time-series containing multiplier, for each time-step, to modulate the annual larva time-series. When none of these parameters are defined, the multiplier will be set to 0.
+- `mortality.additional.rate.seasonality.file.spX` or `mortality.additional.rate.seasonality` provides a CSV file or a time-series containing multipliers, for each time-step, to modulate the annual larva time-series. When none of these parameters are defined, the multiplier will be set to 0.
 
 With all these parameters, the larva mortality rate for a given time-step is given by:
 
@@ -83,7 +83,7 @@ Time;0;5;10;1e50
 23;0.1;0.01;0.003;0.001
 ```
 
-The first column indicates the time-step, even though it is not explicitely used by Osmose. The first raw provides the class values (in $years$ or $cm$ depending on whether age or size class is used).
+The first column indicates the time-step, even though it is not explicitely used by Osmose. The first row provides the class values (in $years$ or $cm$ depending on whether age or size class is used).
 
 >[!CAUTION]
 > We strongly advise that the first class is 0 and the last class is $\infty$, to insure that all the schools fall within one class or another
