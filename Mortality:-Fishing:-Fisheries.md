@@ -1,20 +1,20 @@
 # Fisheries 
 
-Osmose includes a fisheries module that allows to compute a by-gear fishing mortality rather than a by-species mortality.
+Osmose includes a fisheries module that allows the computation of by-gear fishing mortality rather than by-species mortality.
 
-It is activated if the parameter `module.multispecies.fisheries.enabled` is to True and if the `simulation.nfisheries` parameter is $> 0$.
+It is activated if the parameter `module.multispecies.fisheries.enabled` is True and if the `simulation.nfisheries` parameter is $> 0$.
 
-In this mode, each fisheries should be parameterized. 
+In this mode, each fisheries should be parameterised. 
 
 >[!CAUTION]
->Using this mode is compulsory to use the new calibration methodology
+>Using this mode is compulsory with the new calibration methodology.
 
 ## Fishing mortality rates
 
 Fisheries mortality time-series for each gear are now the product of three components:
 
 - A vector of fishing mortality rates associated with fishing periods, $F_{period}$
-- A vector of seasonality values, which provides the time-variation of the fishing effort during a given season, $F_{season}$
+- A vector of seasonality, which provides the time-variation of the fishing effort during a given season, $F_{season}$
 - A vector of multipliers, which provides a multiplication factor, $F_{base}$.
 
 Therefore, for a given time-step $t$, the value of the fishing mortality for a given fleet would be:
@@ -25,7 +25,7 @@ $$
 
 
 Since the parameterisation is a bit tricky, a parameter (`fisheries.check.enabled`) allows to control whether the values of $F$,
-$F_{period}$, $F_{season}$ and $F_{base}$ should be saved. It allows to control that the given time-series are as expcted.
+$F_{period}$, $F_{season}$ and $F_{base}$ should be saved. It allows the user to ensure that the given time-series are as expected.
 
 ### Fishing base
 
@@ -37,8 +37,8 @@ The fishing base mortality multiplier ($F_{base}$) is provided as regime shifts.
 | fisheries.rate.base.shift.fsh#        |  Years of the regime shifts.                 |
 | fisheries.rate.base.log.enabled.fsh#  |  True if fisheries are provided in logscale. |
 
-If one value is provided in `fisheries.rate.base.fsh#`, this value will be used during all the simulation.
-If $N$ values are provided, then the `fisheries.rate.base.shift.fsh#` parameter must contain $N-1$ values, which are the years of the regime shifts.
+If one value is provided in `fisheries.rate.base.fsh#`, this value will be used during the whole simulation.
+If $N$ values are provided, then the `fisheries.rate.base.shift.fsh#` parameter must contain $N-1$ values, which are the years when regime shifts.
 
 ### Fishing period
 
@@ -67,7 +67,7 @@ In order to distribute the fishery mortality over the season, the user can defin
 | fisheries.seasonality.fsh#       |  Array of fishing seasonality. Must contain $\frac{N_{step/year}}{N_{season}}$       |
 | fisheries.seasonality.file.fsh#  |  File containing the fishing seasonalities (must contain $N_{step}$ values)          |
 
-In the first case, the same seasonality will be applied for each fishing season. Imagine that we have 24 time-steps per year and two fishing season (with no offeset, top of figure {numref}`fig-fperiod`),
+In the first case, the same seasonality will be applied for each fishing season. Imagine that we have 24 time-steps per year and two fishing seasons (with no offset, top of figure {numref}`fig-fperiod`),
 then the seasonality provided should contain 12 values, which would apply for the active fishing period (green zone).
 
 In the latter case, it is up to the user to generate the proper time series and to store it in a file.
@@ -148,13 +148,13 @@ fisheries.seasonality.fsh0;0.1,0.2,0.5,0.2,0,0,0,0
 | fisheries.selectivity.l75.shift.fsh#   |  Array containing the $L_{75}$ shift periods                                                 |
 | fisheries.selectivity.l75.fsh#         |  $L_{75}$ (one value per shift period).                                                      |
 
-Note that `type`, `a50`, `l50` and `l75` are parameterized in the same way.
+Note that `type`, `a50`, `l50` and `l75` are parameterised in the same way.
 If the `.file` parameter is defined, then it is used. If it is not set, then values are defined by using the other two parameters.
-The `shift` array contains thresholds, where the values are to change.
+The `shift` array contains thresholds, when the values are to change.
 
 The selectivity type must contain 0 (knife-edge), 1 (sigmoid), 2 (Gaussian) or 3 (log-normal).
 
-If one of the `a50` parameter, it is assumed that age selectivity is used.
+If one of the `a50` parameters is given, it is assumed that age selectivity is used.
 
 >[!WARNING]
 >Only knife-edge selectivity can be used with age.
@@ -205,11 +205,11 @@ $$
 \sigma = \frac{L_{75} - L_{50}}{q_{75}}
 $$
 
-with $q_{75}$ is the inverse cumulative standard normal distribution for the 75th percentile.
+where $q_{75}$ is the inverse cumulative standard normal distribution for the 75th percentile.
 
 ## Catchability
 
-Fishery cathabilities are parameterized in a similar way as predation accessibility matrix.
+Fishery catchabilities are parameterised in a similar way as predation accessibility matrix.
 
 | Parameter                                | Description                                                                         |
 | ---------------------------------------- | ----------------------------------------------------------------------------------- |
@@ -220,11 +220,11 @@ Fishery cathabilities are parameterized in a similar way as predation accessibil
 | fisheries.catchability.finalYear.cat#    |  Last year when the catchability matrix should be used (if year list not provided)  |
 | fisheries.catchability.steps.cat#        |  List of steps within a year when the catchability should be used.                  |
 
-Fishery catchabilities should be provided as a CSV file, with fisheries as column (predators) and species (background and focal) as rows (preys). If
+Fishery catchabilities should be provided as a CSV file, with fisheries as columns (predators) and species (background and focal) as rows (preys). If
 the first parameter (`fisheries.catchability.file`) is found, then this catchability matrix will be used over the entire simulation.
 
-If this parameter is not found, Osmose will assume that catchability matrixes may vary over time. It will therefore look for all the `fisheries.catchability.file.cat#` parameters. Each catchability matrix
-should be associated with time-indications, which specifies on which year (interannual variability) and which time-steps (seasonal variabillity) this catchability matrix should be used.
+If this parameter is not found, Osmose will assume that catchability matrices may vary over time. It will therefore look for all the `fisheries.catchability.file.cat#` parameters. Each catchability matrix
+should be associated with time-indications, which specify which year (interannual variability) and time-steps (seasonal variabillity) this catchability matrix should be used.
 
 >[!WARNING]
 >Note that the `#` here is not related to the one of fisheries.
@@ -232,7 +232,7 @@ should be associated with time-indications, which specifies on which year (inter
 
 ## Discards
 
-There is also the possibility to define fisheries discards. It is defined in the same way as catchabilies (cf above for a detailed description of the parameters).
+There is also the possibility to define fisheries discards. It is defined in the same way as catchabilities (cf above for a detailed description of the parameters).
 
 | Parameters                           | Description                                                        |
 | ------------------------------------ | ------------------------------------------------------------------ |
@@ -243,7 +243,7 @@ There is also the possibility to define fisheries discards. It is defined in the
 | fisheries.discards.years.dis#        |  List of years when the catchability should be used.               |
 | fisheries.discards.steps.dis#        |  List of steps within a year when the catchability should be used. |
 
-Fishery discards should be provided as a CSV file, with fisheries as column (predators) and species (background and focal) as rows (preys).
+Fishery discards should be provided as a CSV file, with fisheries as columns (predators) and species (background and focal) as rows (preys).
 
 >[!NOTE]
->It is possible to mimic the by-species implementation with the by-gear one, by provinding a diagonal catchability matrix and knife-edge selectivities
+>It is possible to mimic the by-species implementation with the by-gear one, by provinding a diagonal catchability matrix and knife-edge selectivities.
