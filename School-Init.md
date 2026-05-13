@@ -2,7 +2,7 @@
 
 The school initialisation process allows to reset some variables at the beginning of the time steps.
 
-These variales and their value after the initialization are listed below:
+These variales and their values after the initialisation are listed below:
 
 |         Variable               |  Value                                         |
 | ------------------------------ | ---------------------------------------------- |
