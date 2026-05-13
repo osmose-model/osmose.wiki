@@ -1,8 +1,8 @@
 # Predation mortality
 
-The central assumption in OSMOSE is that predation is an opportunistic process, which depends on:
+The central assumption of OSMOSE is that predation is an opportunistic process, which depends on:
 
--   the overlap between predators and potential prey items in the horizontal dimension
+-   the overlap between predators and potential prey items in the horizontal dimension (spatial overlap)
 -   size adequacy between the predators and the potential prey (determined by **predator/prey size ratios**); and when the information is available
 -   the accessibility of prey items to predators, which depends on their vertical distribution (this being determined by means of **accessibility coefficients**). Thus, in OSMOSE, the food web structure emerges from local predation and competition interactions.
 
@@ -10,13 +10,13 @@ During the predation mortality process, the [[predation success rate]] (`predSuc
 
 ## Size predation
 
-Size-predation matrix is controlled by two parameters. The predator school $S_{pred}$ can only feed on prey schools whose length belongs to a given interval:
+The size-predation matrix is controlled by two parameters. The predator school $S_{pred}$ can only feed on prey schools whose length belongs to a given interval:
 
 $$
 R_{max} < \frac{L_{pred}}{L_{prey}} \le R_{min}
 $$
 
-with $R_{min}$ and $R_{max}$ the maximum and minimum predator/prey size ratios. Reorganizing this inequality, we obtain:
+where $R_{min}$ and $R_{max}$ are the maximum and minimum predator/prey size ratios. Reorganizing this inequality, we obtain:
 
 $$
 \frac{L_{pred}}{R_{min}} \le L_{prey} < \frac{L_{pred}}{R_{max}}
@@ -40,9 +40,9 @@ $$
 | predation.predPrey.sizeRatio.min.sp# | Array of :math:`R_{min}` values |
 | simulation.resources.computePercent.legacy | True if use the linear implementation of resource predation. If False, the $\log$ implementation will be used. |
 
-> \[!CAUTION\] To make sure that $L_{max} < L_{min}$, the `predation.predPrey.sizeRatio.max.sp#` and `predation.predPrey.sizeRatio.min.sp#` must verify $R_{min} > R_{max}$
+> \[!CAUTION\] To make sure that $L_{max} < L_{min}$, the `predation.predPrey.sizeRatio.max.sp#` and `predation.predPrey.sizeRatio.min.sp#` must verify $R_{min} > R_{max}$.
 
-Since resource groups are defined by a range of sizes, and not by a single sizes, the predator will feed on a given percentage of the resource:
+Since resource groups are defined by a range of sizes, and not by a single size, the predator will feed on a given percentage of the resource:
 
 $$
 R_{rsc} = \frac{min(L_{max_{rsc}}, L_{max}) - max(L_{min_{rsc}}, L_{min})} {L_{max_{rsc}} - L_{min_{rsc}}}
@@ -50,7 +50,7 @@ $$
 
 which is the overlapping range of the predator accessible range and of the resource size range.
 
-An $\log$ based methodology is available for the computation of $R_{rsc}$ if the `simulation.resources.computePercent.legacy` parameter is set to False:
+A $\log$ based methodology is available for the computation of $R_{rsc}$ if the `simulation.resources.computePercent.legacy` parameter is set to False:
 
 $$
 R_{rsc} = \frac{\log(min(L_{max_{rsc}}, L_{max})) - \log(max(L_{min_{rsc}}, L_{min}))} {\log(L_{max_{rsc}}) - \log(L_{min_{rsc}})};
@@ -60,7 +60,7 @@ $$
 
 ## Accessibility
 
-First, the accessibility of all the preys to a given school is determined from an accessibility matrix for every species and stages. This matrix must not be used to define diet preferences but rather to take into account for a difference of positions in the water column (meaning some schools might evolve around the same geographical area but never meet because they do not occur at the same depth).
+First, the accessibility of all the prey availabile to a given school is determined from the accessibility matrix for each species and stage. This matrix must not be used to define diet preferences but rather to take into account for differences in water column position (meaning some schools might evolve around the same geographical area but never meet because they do not occur at the same depths).
 
 | Prey / Predator | lesserSpotted \< 0.45 | lesserSpotted | redMullet \< 0.25 | redMullet |
 |------------------|--------------|--------------|--------------|--------------|
@@ -90,7 +90,7 @@ The class thresholds (age or size, defined with the `predation.accessibility.sta
 
 Furthermore, the column and row order is not important, since a match of the species name is performed.
 
-Additionnally, accessibility matrix can vary over time. To do so, one set of parameters must be defined for each accessibility matrix, as done for the parameterization of movements. The keys of these parameters must end with `.acc#`, with `#` the number of the accessibility matrix.
+Additionnally, an accessibility matrix can vary over time. To do so, one set of parameters must be defined for each accessibility matrix, as done for the parameterisation of movements. The keys of these parameters must end with `.acc#`, with `#` the number of the accessibility matrix.
 
 | Parameter | Description |
 |---------------------|---------------------------------------------------|
@@ -112,7 +112,7 @@ $$
 B_{avail} = \sum_{p=preys} A(pred, prey) \times B_{prey}
 $$
 
-where $B_{avail}$ is the total accessible biomass of preys, $A(pred, prey)$ is the accessibility coefficient of the predator over the given prey and $B_{prey}$ is the biomass of the prey.
+where $B_{avail}$ is the total accessible biomass of prey, $A(pred, prey)$ is the accessibility coefficient of the predator over the given prey and $B_{prey}$ is the biomass of the prey.
 
 The total biomass that a predator can eat is also computed as follow:
 
@@ -120,7 +120,7 @@ $$
 B_{eatable} = \frac{B_{pred} \times I_{max}}{N_{mort}}
 $$
 
-with $N_{mort}$ the number of sub-step of mortality processes, $B_{pred}$ the total biomass of predator and $I_{max}$ the maximum ingestion rate for each species, expressed in grams of food per gram of fish and per year. It is assumed that predator eat as much as they can.
+with $N_{mort}$ the number of sub-step of mortality processes, $B_{pred}$ the total biomass of predator and $I_{max}$ the maximum ingestion rate for each species, expressed in grams of food per gram of fish per year. It is assumed that predator eats as much as they can.
 
 The effective biomass that will be eaten by the predator is
 
@@ -128,7 +128,7 @@ $$
 B_{eaten} = min(B_{avail}, B_{eatable})
 $$
 
-The success rate for the given time-step $S_{R}(t)$ is incremented by then the value computed for the given `sub time-step` as:
+The success rate for the given time-step $S_{R}(t)$ is incremented by the value computed for the given `sub time-step` as:
 
 $$
 S_R(t) = S_R(t) + \frac{B_{eaten}} {B_{eatable}}
@@ -141,7 +141,7 @@ B_{lost} =
 B_{eaten} \times \frac{A(pred, prey) \times B_{prey}}{B_{avail}}
 $$
 
-and used to increment the number of dead individuals by predation (`nDead` attribute).
+and used to compute the number of dead individuals by predation (`nDead` attribute).
 
 | Parameter | Description |
 |------------------------------|------------------------------------------|
