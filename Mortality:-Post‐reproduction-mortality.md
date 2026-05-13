@@ -6,7 +6,7 @@ The post-reproduction mortality applies to species for which the `species.reprod
 
 For those species, a parameter specifies the post-spawning survival time (in years).
 
-When the school reaches this post-spawning survival time (`species.reproduction.postspawning.survivaltime.spX` parameter, in years), all the school individuals die.
+When the school reaches this post-spawning survival time (`species.reproduction.postspawning.survivaltime.spX` parameter, in years), all the individuals in the school die.
 
 ## Use cases
 
