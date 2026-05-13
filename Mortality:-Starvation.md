@@ -6,7 +6,7 @@ $$
 N_{starv} = N \times (1 - e^{-M_{starv}})
 $$
 
-with $M_{starv}$ the starvation mortality rate, which is computed as follows:
+where $M_{starv}$ is the starvation mortality rate, which is computed as follows:
 
 $$
 M_{starv} =  M_{max} \times \left(1 - \frac{S_R}{C_{S_R}}\right)\ if\ S_R \le C_{S_R}
