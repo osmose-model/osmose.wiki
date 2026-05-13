@@ -2,10 +2,9 @@
 
 ## Vertical interpolation and regridding
 
-Usually, [[LTL]] forcings are provided from coupled physical/biogeochemical models (for example NEMO/PISCES, NEMO/Eco3M, etc.). These models are 3D (depth, latitude and longitude) and usually use higher resolution grid than Osmose. Aditionnally, they provide LTL forcings in concentrations (mol/L, mol/m3, mmol/L, etc.).
+Usually, [[LTL]] forcings are provided from coupled physical/biogeochemical models (for example NEMO/PISCES, NEMO/Eco3M, etc.). These models are 3D (depth, latitude and longitude), while Osmose is 2D, and are usually at a higher spatial resolution than Osmose. Aditionnally, they provide LTL forcings as concentrations (mol/L, mol/m3, mmol/L, etc.), while Osmose requires wet biomass (tons).
 
-In the following, we provide some insights into how to prepare LTL forcing files, which will be used in resource species
-definition (see [Resource species](https://github.com/osmose-model/osmose/wiki/Species:-LTL-species) for details).
+In the following, we provide some insights into how to prepare LTL forcing files, which will be used by Osmose as resource species (see [Resource species](https://github.com/osmose-model/osmose/wiki/Species:-LTL-species) for details).
 
 ### Vertical integration
 
@@ -28,7 +27,7 @@ It is strongly recommended to use the Python interpolation tool [xESMf](https://
 
 Once the files have been interpolated, the last step is to convert the concentrations into wet biomass (i.e. in tons).
 
-In the table below are provided a list of conversion factors (courtesy of Morgane Travers):
+Provided in the table below are a list of conversion factors (courtesy of Morgane Travers):
 
 | Model(s) concerned    |                 Organisms concerned | Conversion factor used (currencies concerned and relationship with values)                                | References                                                           |
 |-----------------------|-------------------------------------|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
