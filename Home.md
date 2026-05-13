@@ -4,11 +4,11 @@
 
 # Welcome to the OSMOSE documentation
 
-Welcome to the documentation wiki for the [[OSMOSE|OSMOSE]] marine ecosystem model. This wiki is the main place to find documentation on the model itself, its inputs and outputs, its main processes and modules, and the tools needed to develop, run and understand OSMOSE configurations. It is intended both for new users discovering OSMOSE and for more advanced users looking for technical details on a specific component of the model.
+Welcome to the documentation wiki for [[OSMOSE|OSMOSE]], a marine ecosystem model. This wiki is the main place to find: documentation on the model itself; its inputs and outputs; its main processes and modules, and the tools needed to develop, run and understand OSMOSE configurations. It is intended for both new users discovering OSMOSE and more advanced users looking for technical details on a specific component of the model.
 
-If you are new to OSMOSE, a good place to begin is the [[Getting started|Getting-Started]] section. There you will find the main practical information needed to get started, including [[Download requirements|Getting-Started:-Download-Requirements]], [[OSMOSE install|Getting-Started:-Osmose-Install]], [[Running OSMOSE|Getting-Started:-Running-Osmose]], [[Updating a configuration|Getting-Started:-Updating-a-configuration-file]], and [[Datarmor install|Getting-Started:-Datarmor-Install]].
+If you are new to OSMOSE, a good place to begin is the [[Getting started|Getting-Started]] section. There you will find the main practical information needed to get started, including [[Download requirements|Getting-Started:-Download-Requirements]], [[OSMOSE install|Getting-Started:-Osmose-Install]], [[Running OSMOSE|Getting-Started:-Running-Osmose]], [[Updating a configuration|Getting-Started:-Updating-a-configuration-file]] and [[Datarmor install|Getting-Started:-Datarmor-Install]].
 
-This wiki is also a collaborative space, and all contributions are welcome. Whether you want to improve an existing page, add a useful note, clarify a section, or start a new topic, please see [[How to contribute|How-to-contribute]]. The documentation is meant to grow progressively, and contributors should not hesitate to expand pages, improve explanations, or create links to topics that still need to be developed.
+This wiki is also a collaborative space; all contributions are welcome. Whether you want to improve an existing page, add a useful note, clarify a section or start a new topic, please see [[How to contribute|How-to-contribute]]. The documentation is meant to grow progressively, and contributors should not hesitate to expand pages, improve explanations, or create links to topics that still need to be developed.
 
 ## About OSMOSE
 
