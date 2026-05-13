@@ -23,7 +23,7 @@ $$
 N_{fishing} = N \times \left(1 - exp^{-F}\right)
 $$
 
-Osmose offers several degrees of refinement for inputting the fishing mortality: constant, seasonal, interannual and interannual with age or size class. Depending on the available information for each species of the configuration, one must choose the best way to input it. Each species can be parameterized independently from an other. For instance fishing mortality for species zero is a constant annual rate and fishing mortality for species three is provided as a time series per size class.
+Osmose offers several degrees of refinement for inputting the fishing mortality: constant, seasonal, interannual and interannual with age or size class. Depending on the available information for each species of the configuration, one must choose the best way to input it. Each species can be parameterised independently from another. For instance fishing mortality for species zero is a constant annual rate and fishing mortality for species three is provided as a time series per size class.
 
 | Parameter                                    | Description                                                                                                               |
 | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
@@ -34,17 +34,17 @@ Osmose offers several degrees of refinement for inputting the fishing mortality:
 | mortality.fishing.season.distrib.file.sp#    |  File containing the seasonal distribution of fishing mortality. If not provided, assumes constant fishing rate |
 
 Osmose will first look for any of the first two parameters. If not found, it will look for the third one. If not found, Osmose will finally look for
-the fourth one. If the third or fourth parameter are found, it will also looks for the fifth one.
+the fourth one. If the third or fourth parameter are found, it will also look for the fifth one.
 
 ## By catches
 
-If mortality is provided by catches, the number dead individuals is computed as follows:
+If mortality is provided by catch, the number of dead individuals is computed as follows:
 
 $$
 N_{fish} = min\left(N, C \times \frac{B_{fish}} {B_{fishable} \times W}\right)\ if\ B_{fishable} > 0
 $$
 
-with $C$ the catches, $B_{fish}$ the fish biomass, $W$ its weight and $B_{fishable}$ the biomass
+where $C$ is the catch, $B_{fish}$ the fish biomass, $W$ its weight and $B_{fishable}$ the biomass
 that can be fished.
 
 | Parameter                                       | Description                                                     |
@@ -59,11 +59,11 @@ that can be fished.
 >Catches are assumed to be in tons.
 
 Osmose will first look for any of the first two parameters. If not found, it will look for the third one. If not found, Osmose will finally look for
-the fourth one. If the third or fourth parameter are found, it will also looks for the fifth one.
+the fourth one. If the third or fourth parameter are found, it will also look for the fifth one.
 
 ## Marine Protected Areas (MPAs)
 
-The user can defined as many MPA as he wishes.
+The user can defined as many MPAs as they wish.
 
 | Parameter            | Description                         |
 | -------------------- | ----------------------------------- |
@@ -71,12 +71,12 @@ The user can defined as many MPA as he wishes.
 | mpa.start.year.mpa#  |  First year when this MPA is active |
 | mpa.end.year.mpa#    |  Last year when this MPA is active  |
 
-The map is a CSV file similar to the movement maps. The CSV file has the same number of lines and columns as the OSMOSE grid. The MPA file
-must contain 1 where the MPA is defined, 0 elsewhere.
+The map is a CSV file similar to the movement maps. The CSV file has the same number of rows and columns as the OSMOSE grid. The MPA file
+must contain 1 where the MPA is defined and 0 elsewhere.
 
 Start year and end year parameters define the time span when the MPA is enabled.
 
-The MPA are handled within the fishing process. Every time there is
-a new MPA to be activated or deactivated, Osmose updates the correction
+The MPAs are handled within the fishing process. Every time there is
+a new MPAs to be activated or deactivated, Osmose updates the correction
 factor that will be applied to the fishing mortality rates in order to take
 into account the uniform redistribution of the fishing effort outside the MPAs.
