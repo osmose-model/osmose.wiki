@@ -1,6 +1,6 @@
 # Simplified bioenergetics
 
-In the original implementation, $E_{net}$ is computed as the difference of mobilised energy and maintenance, and a function of $I$ (ingestion), $T$ (temperature) and $O_2$ (saturation of disolved oxygen), given by
+In the original implementation, $E_{net}$ is computed as the difference of mobilised energy and maintenance, as a function of $I$ (ingestion), $T$ (temperature) and $O_2$ (saturation of disolved oxygen), given by
 
 $E_{net}= E_M - E_m = \xi I \phi_M(T) \lambda(O_2) - c_m w^\beta \phi_m(T)$,
 
