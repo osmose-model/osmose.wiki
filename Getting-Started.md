@@ -30,13 +30,12 @@ The Getting Started page provides guidance on:
 * [[Running OSMOSE|Getting Started Running OSMOSE]]
   Explains how to run OSMOSE with an existing configuration.
 
-* [[Datarmor Install|Getting Started Datarmor Install]]
-  Provides specific instructions for installing and running OSMOSE on Datarmor.
-
-* [[HPC Overview|Getting Started HPC Overview]]
+* [[Using OSMOSE on HPC Systems|Getting Started HPC Overview]]
   Gives a generic introduction to running OSMOSE on high-performance computing systems.
 
-* [[Input]]
+* [[Installing OSMOSE on Datarmor|Getting Started Datarmor Install]] Datarmor is the [IFREMER](https://www.ifremer.fr/fr/infrastructures-de-recherche/le-centre-datarmor) high-performance computing system. Provides specific instructions for installing and running OSMOSE on Datarmor.
+
+* [[OSMOSE Inputs|Input]]
   Describes the main OSMOSE input files, including configuration files, spatial maps, LTL forcings, accessibility and catchability matrices, and time series.
 
 * [[Release Notes]]
