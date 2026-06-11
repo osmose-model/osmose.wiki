@@ -43,10 +43,10 @@
 ------------------------------------------------------------------------
 
 -   [Bioenergetic module](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module)
-    -   [Maintenance](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module---Maintenance)
-    -   [Maturation](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-‐-Maturation)
-    -   [Mortality](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-‐-Mortality)
-    -   [New-Tissue-Production](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module---New-Tissue-Production)
+    -   [Maintenance](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-%E2%80%90-Maintenance)
+    -   [Maturation](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-%E2%80%90-Maturation)
+    -   [Mortality](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-%E2%80%90-Mortality)
+    -   [New-Tissue-Production](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-%E2%80%90-New-Tissue-Production)
     -   [Reproduction](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-‐-Reproduction)
     -   [Energy update](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-‐-Energy-Uptake)
     -   [Simplified energy](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module-‐-Simplified-equations)
