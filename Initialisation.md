@@ -41,3 +41,16 @@ If you need alternative workflows:
 - [[Other implemented initialisation methods|Initialisation Other methods]]
 - [[Appendix A. Example configuration for egg seeding|Initialisation Appendix Egg seeding example]]
 - [[Appendix B. Example configuration and file structure for direct school-based initialisation|Initialisation Appendix Direct school-based example]]
+
+## Legacy pages
+
+The following pages correspond to older initialisation workflows and naming conventions. Their content has been incorporated into the current documentation, especially under:
+- [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
+- [[Other implemented initialisation methods|Initialisation Other methods]]
+- [[Appendix B. Example configuration and file structure for direct school-based initialisation|Initialisation Appendix Direct school-based example]]
+
+They are retained here for reference and backward compatibility:
+
+- [[Initialisation NetCDF]]
+- [[Initialisation Seeding]]
+- [[Initialisation Relative-biomass]]
