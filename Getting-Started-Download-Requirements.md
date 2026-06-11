@@ -78,4 +78,4 @@ install.packages(c("calibrar", "knitr", "ncdf4", "rlist",
                    "R.utils"))
 ```
 
-[Back to Getting Started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
+[(Back to Getting Started)](https://github.com/osmose-model/osmose/wiki/Getting-Started)
