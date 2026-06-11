@@ -1,5 +1,3 @@
-# NetCDF initialisation
-
 Another possibility to initialise the Osmose model is by using a NetCDF file.
 
 This method is used if the `simulation.restart.file` or the `population.initialization.file` parameter is defined. The parameter gives the relative or absolute path to the NetCDF file.
