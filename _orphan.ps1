@@ -292,7 +292,6 @@ $lines.Add("Definition: Markdown wiki pages that exist but are not linked from a
 $lines.Add("")
 $lines.Add("Special files starting with `_` are used as link sources but are not checked as orphan candidates.")
 $lines.Add("The `_orphan.md` file is excluded as a link source.")
-$lines.Add("The `_lore.md` file is never listed as an orphan page.")
 $lines.Add("Self-links are ignored.")
 $lines.Add("")
 $lines.Add("## Summary")
