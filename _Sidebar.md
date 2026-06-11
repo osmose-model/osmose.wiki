@@ -17,7 +17,7 @@
     -   [Seeding](https://github.com/osmose-model/osmose/wiki/Initialisation-%E2%80%90-Seeding)
     -   [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialisation-%E2%80%90-NetCDF)
     -   [Relative biomass](https://github.com/osmose-model/osmose/wiki/Initialisation-%E2%80%90-Relative-biomass)
-    -   [4th Initialisation process](https://github.com/osmose-model/osmose/wiki/Initialisation-%E2%80%90-4th-Initialisation-process)
+    -   [4th Initialisation page](https://github.com/osmose-model/osmose/wiki/Initialisation-%E2%80%90-4th-Initialisation-page)
 -   [Processes](https://github.com/osmose-model/osmose/wiki/Processes)
     -   [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
         -   [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth-%E2%80%90-Von-Bertalanffy)
