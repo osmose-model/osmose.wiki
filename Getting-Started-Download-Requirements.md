@@ -1,3 +1,6 @@
+[(Back to Getting Started)](https://github.com/osmose-model/osmose/wiki/Getting-Started)
+
+
 In this section you will find the list of software and libraries that are required to access the full capabilities of the Osmose model.
 
 ## Download Java
@@ -74,3 +77,5 @@ install.packages(c("calibrar", "knitr", "ncdf4", "rlist",
                    "rmarkdown", "stringr", "fields",
                    "R.utils"))
 ```
+
+[Back to Getting Started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
