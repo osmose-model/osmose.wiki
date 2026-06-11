@@ -22,24 +22,24 @@ If you are working on model setup and inputs, the [[OSMOSE inputs|Inputs and Con
 
 If you want to understand how the model works internally, the [[Processes]] section describes the main simulated processes, including [[Growth|Processes Growth]], [[Reproduction|Processes Reproduction]], [[Incoming flux|Influx]], [[School initialisation|School-Init]], [[LTL update|LTL-Update]], [[Mortality|Processes Mortality]] and [[Movement|Processes Movement]]. 
 
-If you want a more general view, see [[Life cycle overview|Life-cycle-overview]] and [[Process interactions|Process-interactions]].
+If you want a more general view, see [[Life cycle overview|Life cycle overview]] and [[Process interactions|Process interactions]].
 
 ## Advanced modules
 
-OSMOSE also includes several specialised modules that extend the core model. These are documented in their respective pages: [[Bioenergetic module|Modules-Bioenergetic-Module]], [[Genetic module|Modules-Ecogenetic-Module]], [[Economic module|Modules-Bioeconomic-Module]], [[Initialisation module|Initialisation]], [[Observation module|Observation]] and [[Fisheries module|Fisheries-Module]]. These sections are especially useful for users interested in more advanced or specific implementations.
+OSMOSE also includes several specialised modules that extend the core model. These are documented in their respective pages: [[Bioenergetic module|Modules Bioenergetic Module]], [[Genetic module|Modules Ecogenetic Module]], [[Economic module|Modules Bioeconomic Module]], [[Initialisation module|Initialisation]], [[Observation module|Modules Observation Module]] and [[Multispecies Fisheries module|Modules Multispecies Fisheries Module]]. These sections are especially useful for users interested in more advanced or specific implementations.
 
 ## Calibration
 
-For users working on parameter estimation and model fitting, the [[OSMOSE calibration|Calibration and Validation-and-Validation]] section gathers the relevant material on calibration workflows and tools. This includes [[Install|Calibration and Validation-and-Validation:-Install]], [[Optimisation method|Calibration and Validation-and-Validation:-Optimization]], [[Calibrar description|Calibration and Validation-and-Validation:-Calibrar]] and [[Calibration process|Calibration and Validation-and-Validation:-Calibration and Validation-and-Validation]]. You can also see [[Calibration examples|Calibration and Validation-and-Validation-examples]] and [[Good practices for calibration|Calibration and Validation-and-Validation-good-practices]].
+For users working on parameter estimation and model fitting, the [[OSMOSE calibration|Calibration and Validation]] section gathers the relevant material on calibration workflows and tools. This includes [[Install|Calibration and Validation-and-Validation:-Install]], [[Optimisation method|Calibration and Validation-and-Validation:-Optimization]], [[Calibrar description|Calibration and Validation-and-Validation:-Calibrar]] and [[Calibration process|Calibration and Validation-and-Validation:-Calibration and Validation-and-Validation]]. You can also see [[Calibration examples|Calibration and Validation-and-Validation-examples]] and [[Good practices for calibration|Calibration and Validation-and-Validation-good-practices]].
 
 ## Tutorials and learning material
 
-If you prefer to learn through worked examples, the [[OSMOSE tutorials|Tutorials-and-Workflows]] and [[worked case studies|Worked-case-studies]] pages are the main place to look.
+If you prefer to learn through worked examples, the [[OSMOSE tutorials|Tutorials and Workflows]] and [[worked case studies|Worked case studies]] pages are the main place to look.
 
 ## Release notes
 
-Information on model updates and recent changes are available in the [[release notes|Release-Notes]], including notes for specific versions, such as [[v4.4.0|Release-Notes:-v4.4.0]]. This part of the wiki helps track how the model and its documentation evolve over time.
+Information on model updates and recent changes are available in the [[release notes|Release Notes]], including notes for specific versions, such as [[v4.4.0|Release-Notes:-v4.4.0]]. This part of the wiki helps track how the model and its documentation evolve over time.
 
 ## Full documentation index
 
-For a complete page tree, see the [[full documentation|Documentation-index]] index. This index is intended as a more exhaustive map of the wiki, while the present page serves as a general entry point to the documentation.
+For a complete page tree, see the [[full documentation|Documentation index]] index. This index is intended as a more exhaustive map of the wiki, while the present page serves as a general entry point to the documentation.
