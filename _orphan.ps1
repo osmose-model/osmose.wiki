@@ -1,8 +1,8 @@
-﻿# _orphan-wiki-pages-v3.ps1
+﻿# _orphan-wiki-pages-v4.ps1
 # Identify orphan pages in a GitHub wiki repository.
 #
 # Run from the root of the wiki repository:
-#   powershell -ExecutionPolicy Bypass -File .\_orphan-wiki-pages-v3.ps1
+#   powershell -ExecutionPolicy Bypass -File .\_orphan-wiki-pages-v4.ps1
 #
 # Output:
 #   _orphan.md
@@ -14,7 +14,11 @@
 # Behaviour:
 #   1. The output file is _orphan.md.
 #   2. _orphan.md is excluded as a source of links, if it exists.
-#   3. Each orphan is printed as a standard Markdown link:
+#   3. _lore.md is never listed as an orphan page.
+#   4. Files whose names start with "_" are used as link sources, but are not
+#      reported as orphan candidates, except _orphan.md which is excluded as a
+#      source to avoid self-maintaining the orphan report.
+#   5. Each orphan is printed as a standard Markdown link:
 #        [file.md](https://github.com/osmose-model/osmose/wiki/file)
 #      This avoids GitHub Wiki rendering [[file.md|file]] as a broken media/file link.
 
@@ -23,6 +27,17 @@ $ErrorActionPreference = "Stop"
 $root = Get-Location
 $outputFile = Join-Path $root "_orphan.md"
 $wikiBaseUrl = "https://github.com/osmose-model/osmose/wiki"
+
+# Files that should never be reported as orphan pages.
+# They may still be scanned as sources of links unless excluded separately.
+$excludedCandidateFiles = @(
+    "_lore.md"
+)
+
+# Files that should not be scanned as sources of links.
+$excludedSourceFiles = @(
+    "_orphan.md"
+)
 
 function ConvertTo-WikiSlug {
     param(
@@ -181,7 +196,7 @@ function ConvertTo-MarkdownLink {
 $markdownFiles = Get-ChildItem -Path $root -Filter "*.md" -File -Recurse |
     Where-Object {
         $_.FullName -notmatch "\\\.git\\" -and
-        $_.Name -ne "_orphan.md"
+        $_.Name -notin $excludedSourceFiles
     }
 
 $pageSlugs = @{}
@@ -191,8 +206,12 @@ foreach ($file in $markdownFiles) {
     $slug = Get-WikiSlugFromFile -File $file
     $pageSlugs[$slug] = $file
 
-    # Special GitHub wiki files, such as _Sidebar.md, are sources but not candidates.
-    if (-not $file.Name.StartsWith("_")) {
+    # Special GitHub wiki files, such as _Sidebar.md and _lore.md, are sources
+    # but not orphan candidates.
+    if (
+        -not $file.Name.StartsWith("_") -and
+        $file.Name -notin $excludedCandidateFiles
+    ) {
         [void]$candidateSlugs.Add($slug)
     }
 }
@@ -273,6 +292,7 @@ $lines.Add("Definition: Markdown wiki pages that exist but are not linked from a
 $lines.Add("")
 $lines.Add("Special files starting with `_` are used as link sources but are not checked as orphan candidates.")
 $lines.Add("The `_orphan.md` file is excluded as a link source.")
+$lines.Add("The `_lore.md` file is never listed as an orphan page.")
 $lines.Add("Self-links are ignored.")
 $lines.Add("")
 $lines.Add("## Summary")

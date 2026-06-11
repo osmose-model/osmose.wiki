@@ -1,16 +1,17 @@
 ﻿# Orphan wiki pages
 
-Generated: 2026-06-11 22:45:53
+Generated: 2026-06-11 22:51:21
 
 Definition: Markdown wiki pages that exist but are not linked from any other Markdown file.
 
 Special files starting with _ are used as link sources but are not checked as orphan candidates.
 The _orphan.md file is excluded as a link source.
+The _lore.md file is never listed as an orphan page.
 Self-links are ignored.
 
 ## Summary
 
-- Markdown files scanned: 161
+- Markdown files scanned: 162
 - Candidate pages checked: 160
 - Orphan pages found: 79
 
