@@ -1,4 +1,3 @@
-```markdown
 - [Home](https://github.com/osmose-model/osmose/wiki/Home)
 
 ---
@@ -140,4 +139,3 @@
 ---
 
 - [Full Documentation](https://github.com/osmose-model/osmose/wiki/Documentation-index)
-```
