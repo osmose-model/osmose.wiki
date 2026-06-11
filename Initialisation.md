@@ -1,8 +1,43 @@
-<!-- this page initially created by Nico (and related pages) should be merged with the new initialisation pages by Ricardo -->
-# Initialisation
+## Overview
 
-In Osmose, there are several initialisation methods:
+- [[Summary|Initialisation Summary]]
+- [[Introduction|Initialisation Introduction]]
+- [[Conceptual background|Initialisation Conceptual background]]
+- [[Overview of initialisation methods in OSMOSE 4.4|Initialisation Method overview]]
+- [[Reconstructed population-level initialisation|Initialisation Reconstructed population-level]]
+- [[Other implemented initialisation methods|Initialisation Other methods]]
+- [[User guidance and parameter documentation|Initialisation User guide]]
+- [[Limitations and outlook|Initialisation Limitations and outlook]]
+- [[Conclusion|Initialisation Conclusion]]
 
-- [Seeding](https://github.com/osmose-model/osmose/wiki/Initialization-%E2%80%90-Seeding): schools are regularly added (or seeded) during the reproduction process if there are no mature individuals in the system.
-- [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization-%E2%80%90-NetCDF): option to restart a simulation from a given year instead of year 0: Osmose can use a restart file containing the full description of all the schools.
-- [Relative biomass](https://github.com/osmose-model/osmose/wiki/Initialization-%E2%80%90-Relative-biomass): option to bypass the seeding step: Osmose can use schools created based on data provided by the user (biomass distribution as a function of size).
+## Appendices
+
+- [[Appendix A. Example configuration for egg seeding|Initialisation Appendix Egg seeding example]]
+- [[Appendix B. Example configuration and file structure for direct school-based initialisation|Initialisation Appendix Direct school-based example]]
+- [[Appendix C. Example data-layer configuration for reconstructed population-level initialisation|Initialisation Appendix Data layer example]]
+- [[Appendix D. Example generated population.initialization block|Initialisation Appendix Population initialization block]]
+- [[Appendix E. Workflow diagram from data layer to school creation|Initialisation Appendix Workflow diagram]]
+- [[Appendix F. Troubleshooting checklist|Initialisation Appendix Troubleshooting checklist]]
+
+## Suggested reading path
+
+If you are new to the initialisation module, start here:
+
+1. [[Summary|Initialisation Summary]]
+2. [[Conceptual background|Initialisation Conceptual background]]
+3. [[Overview of initialisation methods in OSMOSE 4.4|Initialisation Method overview]]
+4. [[Reconstructed population-level initialisation|Initialisation Reconstructed population-level]]
+
+If you want practical setup guidance:
+
+1. [[Reconstructed population-level initialisation|Initialisation Reconstructed population-level]]
+2. [[User guidance and parameter documentation|Initialisation User guide]]
+3. [[Appendix C. Example data-layer configuration for reconstructed population-level initialisation|Initialisation Appendix Data layer example]]
+4. [[Appendix D. Example generated population.initialization block|Initialisation Appendix Population initialization block]]
+5. [[Appendix F. Troubleshooting checklist|Initialisation Appendix Troubleshooting checklist]]
+
+If you need alternative workflows:
+
+- [[Other implemented initialisation methods|Initialisation Other methods]]
+- [[Appendix A. Example configuration for egg seeding|Initialisation Appendix Egg seeding example]]
+- [[Appendix B. Example configuration and file structure for direct school-based initialisation|Initialisation Appendix Direct school-based example]]
