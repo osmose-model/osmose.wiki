@@ -1,5 +1,3 @@
-# Download requirements
-
 In this section you will find the list of software and libraries that are required to access the full capabilities of the Osmose model.
 
 ## Download Java
