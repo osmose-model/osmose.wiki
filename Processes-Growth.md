@@ -24,5 +24,5 @@ $\Delta L(a) = L(a + 1) - L(a)$ is the mean length increase determined from a gr
 
 The two growth functions are described in the following links:
 
-- [[Von Bertalanffy growth|Processes Growth Von Bertalanffy]]
-- [[Gompertz|Processes Growth Gompertz]]
+- [[Von Bertalanffy growth|Growth Von Bertalanffy]]
+- [[Gompertz|Growth Gompertz]]
