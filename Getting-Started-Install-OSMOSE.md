@@ -1,5 +1,4 @@
-
-# Installing Osmose
+[(Back to Getting Started)](https://github.com/osmose-model/osmose/wiki/Getting-Started)
 
 The Osmose model is provided as a combination of a Java numerical core (referred to as Osmose Java) linked to an Osmose R package (referred to as Osmose R). The code is available on a [GitHub repository](https://github.com/osmose-model/osmose).
 
@@ -157,3 +156,5 @@ can be simply done by pulling changes from the remote folder using ``git pull``
 The development version of Osmose is available on a private GitHub repository: [https://github.com/osmose-model/osmose-private.git](https://github.com/osmose-model/osmose-private.git).
 
 To be able to clone the private repository, you will need to authentify to GitHub (see [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github) for details).
+
+[(Back to Getting Started)](https://github.com/osmose-model/osmose/wiki/Getting-Started)

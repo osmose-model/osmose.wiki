@@ -1,4 +1,4 @@
-# Datarmor install
+[(Back to Getting Started)](https://github.com/osmose-model/osmose/wiki/Getting-Started)
 
 This section describes the easiest way to install Osmose on the Datarmor HPC. When running a job on Datarmor, you do not have access to the Internet. Therefore, the Java executables cannot be downloaded as discussed [here](https://github.com/osmose-model/osmose/wiki/Install_Osmose#java-executable). As a consequence, both the Java core and the R package must be compiled manually following [Install from sources](https://github.com/osmose-model/osmose/wiki/Install_Osmose#install-from-source-files).
 
@@ -189,3 +189,5 @@ Open the `$HOME/.local/share/jupyter/kernels/osmose-r/kernel.json` file and edit
 ```
 
 Now the Osmose R kernel should be visible on the Jupyter Hub.
+
+[(Back to Getting Started)](https://github.com/osmose-model/osmose/wiki/Getting-Started)
