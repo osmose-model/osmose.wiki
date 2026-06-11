@@ -1,5 +1,6 @@
-Description of the bioenergetic module
+The bioenergetic module in OSMOSE follows the principles of a family of models known as [bioenergetic models](https://en.wikipedia.org/wiki/Metabolic_ecology). When activated, this module replaces the processes described in the corresponding sections (i.e., growth, maturation, and reproduction). OSMOSE implemented with this module is referred to as Bioen-OSMOSE.
 
-Cf. Alaia et al. 
+This module mechanistically describes somatic growth, sexual maturation, and reproduction. These life-history traits emerge from energy fluxes driven by food ingestion. It assumes a triphasic growth model comprising a larval/post-larval phase, a juvenile phase, and an adult phase.
 
-Test to add something
+The maturation process depends on both age and size and is represented by a [reaction norm](https://en.wikipedia.org/wiki/Reaction_norm). Energy fluxes are influenced by temperature and oxygen concentration, allowing plastic responses to environmental conditions.
+
