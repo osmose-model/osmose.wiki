@@ -1,5 +1,7 @@
 The OSMOSE wiki is a shared space and everyone is welcome to help improve it. You do not need to be *the* expert on a topic to make a useful contribution. If you spot something unclear, incomplete, outdated or missing, please feel free to improve it. Small edits are just as valuable as large ones.
 
+<!-- Test -->
+
 The wiki is meant to grow collaboratively over time and contributors should not hesitate to add, revise or reorganise content when it helps make the documentation better.
 
 ## Easy ways to help
