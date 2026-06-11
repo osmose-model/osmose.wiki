@@ -4,7 +4,7 @@
 - [[Introduction|Initialisation Introduction]]
 - [[Conceptual background|Initialisation Conceptual background]]
 - [[Overview of initialisation methods in OSMOSE 4.4|Initialisation Method overview]]
-- [[Reconstructed population-level initialisation|Initialisation Reconstructed population-level]]
+- [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
 - [[Other implemented initialisation methods|Initialisation Other methods]]
 - [[User guidance and parameter documentation|Initialisation User guide]]
 - [[Limitations and outlook|Initialisation Limitations and outlook]]
