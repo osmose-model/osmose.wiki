@@ -1,44 +1,125 @@
-- [Home](https://github.com/osmose-model/osmose/wiki/Home)
+```markdown
+* [[Home|Home]]
+* [[Getting Started|Getting Started]]
+  * [[Software requirements|Getting Started Software Requirements]]
+  * [[Installing OSMOSE|Getting Started Installing OSMOSE]]
+  * [[Running a first simulation|Getting Started Running a First Simulation]]
+  * [[Running OSMOSE on Datarmor|Getting Started Running OSMOSE on Datarmor]]
+  * [[Updating a configuration|Getting Started Updating a Configuration]]
 
----
+* [[Model Overview|Model Overview]]
+  * [[Main assumptions|Model Overview Main Assumptions]]
+  * [[Schools|Model Overview Schools]]
+  * [[Species types|Model Overview Species Types]]
+  * [[State variables|Model Overview State Variables]]
+  * [[Time step|Model Overview Time Step]]
+  * [[Spatial domain|Model Overview Spatial Domain]]
 
-- [Getting Started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
+* [[Software Components|Software Components]]
+  * [[Overview|Software Components Overview]]
+  * [[Core simulator|Software Components Core Simulator]]
+  * [[R package|Software Components R Package]]
+  * [[Input pre-processing|Software Components Input Pre Processing]]
+  * [[Running simulations|Software Components Running Simulations]]
+  * [[Reading outputs|Software Components Reading Outputs]]
+  * [[Analysing and plotting results|Software Components Analysing and Plotting Results]]
 
-- [Using OSMOSE](https://github.com/osmose-model/osmose/wiki/Using-OSMOSE)
-    - [Inputs](https://github.com/osmose-model/osmose/wiki/Input)
-    - [Initialisation](https://github.com/osmose-model/osmose/wiki/Initialisation)
-    - [Outputs](https://github.com/osmose-model/osmose/wiki/Outputs)
+* [[Inputs and Configuration|Inputs and Configuration]]
+  * [[Configuration files|Inputs and Configuration Configuration Files]]
+  * [[Species parameters|Inputs and Configuration Species Parameters]]
+  * [[Species distribution maps|Inputs and Configuration Species Distribution Maps]]
+  * [[Time series|Inputs and Configuration Time Series]]
+  * [[Resource forcing|Inputs and Configuration Resource Forcing]]
+  * [[Accessibility matrices|Inputs and Configuration Accessibility Matrices]]
+  * [[Fishing files|Inputs and Configuration Fishing Files]]
+  * [[Observation files|Inputs and Configuration Observation Files]]
 
-- [Model Structure](https://github.com/osmose-model/osmose/wiki/Model-Structure)
+* [[Initialisation|Initialisation]]
+  * [[Concepts|Initialisation Concepts]]
+  * [[Reconstructed populations|Initialisation Reconstructed Populations]]
+  * [[School-based initialisation|Initialisation School Based Initialisation]]
+  * [[Egg seeding|Initialisation Egg Seeding]]
+  * [[NetCDF restart|Initialisation NetCDF Restart]]
+  * [[Spin-up|Initialisation Spin Up]]
+  * [[Workflows|Initialisation Workflows]]
+  * [[Troubleshooting|Initialisation Troubleshooting]]
 
----
+* [[Processes|Processes]]
+  * [[Growth|Processes Growth]]
+  * [[Reproduction|Processes Reproduction]]
+  * [[Maturation|Processes Maturation]]
+  * [[Mortality|Processes Mortality]]
+  * [[Predation|Processes Predation]]
+  * [[Starvation|Processes Starvation]]
+  * [[Movement|Processes Movement]]
+  * [[Fishing|Processes Fishing]]
+  * [[Detritus|Processes Detritus]]
 
-- [Processes](https://github.com/osmose-model/osmose/wiki/Processes)
-    - [Growth](https://github.com/osmose-model/osmose/wiki/Growth)
-    - [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction)
-    - [Mortality](https://github.com/osmose-model/osmose/wiki/Mortality)
-    - [Movement](https://github.com/osmose-model/osmose/wiki/Movement)
-    - [Fishing](https://github.com/osmose-model/osmose/wiki/Fishing)
+* [[Modules|Modules]]
+  * [[Bioenergetic Module|Modules Bioenergetic Module]]
+  * [[Ecogenetic Module|Modules Ecogenetic Module]]
+  * [[Bioeconomic Module|Modules Bioeconomic Module]]
+  * [[Multispecies Fisheries Module|Modules Multispecies Fisheries Module]]
+  * [[Individual-Based Fisheries Module|Modules Individual-Based Fisheries Module]]
+  * [[Stable Isotopes Module|Modules Stable Isotopes Module]]
+  * [[Observation Module|Modules Observation Module]]
 
-- [Modules](https://github.com/osmose-model/osmose/wiki/Modules)
-    - [Bioenergetic Module](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module)
-    - [Ecogenetic Module](https://github.com/osmose-model/osmose/wiki/Ecogenetic-Module)
-    - [Bioeconomic Module](https://github.com/osmose-model/osmose/wiki/Bioeconomic-Module)
-    - [Fisheries Module](https://github.com/osmose-model/osmose/wiki/Fisheries-Module)
-    - [Observation Module](https://github.com/osmose-model/osmose/wiki/Observation-Module)
+* [[Outputs and Observation|Outputs and Observation]]
+  * [[Standard outputs|Outputs and Observation Standard Outputs]]
+  * [[Optional outputs|Outputs and Observation Optional Outputs]]
+  * [[School-level outputs|Outputs and Observation School Level Outputs]]
+  * [[Population indicators|Outputs and Observation Population Indicators]]
+  * [[Ecosystem indicators|Outputs and Observation Ecosystem Indicators]]
+  * [[Survey filtering|Outputs and Observation Survey Filtering]]
+  * [[Selectivity|Outputs and Observation Selectivity]]
+  * [[Aggregation|Outputs and Observation Aggregation]]
 
----
+* [[Calibration and Validation|Calibration and Validation]]
+  * [[Overview|Calibration and Validation Overview]]
+  * [[Data requirements|Calibration and Validation Data Requirements]]
+  * [[Objective functions|Calibration and Validation Objective Functions]]
+  * [[Using calibrar|Calibration and Validation Using Calibrar]]
+  * [[Multi-phase calibration|Calibration and Validation Multi Phase Calibration]]
+  * [[Diagnostics|Calibration and Validation Diagnostics]]
+  * [[Troubleshooting|Calibration and Validation Troubleshooting]]
 
-- [Calibration and Validation](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation)
+* [[Coupling and Environmental Forcing|Coupling and Environmental Forcing]]
+  * [[Overview|Coupling and Environmental Forcing Overview]]
+  * [[Resource species|Coupling and Environmental Forcing Resource Species]]
+  * [[One-way coupling|Coupling and Environmental Forcing One Way Coupling]]
+  * [[Two-way coupling|Coupling and Environmental Forcing Two Way Coupling]]
+  * [[Environmental drivers|Coupling and Environmental Forcing Environmental Drivers]]
+  * [[Climate scenarios|Coupling and Environmental Forcing Climate Scenarios]]
 
-- [Tutorials and Examples](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Examples)
+* [[Tutorials and Workflows|Tutorials and Workflows]]
+  * [[Run an existing configuration|Tutorials and Workflows Run an Existing Configuration]]
+  * [[Build a new configuration|Tutorials and Workflows Build a New Configuration]]
+  * [[Add a species|Tutorials and Workflows Add a Species]]
+  * [[Add fishing|Tutorials and Workflows Add Fishing]]
+  * [[Add resource forcing|Tutorials and Workflows Add Resource Forcing]]
+  * [[Calibrate a model|Tutorials and Workflows Calibrate a Model]]
+  * [[Run scenarios|Tutorials and Workflows Run Scenarios]]
+  * [[Analyse outputs|Tutorials and Workflows Analyse Outputs]]
 
-- [Reference Material](https://github.com/osmose-model/osmose/wiki/Reference-Material)
+* [[Reference|Reference]]
+  * [[Parameters|Reference Parameters]]
+  * [[Configuration keys|Reference Configuration Keys]]
+  * [[Input file formats|Reference Input File Formats]]
+  * [[Output file formats|Reference Output File Formats]]
+  * [[Units|Reference Units]]
+  * [[Algorithms|Reference Algorithms]]
+  * [[Glossary|Reference Glossary]]
 
----
+* [[Development and Contribution|Development and Contribution]]
+  * [[GitHub workflow|Development and Contribution GitHub Workflow]]
+  * [[Wiki editing|Development and Contribution Wiki Editing]]
+  * [[Coding conventions|Development and Contribution Coding Conventions]]
+  * [[Testing|Development and Contribution Testing]]
+  * [[Documentation standards|Development and Contribution Documentation Standards]]
+  * [[Implementation details|Development and Contribution Implementation Details]]
 
-- [Release Notes](https://github.com/osmose-model/osmose/wiki/Release-Notes)
-
----
-
-- [Full Documentation](https://github.com/osmose-model/osmose/wiki/Documentation-index)
+* [[Release Notes|Release Notes]]
+  * [[OSMOSE 4.4.0|Release Notes OSMOSE 4.4.0]]
+  * [[OSMOSE 4.4.1|Release Notes OSMOSE 4.4.1]]
+  * [[OSMOSE 4.4.2|Release Notes OSMOSE 4.4.2]]
+```
