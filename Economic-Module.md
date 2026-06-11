@@ -1,5 +1,3 @@
-# Economic Module
-
 The Economic Module links OSMOSE biological outputs to economic indicators of fishing and fish consumption. It is designed to evaluate how changes in abundance, size structure, harvest and selectivity can affect harvesting costs, market prices, revenues, profits and welfare-related indicators.
 
 This module is particularly useful when the economic value of a fishery depends not only on total catch, but also on the species and size composition of the catch. For example, a scenario that changes the size structure of a population may also change the accessible biomass, the cost of fishing, the market value of landings, and the welfare consequences of different harvest strategies.
