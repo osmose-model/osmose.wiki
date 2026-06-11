@@ -1,5 +1,5 @@
 <!-- this page initially created by Nico (and related pages) should be merged with the new initialisation pages by Ricardo -->
-# Initialization
+# Initialisation
 
 In Osmose, there are several initialisation methods:
 
