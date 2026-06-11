@@ -26,11 +26,11 @@ If you are new to the initialisation module, start here:
 1. [[Summary|Initialisation Summary]]
 2. [[Conceptual background|Initialisation Conceptual background]]
 3. [[Overview of initialisation methods in OSMOSE 4.4|Initialisation Method overview]]
-4. [[Reconstructed population-level initialisation|Initialisation Reconstructed population-level]]
+4. [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
 
 If you want practical setup guidance:
 
-1. [[Reconstructed population-level initialisation|Initialisation Reconstructed population-level]]
+1. [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
 2. [[User guidance and parameter documentation|Initialisation User guide]]
 3. [[Appendix C. Example data-layer configuration for reconstructed population-level initialisation|Initialisation Appendix Data layer example]]
 4. [[Appendix D. Example generated population.initialization block|Initialisation Appendix Population initialization block]]
