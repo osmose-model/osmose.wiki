@@ -11,6 +11,11 @@ OSMOSE 4.4 currently supports three main conceptual routes for initialisation:
 - Reconstructed population-level initialisation (recommended)
 - Direct school-based initialisation (used to restart a simulation)
 
+Conceptual background on initialization methods in general and in Osmose in particular are provided [[here|Initialisation Conceptual background]]. 
+
+The detailed description of the parameterizations are provided **here (to complete)**
+
+
 <!-- 
 OSMOSE 4.4 currently supports three main conceptual routes for initialisation. The preferred default for most applications is **reconstructed population-level initialisation**. In this workflow, the user provides a data layer, typically biomass, yield, catch-at-length, and a small number of additional inputs, together with the regular species parameterisation already required by OSMOSE. These inputs are used to reconstruct a plausible class-based initial population structure for each focal species. The result is written as a `population.initialization.*` block describing total biomass, biomass allocation among classes, size boundaries, ages, trophic levels, and the number of schools per class. The OSMOSE core simulator then expands this population-level description into the school-based runtime state used at the beginning of the simulation.
 
