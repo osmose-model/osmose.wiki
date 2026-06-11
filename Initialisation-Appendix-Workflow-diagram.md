@@ -1,7 +1,5 @@
 The following diagram summarises the workflow of reconstructed population-level initialisation.
 
-![Diagram of the population-level initialisation](figures/osmose_initialisation_flowchart.png){#fig:initialisation-flowchart fig-align="center"}
-
 <!-- ```mermaid -->
 <!-- flowchart TD -->
 <!--     A[Data-layer inputs<br/>biomass, yield, catch-at-length,<br/>egg-stage duration, optional biomass guess] -->
