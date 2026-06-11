@@ -1,8 +1,8 @@
-﻿# _orphan-wiki-pages-v2.ps1
+﻿# _orphan-wiki-pages-v3.ps1
 # Identify orphan pages in a GitHub wiki repository.
 #
 # Run from the root of the wiki repository:
-#   powershell -ExecutionPolicy Bypass -File .\_orphan-wiki-pages-v2.ps1
+#   powershell -ExecutionPolicy Bypass -File .\_orphan-wiki-pages-v3.ps1
 #
 # Output:
 #   _orphan.md
@@ -11,17 +11,18 @@
 #   An orphan page is a Markdown wiki page that exists in the repository but is not
 #   linked from any other Markdown file.
 #
-# Changes in this version:
+# Behaviour:
 #   1. The output file is _orphan.md.
 #   2. _orphan.md is excluded as a source of links, if it exists.
-#   3. Each orphan is printed as a wiki link:
-#        [[file.md|file]]
-#      where the display text is the filename and the target is the page slug.
+#   3. Each orphan is printed as a standard Markdown link:
+#        [file.md](https://github.com/osmose-model/osmose/wiki/file)
+#      This avoids GitHub Wiki rendering [[file.md|file]] as a broken media/file link.
 
 $ErrorActionPreference = "Stop"
 
 $root = Get-Location
 $outputFile = Join-Path $root "_orphan.md"
+$wikiBaseUrl = "https://github.com/osmose-model/osmose/wiki"
 
 function ConvertTo-WikiSlug {
     param(
@@ -156,6 +157,25 @@ function Add-LinkTarget {
     }
 }
 
+function ConvertTo-MarkdownLink {
+    param(
+        [Parameter(Mandatory = $true)]
+        [string]$DisplayText,
+
+        [Parameter(Mandatory = $true)]
+        [string]$Slug
+    )
+
+    # Escape only the URL path segment. This keeps Unicode page names safe in URLs.
+    $encodedSlug = [System.Uri]::EscapeDataString($Slug)
+    $url = "$wikiBaseUrl/$encodedSlug"
+
+    # Escape square brackets in display text to avoid breaking Markdown.
+    $safeDisplay = $DisplayText -replace "\[", "\[" -replace "\]", "\]"
+
+    return "[$safeDisplay]($url)"
+}
+
 # Collect Markdown files.
 # IMPORTANT: _orphan.md is excluded as a source of links.
 $markdownFiles = Get-ChildItem -Path $root -Filter "*.md" -File -Recurse |
@@ -268,10 +288,8 @@ if ($orphans.Count -eq 0) {
     $lines.Add("No orphan pages found.")
 } else {
     foreach ($orphan in $orphans) {
-        # Requested format:
-        # [[file.md|file]]
-        # In the user's wiki convention, first field = display text, second field = actual page.
-        $lines.Add("- [[$($orphan.File)|$($orphan.Slug)]]")
+        $link = ConvertTo-MarkdownLink -DisplayText $orphan.File -Slug $orphan.Slug
+        $lines.Add("- $link")
     }
 }
 
