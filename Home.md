@@ -30,7 +30,7 @@ OSMOSE also includes several specialised modules that extend the core model. The
 
 ## Calibration
 
-For users working on parameter estimation and model fitting, the [[OSMOSE calibration|Calibration and Validation]] section gathers the relevant material on calibration workflows and tools. This includes [[Install|Calibration and Validation-and-Validation:-Install]], [[Optimisation method|Calibration and Validation-and-Validation:-Optimization]], [[Calibrar description|Calibration and Validation-and-Validation:-Calibrar]] and [[Calibration process|Calibration and Validation-and-Validation:-Calibration and Validation-and-Validation]]. You can also see [[Calibration examples|Calibration and Validation-and-Validation-examples]] and [[Good practices for calibration|Calibration and Validation-and-Validation-good-practices]].
+For users working on parameter estimation and model fitting, the [[OSMOSE calibration|Calibration and Validation]] section gathers the relevant material on calibration workflows and tools. This includes [[Install|Calibration and Validation Install]], [[Optimisation method|Calibration and Validation Optimization]], [[Calibrar description|Calibration and Validation Calibrar]] and [[Calibration process|Calibration and Validation]]. You can also see [[Calibration examples|Calibration and Validation Examples]] and [[Good practices for calibration|Calibration and Validation Good Practices]].
 
 ## Tutorials and learning material
 
