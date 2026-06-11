@@ -1,20 +1,14 @@
 The following diagram summarises the workflow of reconstructed population-level initialisation.
 
-<!-- ```mermaid -->
-<!-- flowchart TD -->
-<!--     A[Data-layer inputs<br/>biomass, yield, catch-at-length,<br/>egg-stage duration, optional biomass guess] -->
-<!--     B[Regular OSMOSE species parameterisation<br/>growth, maturity, fecundity,<br/>length-weight, lifespan, sex ratio] -->
-<!--     C[Internal single-species reconstruction<br/>of initial population structure] -->
-<!--     D[Generation of population.initialization.*] -->
-<!--     E[OSMOSE core simulator] -->
-<!--     F[Creation of initial schools at time zero] -->
+```mermaid
+graph TD;
 
-<!--     A -> C -->
-<!--     B -> C -->
-<!--     C -> D -->
-<!--     D -> E -->
-<!--     E -> F -->
-<!-- ``` -->
+    id0("Data-layer inputs<br/>biomass, yield, catch-at-length,<br/>egg-stage duration, optional biomass guess") --> id2
+    id1("Regular OSMOSE species parameterisation<br/>growth, maturity, fecundity,<br/>length-weight, lifespan, sex ratio") --> id2
+    id2("Internal single-species reconstruction<br/>of initial population structure") --> id3("Generation of population.initialization.*")
+    id3 --> id4("OSMOSE core simulator")
+    id4 --> id5("Creation of initial schools at time zero")
+```
 
 This workflow emphasises the distinction between:
 
