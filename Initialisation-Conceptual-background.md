@@ -1,8 +1,10 @@
+## Conceptual background
+
 Initialisation is not a minor technical step in OSMOSE. It is the process by which the model is given a starting ecological state from which all subsequent dynamics emerge. Because OSMOSE is stochastic, school-based, size-structured, and multispecies, the initial state cannot be reduced to a single biomass number per species. It must define, explicitly or implicitly, how biomass is distributed across ages, sizes, schools, and space, and how those elements enter the modelled life cycle from the first simulated time step.
 
 This section introduces the main conceptual ideas needed to understand the implemented initialisation methods described later in the document. Its purpose is not to document any particular parameter, but to clarify what an initial condition means in OSMOSE, why it matters, and why practical initialisation methods are needed.
 
-## 2.1. Initial conditions in ecosystem and population models
+### 2.1. Initial conditions in ecosystem and population models
 
 In any dynamic model, the initial condition is the state of the system at the beginning of the simulation. Once the model is started, all later states depend jointly on the model structure, the parameter values, the external forcing, and this initial state. Two runs with identical equations, parameters, and forcing can therefore produce different trajectories if they start from different initial conditions.
 
@@ -12,7 +14,7 @@ For this reason, initialisation should be understood as part of the model defini
 
 ![Illustrative example showing that the same model, under the same parameters and forcing, can produce different trajectories when simulations start from different initial conditions. The figure is schematic and intended only to illustrate the conceptual role of the initial condition.](figures/figure1.png){#fig:initial-conditions-matter fig-align="center"}
 
-## 2.2. Working definitions
+### 2.2. Working definitions
 
 The terminology used around model initialisation is not always fully consistent across fields. In ocean and climate modelling, some terms have long-established technical meanings [@ouranosNdInitializing; @thornton2005spinup], whereas in ecosystem modelling they are often used more loosely or in a more application-dependent way. In this document, the following working definitions are adopted and interpreted in the context of ecosystem models such as OSMOSE.
 
@@ -40,7 +42,7 @@ The terminology used around model initialisation is not always fully consistent 
 
 These definitions are especially useful for distinguishing steady-state and interannual applications. In a steady-state application, the initial condition mainly serves to place the model within reach of the regime of interest, and spin-up is a central part of the workflow. In an interannual simulation, by contrast, the early transient dynamics are often themselves part of the target of the analysis. In that case, a satisfactory initial condition is one that already captures the relevant demographic and ecological structure at the start of the simulation [@ouranosNdInitializing; @seferian2016cmip5].
 
-## 2.3. Initialisation in a stochastic, school-based model
+### 2.3. Initialisation in a stochastic, school-based model
 
 The initialisation problem is especially important in OSMOSE because the model does not represent populations as continuous deterministic state variables. Instead, focal species are represented as collections of schools, and each school carries its own state information, including species identity, abundance, age, length, weight, trophic level, and position.
 
@@ -48,7 +50,7 @@ As a result, the initial state of a population in OSMOSE is not just a collectio
 
 Stochasticity reinforces this point. In a stochastic model, the realised trajectory depends not only on expected quantities but also on the specific configuration of the simulated entities. In OSMOSE, the initial condition is therefore better understood as a structured representation of a population state, not as a single deterministic configuration. This is one of the main reasons why initialisation matters so strongly in practice.
 
-## 2.4. Initial conditions versus spin-up
+### 2.4. Initial conditions versus spin-up
 
 The need for initialisation is closely related to, but not identical with, the idea of spin-up. In modelling practice, a spin-up period is a preliminary simulation phase during which the model is allowed to adjust from its starting state towards a more internally consistent regime under the chosen forcing and parameters [@hewitt2016spinup; @thornton2005spinup].
 
@@ -62,7 +64,7 @@ In other words, spin-up is not a substitute for initialisation. It is a way to l
 
 The distinction between initialisation and spin-up is especially important when comparing simulation objectives. In a steady-state application, the main purpose of the initial condition may simply be to place the system within reach of the regime of interest, and spin-up is then a central part of the workflow. In an interannual simulation, by contrast, the early transient dynamics are often part of the target of the analysis. In that case, a satisfactory initial condition is one that already captures the relevant demographic and ecological structure at the beginning of the simulation, so that the early trajectory reflects the intended system dynamics rather than only adjustment from an artificial starting state.
 
-## 2.5. Equilibrium, transient dynamics, and dependence on starting state
+### 2.5. Equilibrium, transient dynamics, and dependence on starting state
 
 A common intuition in modelling is that, after a sufficiently long spin-up, the model “forgets” its initial condition. In practice, this intuition is only partly true. Some aspects of the starting state may indeed fade with time, but the speed and extent of that forgetting depend on the structure of the model and on the nature of the processes involved [@seferian2016cmip5; @lavingullon2023timeslices].
 
@@ -74,7 +76,7 @@ Different initial conditions may alter not only the duration of the transient ad
 
 This point is especially relevant when the model is calibrated or interpreted over a limited time window. If the early dynamics of the simulation are strongly shaped by the initial condition, then the apparent fit to observations or the apparent response to forcing may partly reflect initialisation choices rather than only the core parameterisation. A technically valid initial condition is therefore not automatically a satisfactory one. What matters is whether it produces a coherent ecological starting state relative to the objectives of the simulation.
 
-## 2.6. What must be initialised in OSMOSE
+### 2.6. What must be initialised in OSMOSE
 
 At a conceptual level, initialisation in OSMOSE must provide enough information to define the starting state of each focal population in a school-based representation. This involves several distinct components.
 
@@ -90,7 +92,7 @@ Fifth, some representation of spatial distribution is needed. In direct school-b
 
 These components show why initialisation in OSMOSE cannot be reduced to “setting an initial biomass”. The model requires a structured initial population state.
 
-## 2.7. Why practical initialisation methods are needed in OSMOSE
+### 2.7. Why practical initialisation methods are needed in OSMOSE
 
 Although the conceptual requirements of initialisation are broad, users rarely have direct empirical access to a complete school-level state at the beginning of a simulation. In most applications, they do not know the exact abundance, age, size, trophic level, and position of every school that should exist in the model domain at the initial time.
 
@@ -100,10 +102,64 @@ Different methods achieve this in different ways. Direct school-based initialisa
 
 All these methods respond to the same practical problem: the full initial state required by OSMOSE is rarely observed directly, so it must either be supplied from a previous model state, reconstructed from partial information, or allowed to emerge indirectly through model dynamics.
 
-## 2.8. From conceptual initial state to implemented input structures
+### 2.8. From conceptual initial state to implemented input structures
 
 The conceptual initial state described above is not represented in a single unique format in OSMOSE 4.4. Instead, the model supports different implemented input structures corresponding to different initialisation strategies.
 
 In direct school-based initialisation, the implemented input is a restart-like netCDF file containing one record per school. In reconstructed population-level initialisation, the implemented input is a set of `population.initialization.*` parameters that describe biomass and structure at class level, from which the OSMOSE core simulator creates schools at runtime. In egg seeding initialisation, the implemented input is neither a school table nor a class-based initial population block, but a set of seeding controls that allow the early population to emerge through reproduction.
 
 This distinction between conceptual initial state and implemented input structure is important. Different methods may ultimately aim to represent the same underlying ecological idea—a starting population distributed across sizes, ages, schools, and space—while using different technical encodings to do so. The role of the following sections is therefore to explain how OSMOSE 4.4 moves from these conceptual requirements to the concrete methods and parameters that users must configure.
+
+## Method overview in Osmose
+
+OSMOSE 4.4 includes several routes to define the initial state of focal species at the beginning of a simulation. These routes differ in the way the initial population is described, in the amount of information they require from the user, and in the degree to which the initial state is provided directly or reconstructed from other inputs.
+
+At the broadest level, the initialisation module supports two main types of workflow. In one case, the initial state is provided directly as a school-by-school description. In the other, the initial state is reconstructed first at population level and only later translated into schools. In addition, OSMOSE retains an older seeding-based route in which the model is allowed to generate the initial population dynamically over an initial period.
+
+These methods coexist in OSMOSE 4.4 because they reflect different historical stages in the development of the model and different practical needs. Some methods are more explicit and direct, while others are more practical when the user has standard biological parameterisation and a limited set of observational inputs but no full restart-like initial state.
+
+For clarity, this document distinguishes between the following conceptual methods:
+
+-   **Reconstructed population-level initialisation**
+-   **Direct school-level initialisation**
+-   **Egg seeding initialisation**
+
+In addition, the current codebase includes a conversion route that derives a population-level initialisation block from restart outputs. This route is best understood as a bridge between school-level and population-level workflows rather than as a fully separate conceptual method.
+
+### 3.4. Comparative overview of the methods
+
+The three main initialisation families differ in what they require from the user, what they produce, and what type of question they are best suited to answer.
+
+The reconstructed population-level initialisation requires a standard species parameterisation together with initialisation-relevant observational inputs, such as biomass, yield, and, when available, catch-at-length. It produces a population-level initialisation block, which is then expanded into schools by the core simulation engine. Its main advantage is practical usability: it allows a coherent initial state to be generated without requiring an explicit school file. Its main limitation is that the reconstruction is approximate and depends on the quality and consistency of the supplied biological and observational inputs.
+
+Direct school-level initialisation requires a restart-like netCDF file describing the initial schools explicitly. It produces no intermediate reconstruction, because the file itself is already the direct initial state. Its main advantage is precision and transparency at school level. Its main limitation is that preparing such a file can be technically demanding, especially outside restart or coupling contexts.
+
+Egg seeding initialisation requires only the configuration of a seeding duration and seeding biomasses by species. It does not define the full initial state explicitly, but instead lets the model generate it over time. Its main advantage is conceptual simplicity in some special cases. Its main limitation is that the starting state is highly indirect and may require longer stabilisation before the model reaches a satisfactory demographic structure, but this is not guaranteed.
+
+The restart-derived conversion route is best regarded as a utility workflow. It uses an already available school-level state as its starting point and produces a population-level parameter block that can later be reused. It is therefore especially useful for moving between initialisation representations.
+
+### 3.5. Why reconstructed population-level initialisation is the preferred default
+
+For OSMOSE 4.4, reconstructed population-level initialisation should generally be regarded as the preferred default method. This preference is based less on theoretical elegance than on practical balance.
+
+Compared with direct school-level initialisation, the population-level route is easier to set up in ordinary modelling workflows because it does not require the user to prepare a complete school-by-school initial state file. At the same time, compared with egg seeding, it offers a much more explicit and controllable representation of the starting population. The user can inspect the generated `population.initialization.*` block, verify the reconstructed biomass and demographic structure, and diagnose inconsistencies before running the simulation.
+
+This method also integrates naturally with the regular OSMOSE parameterisation. Most of the biological parameters it uses are already part of the standard model configuration, which reduces duplication and improves internal consistency. Although the current implementation includes patches added to extend the method to more data-poor situations, its overall logic remains well aligned with ordinary OSMOSE parameterisation practice.
+
+For these reasons, reconstructed population-level initialisation provides the most useful compromise between realism, flexibility, and practical usability in the current version of the model.
+
+### 3.6. Common source of confusion: population-level versus school-level initialisation
+
+A recurring difficulty in the use of the OSMOSE initialisation module is the tendency to mix up the representation level of the initial state.
+
+In school-level initialisation, the initial condition is the explicit list of schools. Each school already exists in the input file with its own species, position, abundance, age, length, weight, and trophic level. The file therefore defines the initial state directly.
+
+In population-level initialisation, the initial condition is not a created from a list of schools but a species-level description of the population distributed across classes. The `population.initialization.*` parameters do not identify individual schools in advance. Instead, they describe how much biomass should be placed in each class, what age and trophic level should be associated with that class, and how many schools should be created to represent it. The actual schools that represent the initial state are then generated from this aggregated description by the OSMOSE core simulator.
+
+This distinction is important in its own right, but in OSMOSE 4.4 it is further complicated by the existence of preparatory procedures that generate the population-level block from data or from restart outputs. As a result, users often encounter three different objects in a single workflow:
+
+-   observational and biological inputs used to reconstruct a population-level initial state;
+-   the generated `population.initialization.*` block;
+-   the schools ultimately created by the simulator.
+
+These are three different representations of the initial state at different stages of the workflow, but the latter are formally the *initial conditions* of the model. The rest of this document is structured precisely to keep them separate: Section 4 focuses on reconstructed population-level initialisation, Section 5 on the other implemented methods, and Section 6 on the user-facing configuration and parameter documentation.
