@@ -4,7 +4,7 @@ For the conceptual interpretation of these equations, see [[Economic Module Conc
 
 ## Costs
 
-Based on [[TQV18](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#TQV18)](#TQV18), [[QSK+18](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#QSK+18)](#QSK+18) and [[LDDS19](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#LDDS19)](#LDDS19).
+Based on [TQV18](#TQV18), [QSK+18](#QSK+18) and [LDDS19](#LDDS19).
 
 Fishing costs depend on the availability of fish and the amount of fish harvested. We assume perfect selectivity with respect to species, but imperfect selectivity with respect to the size of species. Depending on the gear, larger or smaller fish of a species can be retained by the gear. The part of the population that could potentially be harvested is the accessible biomass. For example, with a trawl-like fishing net the probability of retainment increases with the size of the fish by a sigmoid pattern:
 
@@ -52,7 +52,7 @@ $$
 
 ## Demand
 
-Based on [[QR13](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#QR13)](#QR13), [[QRS+16](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#QRS+16)](#QRS+16), [[QSK+18](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#QSK+18)](#QSK+18), [[GQ16](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#GQ16)](#GQ16), [[TQV18](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#TQV18)](#TQV18) and [[LDDS19](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#LDDS19)](#LDDS19).
+Based on [QR13](#QR13), [QRS+16](#QRS+16), [QSK+18](#QSK+18), [GQ16](#GQ16), [TQV18](#TQV18) and [LDDS19](#LDDS19).
 
 Consumers have preferences for certain species but also size classes of fish. Yet, when preferred species are rare, and thus expensive, consumers can shift their consumption towards more abundant species, depending on the elasticity of demand.
 
@@ -126,7 +126,7 @@ and we can estimate baseline costs $c_{i,0}$, stock elasticity $\chi_{i}$ and th
 
 ### Demand parameter estimation
 
-Considering each species as a monospecific model, we rearrange the demand function from [[SZQ23](https://chatgpt.com/g/g-p-68ed45b96608819182435a32ffbc7862-osmose/c/6a2a7a94-18fc-83eb-9352-641001d48bb8#SZQ23)](#SZQ23) to get:
+Considering each species as a monospecific model, we rearrange the demand function from [SZQ23](#SZQ23) to get:
 
 $$
 p_{i,s, t} h_{i,s,t}^{\frac{1}{\mu_i}} =\beta_{i,s}  \sum_j p_{i,j,t} h_{i,j,t}^ {\frac{1}{\mu_i}}
@@ -155,6 +155,33 @@ $$
 $$
 
 we can estimate $\gamma$ and $\eta$.
+
+---
+
+<a name="TQV18">TQV18</a>: Olli Tahvonen, Martin F. Quaas, and Rüdiger Voss. Harvesting selectivity and stochastic recruitment in
+economic models of age-structured fisheries. Journal of Environmental Economics and Management,
+92:659–676, 2018.
+
+<a name="QSK+18">QSK+18</a>: Martin F. Quaas, Max T. Stoeven, Bernd Klauer, Thomas Petersen, and Johannes Schiller. Windows of
+opportunity for sustainable fisheries management: the case of Eastern Baltic cod. Environmental and
+Resource Economics, 70(2):323–341, 2018.
+
+<a name="LDDS19">LDDS19</a>: Kira Lancker, A.L. Deppenmeier, T. Demissie, and J.O. Schmidt. Climate change adaptation and the role
+of fuel subsidies: an empirical bio-economic modeling study for an artisanal open-access fishery. PLoS
+ONE, 14(8):e0220433, 2019.
+
+<a name="QR13">QR13</a>: Martin F. Quaas and Till Requate. Sushi or fish fingers? Seafood diversity, collapsing fish stocks and
+multi-species fishery management. Scandinavian Journal of Economics, 115(2):381–422, 2013.
+
+<a name="QRS+16">QRS+16</a>: Martin F. Quaas, Thorsten B. H. Reusch, Jörn O. Schmidt, Olli Tahvonen, and Rudi Voss. It is the econ-
+omy, stupid! Projecting the fate of fish populations using ecological-economic modeling. Global Change
+Biology, 22(1):264–270, 2016.
+
+<a name="GQ16">GQ16</a>: Rolf A. Groeneveld and Martin F. Quaas. Promoting selective fisheries through certification? an analysis
+of the PNA unassociated-sets purse seine fishery. Fisheries Research, 182:69 – 78, 2016.
+
+<a name="SZQ23">SZQ23</a>: Hanna Schenk, Fabian Zimmermann and Martin F. Quaas. The economics of reversing fisheries-induced evolution. Nature Sustainability, 6:706 – 711, 2023.
+
 
 ## Related pages
 
