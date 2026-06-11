@@ -2,22 +2,11 @@ While running OSMOSE there are multiple different processes that will happen at 
 
 ![Flowchart of Processes](img/Flowchart_Processes.png)
 
-* [Incoming flux][incoming]
-* [School initialisation][school_init]
-* [LTL Update][ltl_update]
-* [Movement][movement]
-* [Mortality][mortality]
-* [Growth][growth]
-* [Reproduction][reproduction]
+* [[Incoming flux|Influx]]
+* [[School initialisation|School Init]]
+* [[LTL update|LTL Update]]
+* [[Movement|Processes Movement]]
+* [[Mortality|Processes Mortality]]
+* [[Growth|Processes Growth]]
+* [[Reproduction|Processes Reproduction]]
 
-
-
-[growth]: https://github.com/osmose-model/osmose/wiki/Growth
-[incoming]: https://github.com/osmose-model/osmose/wiki/Influx
-[school_init]: https://github.com/osmose-model/osmose/wiki/School-Init
-
-[movement]: https://github.com/osmose-model/osmose/wiki/Movement
-[ltl_update]: https://github.com/osmose-model/osmose/wiki/LTL-Update
-
-[reproduction]: https://github.com/osmose-model/osmose/wiki/Reproduction
-[mortality]: https://github.com/osmose-model/osmose/wiki/Mortality
