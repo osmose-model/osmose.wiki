@@ -14,25 +14,6 @@
 
 - [Software Components](https://github.com/osmose-model/osmose/wiki/Software-Components)
 
----
-
-- [Inputs and Configuration](https://github.com/osmose-model/osmose/wiki/Inputs-and-Configuration)
-
-- [Initialisation](https://github.com/osmose-model/osmose/wiki/Initialisation)
-
----
-
-- [Processes](https://github.com/osmose-model/osmose/wiki/Processes)
-    - [Growth](https://github.com/osmose-model/osmose/wiki/Processes-Growth)
-    - [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction)
-    - [Maturation](https://github.com/osmose-model/osmose/wiki/Processes-Maturation)
-    - [Mortality](https://github.com/osmose-model/osmose/wiki/Processes-Mortality)
-    - [Predation](https://github.com/osmose-model/osmose/wiki/Processes-Predation)
-    - [Starvation](https://github.com/osmose-model/osmose/wiki/Processes-Starvation)
-    - [Movement](https://github.com/osmose-model/osmose/wiki/Processes-Movement)
-    - [Fishing](https://github.com/osmose-model/osmose/wiki/Processes-Fishing)
-    - [Detritus](https://github.com/osmose-model/osmose/wiki/Processes-Detritus)
-
 - [Modules](https://github.com/osmose-model/osmose/wiki/Modules)
     - [Bioenergetic Module](https://github.com/osmose-model/osmose/wiki/Modules-Bioenergetic-Module)
     - [Ecogenetic Module](https://github.com/osmose-model/osmose/wiki/Modules-Ecogenetic-Module)
@@ -41,10 +22,18 @@
     - [Individual-Based Fisheries Module](https://github.com/osmose-model/osmose/wiki/Modules-Individual-Based-Fisheries-Module)
     - [Stable Isotopes Module](https://github.com/osmose-model/osmose/wiki/Modules-Stable-Isotopes-Module)
     - [Observation Module](https://github.com/osmose-model/osmose/wiki/Modules-Observation-Module)
+    
+---
+
+- [Processes](https://github.com/osmose-model/osmose/wiki/Processes)
+
+- [Inputs and Configuration](https://github.com/osmose-model/osmose/wiki/Inputs-and-Configuration)
+
+- [Outputs and Observation](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation)
 
 ---
 
-- [Outputs and Observation](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation)
+- [Initialisation](https://github.com/osmose-model/osmose/wiki/Initialisation)
 
 - [Calibration and Validation](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation)
 
@@ -59,8 +48,6 @@
     - [Configuration keys](https://github.com/osmose-model/osmose/wiki/Reference-Configuration-Keys)
     - [Input file formats](https://github.com/osmose-model/osmose/wiki/Reference-Input-File-Formats)
     - [Output file formats](https://github.com/osmose-model/osmose/wiki/Reference-Output-File-Formats)
-    - [Units](https://github.com/osmose-model/osmose/wiki/Reference-Units)
-    - [Algorithms](https://github.com/osmose-model/osmose/wiki/Reference-Algorithms)
     - [Glossary](https://github.com/osmose-model/osmose/wiki/Reference-Glossary)
 
 ---
@@ -68,7 +55,5 @@
 - [Development and Contribution](https://github.com/osmose-model/osmose/wiki/Development-and-Contribution)
 
 - [Release Notes](https://github.com/osmose-model/osmose/wiki/Release-Notes)
-
----
 
 - [Full Documentation](https://github.com/osmose-model/osmose/wiki/Documentation-index)
