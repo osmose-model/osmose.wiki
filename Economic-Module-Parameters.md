@@ -1,5 +1,3 @@
-# Economic Module Parameters
-
 This page provides a reference list of the main parameters and variables used in the Economic Module.
 
 For the equations where these quantities are used, see [[Economic Module Mathematical Formulation]]. For the conceptual interpretation of the module, see [[Economic Module Concepts and Assumptions]]. For the data needed to estimate or provide these parameters, see [[Economic Module Data Requirements]].
