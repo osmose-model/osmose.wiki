@@ -43,7 +43,7 @@ $$
  \end{cases}
 $$
 
-where $\eta$ is the ratio of energy density between somatic and gonadic tissues, and the second and third expressions account for maintenance coverage by energy reserves contained in gonads. In the former case, gonads’ energy can fully cover maintenance costs but in the latter it cannot, so that individuals undergo energetic starvation and incur additional starvation mortality (see [Mortality](https://github.com/osmose-model/osmose/wiki/Mortality)).
+where $\eta$ is the ratio of energy density between somatic and gonadic tissues, and the second and third expressions account for maintenance coverage by energy reserves contained in gonads. In the former case, gonads’ energy can fully cover maintenance costs but in the latter it cannot, so that individuals undergo energetic starvation and incur additional starvation mortality (see [Mortality](https://github.com/osmose-model/osmose/wiki/Processes-Mortality)).
 
 The above equation mechanistically describes somatic mass increment at each time step. The length of an individual of school $i$ at time $t$ is then obtained from the length-mass allometric relationship:
 

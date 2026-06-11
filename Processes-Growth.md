@@ -24,5 +24,5 @@ $\Delta L(a) = L(a + 1) - L(a)$ is the mean length increase determined from a gr
 
 The two growth functions are described in the following links:
 
-- [Von Bertalanffy growth](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy)
-- [Gompertz](https://github.com/osmose-model/osmose/wiki/Growth:-Gompertz)
+- [Von Bertalanffy growth](https://github.com/osmose-model/osmose/wiki/Processes-Growth:-Von-Bertalanffy)
+- [Gompertz](https://github.com/osmose-model/osmose/wiki/Processes-Growth:-Gompertz)

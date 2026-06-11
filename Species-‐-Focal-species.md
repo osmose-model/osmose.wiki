@@ -17,23 +17,23 @@ Focal species are defined with a huge number of parameters, each associated with
 | species.sexratio.spX | Sex ratio (fraction of females) | Float |
 | species.length2weight.allometric.power.spX | Power of the allometric relationship |  |
 | species.length2weight.condition.factor.spX | Factor of the allometric relationship |  |
-| population.seeding.biomass.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction) |  |
-| population.seeding.biomass.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction) |  |
-| reproduction.season.file.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction) |  |
-| species.relativefecundity.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction) |  |
-| species.absolutefecundity.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction) |  |
-| movement.distribution.method.spX | See [Movement](https://github.com/osmose-model/osmose/wiki/Movement) |  |
-| movement.randomwalk.range.spX | See [Movement](https://github.com/osmose-model/osmose/wiki/Movement) |  |
+| population.seeding.biomass.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction) |  |
+| population.seeding.biomass.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction) |  |
+| reproduction.season.file.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction) |  |
+| species.relativefecundity.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction) |  |
+| species.absolutefecundity.spX | See [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction) |  |
+| movement.distribution.method.spX | See [Movement](https://github.com/osmose-model/osmose/wiki/Processes-Movement) |  |
+| movement.randomwalk.range.spX | See [Movement](https://github.com/osmose-model/osmose/wiki/Processes-Movement) |  |
 | mortality.out.rate.spX | Mortality rate for out-of-domain schools | $year^{-1}$ |
-| mortality.starvation.rate.max.spX | See [Starvation](https://github.com/osmose-model/osmose/wiki/Mortality:-Starvation) |  |
-| predation.efficiency.critical.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation) |  |
-| predation.ingestion.rate.max.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation) |  |
-| predation.predPrey.sizeRatio.max.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation) |  |
-| predation.predPrey.sizeRatio.min.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation) |  |
-| predation.predPrey.stage.threshold.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Mortality:-Predation) |  |
-| species.K.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy) |  |
-| species.lInf.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy) |  |
-| species.t0.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy) |  |
-| species.vonbertalanffy.threshold.age.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Growth:-Von-Bertalanffy) |  |
+| mortality.starvation.rate.max.spX | See [Starvation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Starvation) |  |
+| predation.efficiency.critical.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Predation) |  |
+| predation.ingestion.rate.max.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Predation) |  |
+| predation.predPrey.sizeRatio.max.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Predation) |  |
+| predation.predPrey.sizeRatio.min.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Predation) |  |
+| predation.predPrey.stage.threshold.spX | See [Predation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Predation) |  |
+| species.K.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Processes-Growth:-Von-Bertalanffy) |  |
+| species.lInf.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Processes-Growth:-Von-Bertalanffy) |  |
+| species.t0.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Processes-Growth:-Von-Bertalanffy) |  |
+| species.vonbertalanffy.threshold.age.spX | See [Von Bertalanfy](https://github.com/osmose-model/osmose/wiki/Processes-Growth:-Von-Bertalanffy) |  |
 | output.cutoff.age.spX | Species output cut-off age | $year^{-1}$ |
 | output.diet.stage.threshold.spX | Diet thresholds |  |

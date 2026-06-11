@@ -1,6 +1,6 @@
 This page provides a reference list of the main parameters and variables used in the Economic Module.
 
-For the equations where these quantities are used, see [[Economic Module Mathematical Formulation]]. For the conceptual interpretation of the module, see [[Economic Module Concepts and Assumptions]]. For the data needed to estimate or provide these parameters, see [[Economic Module Data Requirements]].
+For the equations where these quantities are used, see [[Bioeconomic Module Mathematical Formulation]]. For the conceptual interpretation of the module, see [[Bioeconomic Module Concepts and Assumptions]]. For the data needed to estimate or provide these parameters, see [[Bioeconomic Module Data Requirements]].
 
 ## Overview
 
@@ -177,10 +177,10 @@ The elasticities of substitution between size classes $\mu_i$ and between specie
 
 ## Related pages
 
-- [[Economic Module]]
-- [[Economic Module Concepts and Assumptions]]
-- [[Economic Module Mathematical Formulation]]
-- [[Economic Module Data Requirements]]
-- [[Economic Module Calibration]]
-- [[Economic Module Scenarios and Outputs]]
-- [[Economic Module Examples]]
+- [[Bioeconomic Module]]
+- [[Bioeconomic Module Concepts and Assumptions]]
+- [[Bioeconomic Module Mathematical Formulation]]
+- [[Bioeconomic Module Data Requirements]]
+- [[Bioeconomic Module Calibration]]
+- [[Bioeconomic Module Scenarios and Outputs]]
+- [[Bioeconomic Module Examples]]

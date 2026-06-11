@@ -7,12 +7,12 @@ This release introduces **major architectural improvements**, **new biological c
 -   **Background species system overhaul**
 -   **Region‑aware mortality**
 -   **Fishing & discards tracked in numbers**
--   **Maturity ogive (stochastic reproduction)** (see [here](https://github.com/osmose-model/osmose/wiki/Reproduction#stochastic-maturity) for details)
+-   **Maturity ogive (stochastic reproduction)** (see [here](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction#stochastic-maturity) for details)
 -   **New egg size bioenergetics formulation**
 -   **Reworked restart logic**
 -   **Large configuration key migration**
 -   **Simplified bioenergetics computation when lack of data** (see [Simplified Bioenergetics](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module:-Simplified-equations))
--   **Post-reproduction mortality** (see [here](https://github.com/osmose-model/osmose/wiki/Mortality:-Post%E2%80%90reproduction-mortality))
+-   **Post-reproduction mortality** (see [here](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Post%E2%80%90reproduction-mortality))
 
 These changes modernize the modeling framework and extend its biological, ecological, and economic realism.
 
@@ -68,7 +68,7 @@ These renames are **mandatory for existing configurations**.
 
 #### Maturity ogive
 
-See [here](https://github.com/osmose-model/osmose/wiki/Reproduction#stochastic-maturity) for details
+See [here](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction#stochastic-maturity) for details
 - `species.maturity.mode`: controls whether stochastic (`stochastic`) or deterministic (`legacy`) production is used.
 - `species.maturity.l50.sp#`: mean of the gaussian - `species.maturity.l75.sp#`
 
@@ -88,7 +88,7 @@ See [here](https://github.com/osmose-model/osmose/wiki/Reproduction#stochastic-m
 
 #### Bioeconomics module
 
-The bioeconomic module is now functional. Parameters are fully described [here](https://github.com/osmose-model/osmose/wiki/Economic-Module)
+The bioeconomic module is now functional. Parameters are fully described [here](https://github.com/osmose-model/osmose/wiki/Modules-Bioeconomic-Module)
 
 -   `species.stock.elasticity.sp#`
 -   `baseline.costs.t0.sp#`
@@ -102,7 +102,7 @@ The bioeconomic module is now functional. Parameters are fully described [here](
 
 #### Gradient based movements
 
-See details [here](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements)
+See details [here](https://github.com/osmose-model/osmose/wiki/Processes-Movement:-gradient-based-movements)
 
 -   `movement.random.walk.coef.sp#`: Random walk coefficient (between 0 and 1)
 -   `movement.base.search.radius.sp#`: perception (integer, ranging from 1 to 0)
@@ -130,7 +130,7 @@ Parameters to control whether a simplified bioenergetic implementation should be
 
 #### Gradient-based movement distribution
 
--   Gradient based spatial distribution has been included ([Gradient based movements](https://github.com/osmose-model/osmose/wiki/Movement:-gradient-based-movements))
+-   Gradient based spatial distribution has been included ([Gradient based movements](https://github.com/osmose-model/osmose/wiki/Processes-Movement:-gradient-based-movements))
 
 #### LTL predation
 
@@ -165,7 +165,7 @@ A new full subsystem handles background species:
 
 #### ✔ Stochastic maturity ogive
 
-Optional probabilistic (not deterministic) maturity (see [here](https://github.com/osmose-model/osmose/wiki/Reproduction#stochastic-maturity) for details):
+Optional probabilistic (not deterministic) maturity (see [here](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction#stochastic-maturity) for details):
 
 -   Uses parameters `species.maturity.l50.sp#` & `species.maturity.l75.sp#`
 -   A normal CDF calculates probability of maturing between timesteps

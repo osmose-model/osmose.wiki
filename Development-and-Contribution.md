@@ -97,7 +97,7 @@ GitHub wikis support the wiki-style syntax:
 [[Installation]]
 [[display text|Page-name]]
 [[Life cycle|Life-cycle]]
-[[How to contribute|How-to-contribute]]
+[[How to contribute|Development-and-Contribution]]
 ```
 This is especially useful when you want to create a link to a page that does not exist yet, since it helps signal that the topic should eventually be documented.
 

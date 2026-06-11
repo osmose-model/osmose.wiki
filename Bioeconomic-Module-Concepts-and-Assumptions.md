@@ -1,6 +1,6 @@
 This page describes the main concepts and assumptions behind the Economic Module. It explains how the module represents supply, demand, harvest accessibility, fishing costs, consumer preferences, profits and social welfare.
 
-For the full mathematical notation and equations, see [[Economic Module Mathematical Formulation]]. For the list of parameters, see [[Economic Module Parameters]].
+For the full mathematical notation and equations, see [[Bioeconomic Module Mathematical Formulation]]. For the list of parameters, see [[Bioeconomic Module Parameters]].
 
 ## General structure
 
@@ -34,7 +34,7 @@ For example, with a trawl-like fishing net, the probability of retainment increa
 
 The total available, or accessible, biomass of a species is calculated from the retained fraction of each size class. When a total biomass is harvested, this harvest is distributed to the size classes according to retainment. The biomass harvested from each size class therefore depends on the size-specific retainment, individual weight, population numbers and total harvest.
 
-The full equations for retainment, accessible biomass and harvest by size class are given in [[Economic Module Mathematical Formulation]].
+The full equations for retainment, accessible biomass and harvest by size class are given in [[Bioeconomic Module Mathematical Formulation]].
 
 ## Selectivity assumptions
 
@@ -54,7 +54,7 @@ Baseline harvesting costs may change over time. They may increase, for example, 
 
 The model also includes stock elasticity. This parameter controls how harvesting costs respond to changes in accessible biomass. When stock elasticity is below one, the stock is hyperstable, meaning that at constant effort an increase in available biomass does not necessarily result in a higher harvest.
 
-The full cost equation is given in [[Economic Module Mathematical Formulation]]. The corresponding parameters are described in [[Economic Module Parameters]].
+The full cost equation is given in [[Bioeconomic Module Mathematical Formulation]]. The corresponding parameters are described in [[Bioeconomic Module Parameters]].
 
 ## Revenue, profit and profit margin
 
@@ -64,7 +64,7 @@ Revenue depends on the biomass harvested from each species and size class and on
 
 The profit margin is the fraction of profits with respect to revenue. It provides a relative measure of profitability and is also used in the calibration of cost parameters.
 
-The full equations for revenue, profit and profit margin are given in [[Economic Module Mathematical Formulation]]. The calibration approach is described in [[Economic Module Calibration]].
+The full equations for revenue, profit and profit margin are given in [[Bioeconomic Module Mathematical Formulation]]. The calibration approach is described in [[Bioeconomic Module Calibration]].
 
 ## Demand side
 
@@ -97,7 +97,7 @@ Substitution among species describes how easily consumers replace one species wi
 
 If a species has only one size class, the consumer cannot substitute between size classes but can still substitute between species.
 
-The utility and inverse demand equations are given in [[Economic Module Mathematical Formulation]].
+The utility and inverse demand equations are given in [[Bioeconomic Module Mathematical Formulation]].
 
 ## Prices and market equilibrium
 
@@ -107,7 +107,7 @@ Consumers maximise utility over the consumption of fish. This results in an inve
 
 The calibration of species and size-class preferences assumes market equilibrium. Under this assumption, observed prices and harvests can be used to estimate preference parameters.
 
-The estimation approach is described in [[Economic Module Calibration]].
+The estimation approach is described in [[Bioeconomic Module Calibration]].
 
 ## Social welfare
 
@@ -117,7 +117,7 @@ Since individuals discount future utility, the module can represent total net pr
 
 This welfare perspective differs from a private-profit perspective. Private profit focuses on the revenue and costs of fishing. Social welfare combines the benefits of fish consumption with the costs of extraction.
 
-The full net present value formulation is given in [[Economic Module Mathematical Formulation]].
+The full net present value formulation is given in [[Bioeconomic Module Mathematical Formulation]].
 
 ## Main assumptions
 
@@ -140,10 +140,10 @@ The current formulation relies on the following assumptions:
 
 ## Links to related pages
 
-* [[Economic Module]]
-* [[Economic Module Mathematical Formulation]]
-* [[Economic Module Parameters]]
-* [[Economic Module Data Requirements]]
-* [[Economic Module Calibration]]
-* [[Economic Module Scenarios and Outputs]]
-* [[Economic Module Examples]]
+* [[Bioeconomic Module]]
+* [[Bioeconomic Module Mathematical Formulation]]
+* [[Bioeconomic Module Parameters]]
+* [[Bioeconomic Module Data Requirements]]
+* [[Bioeconomic Module Calibration]]
+* [[Bioeconomic Module Scenarios and Outputs]]
+* [[Bioeconomic Module Examples]]

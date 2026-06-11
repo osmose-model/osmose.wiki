@@ -1,6 +1,6 @@
 This page summarises the main outputs of the Economic Module and examples of scenarios that can be explored.
 
-For the mathematical formulation of the module, see [[Economic Module Mathematical Formulation]]. For parameters, see [[Economic Module Parameters]]. For the required input data, see [[Economic Module Data Requirements]].
+For the mathematical formulation of the module, see [[Bioeconomic Module Mathematical Formulation]]. For parameters, see [[Bioeconomic Module Parameters]]. For the required input data, see [[Bioeconomic Module Data Requirements]].
 
 ## Output
 
@@ -49,7 +49,7 @@ Here, $c_{i,t}$ are baseline harvesting costs that may increase (with increasing
 
 Future prices are derived from the inverse demand function. Consumers maximise utility over the consumption of fish $h_{i,s,t}$, resulting in prices that depend on harvest, consumer preferences and substitution among size classes and species.
 
-For the inverse demand equations, see [[Economic Module Mathematical Formulation]].
+For the inverse demand equations, see [[Bioeconomic Module Mathematical Formulation]].
 
 ## Scenarios
 
@@ -104,10 +104,10 @@ Changing $\beta_{i,s}$ can be used to see what happens when consumers prefer lar
 
 ## Related pages
 
-- [[Economic Module]]
-- [[Economic Module Concepts and Assumptions]]
-- [[Economic Module Mathematical Formulation]]
-- [[Economic Module Parameters]]
-- [[Economic Module Data Requirements]]
-- [[Economic Module Calibration]]
-- [[Economic Module Examples]]
+- [[Bioeconomic Module]]
+- [[Bioeconomic Module Concepts and Assumptions]]
+- [[Bioeconomic Module Mathematical Formulation]]
+- [[Bioeconomic Module Parameters]]
+- [[Bioeconomic Module Data Requirements]]
+- [[Bioeconomic Module Calibration]]
+- [[Bioeconomic Module Examples]]

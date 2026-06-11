@@ -1,6 +1,6 @@
 This page describes the data required to parameterise and apply the Economic Module, with emphasis on which inputs come from OSMOSE and which inputs must be provided externally.
 
-For the equations where these quantities are used, see [[Economic Module Mathematical Formulation]]. For the list of parameters, see [[Economic Module Parameters]]. For the estimation workflow, see [[Economic Module Calibration]].
+For the equations where these quantities are used, see [[Bioeconomic Module Mathematical Formulation]]. For the list of parameters, see [[Bioeconomic Module Parameters]]. For the estimation workflow, see [[Bioeconomic Module Calibration]].
 
 ## Overview
 
@@ -156,7 +156,7 @@ The following parameters are estimated from these data:
 
 The biological and fishery inputs may come from OSMOSE, while profitability data must be provided externally.
 
-For details, see [[Economic Module Calibration]].
+For details, see [[Bioeconomic Module Calibration]].
 
 ## Data used for demand parameter estimation
 
@@ -240,10 +240,10 @@ When some of these data are unavailable, assumptions or simplified parameterisat
 
 ## Related pages
 
-- [[Economic Module]]
-- [[Economic Module Concepts and Assumptions]]
-- [[Economic Module Mathematical Formulation]]
-- [[Economic Module Parameters]]
-- [[Economic Module Calibration]]
-- [[Economic Module Scenarios and Outputs]]
-- [[Economic Module Examples]]
+- [[Bioeconomic Module]]
+- [[Bioeconomic Module Concepts and Assumptions]]
+- [[Bioeconomic Module Mathematical Formulation]]
+- [[Bioeconomic Module Parameters]]
+- [[Bioeconomic Module Calibration]]
+- [[Bioeconomic Module Scenarios and Outputs]]
+- [[Bioeconomic Module Examples]]

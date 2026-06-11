@@ -11,7 +11,7 @@ OSMOSE 4.4 currently supports three main conceptual routes for initialisation:
 - Reconstructed population-level initialisation (recommended)
 - Direct school-based initialisation (used to restart a simulation)
 
-Conceptual background on initialization methods in general and in Osmose in particular are provided [[here|Initialisation Conceptual background]]. 
+Conceptual background on initialization methods in general and in Osmose in particular are provided [[here|Initialisation Concepts]]. 
 
 The detailed description of the parameterizations are provided **here (to complete)**
 
@@ -36,17 +36,17 @@ For most applications in OSMOSE 4.4, the recommended workflow is therefore clear
 If you are new to the initialisation module, start here:
 
 <!-- 1. [[Summary (to remove?)|Initialisation Summary]] -->
-1. [[Conceptual background|Initialisation Conceptual background]]
+1. [[Conceptual background|Initialisation Concepts]]
 2. [[Overview of initialisation methods in OSMOSE 4.4|Initialisation Method overview]]
-3. [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
+3. [[Reconstructed population-level initialisation|Initialisation Reconstructed Populations]]
 
 If you want practical setup guidance:
 
-1. [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
-2. [[User guidance and parameter documentation|Initialisation User guide]]
+1. [[Reconstructed population-level initialisation|Initialisation Reconstructed Populations]]
+2. [[User guidance and parameter documentation|Initialisation Workflows]]
 3. [[Appendix C. Example data-layer configuration for reconstructed population-level initialisation|Initialisation Appendix Data layer example]]
 4. [[Appendix D. Example generated population.initialization block|Initialisation Appendix Population initialization block]]
-5. [[Appendix F. Troubleshooting checklist|Initialisation Appendix Troubleshooting checklist]]
+5. [[Appendix F. Troubleshooting checklist|Initialisation Troubleshooting]]
 
 If you need alternative workflows:
 
@@ -60,11 +60,11 @@ If you need alternative workflows:
 
 <!-- - [[Summary (to remove?) |Initialisation Summary]] -->
 - [[Introduction|Initialisation Introduction]]
-- [[Conceptual background|Initialisation Conceptual background]]
+- [[Conceptual background|Initialisation Concepts]]
 - [[Overview of initialisation methods in OSMOSE 4.4|Initialisation Method overview]]
-- [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
+- [[Reconstructed population-level initialisation|Initialisation Reconstructed Populations]]
 - [[Other implemented initialisation methods|Initialisation Other methods]]
-- [[User guidance and parameter documentation|Initialisation User guide]]
+- [[User guidance and parameter documentation|Initialisation Workflows]]
 - [[Limitations and outlook|Initialisation Limitations and outlook]]
 - [[Conclusion|Initialisation Conclusion]]
 
@@ -73,13 +73,13 @@ If you need alternative workflows:
 ## Legacy pages
 
 The following pages correspond to older initialisation workflows and naming conventions. Their content has been incorporated into the current documentation, especially under:
-- [[Reconstructed population-level initialisation|Initialisation Reconstructed population‐level]]
+- [[Reconstructed population-level initialisation|Initialisation Reconstructed Populations]]
 - [[Other implemented initialisation methods|Initialisation Other methods]]
 - [[Appendix B. Example configuration and file structure for direct school-based initialisation|Initialisation Appendix Direct school-based example]]
 
 They are retained here for reference and backward compatibility:
 
-- [[Initialisation NetCDF]]
+- [[Initialisation NetCDF Restart]]
 - [[Initialisation Seeding]]
 - [[Initialisation Relative-biomass]]
 
@@ -92,4 +92,4 @@ They are retained here for reference and backward compatibility:
 - [[Appendix C. Example data-layer configuration for reconstructed population-level initialisation|Initialisation Appendix Data layer example]]
 - [[Appendix D. Example generated population.initialization block|Initialisation Appendix Population initialization block]]
 - [[Appendix E. Workflow diagram from data layer to school creation|Initialisation Appendix Workflow diagram]]
-- [[Appendix F. Troubleshooting checklist|Initialisation Appendix Troubleshooting checklist]]
+- [[Appendix F. Troubleshooting checklist|Initialisation Troubleshooting]]

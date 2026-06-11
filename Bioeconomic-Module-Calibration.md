@@ -1,6 +1,6 @@
 This page describes the calibration of the Economic Module.
 
-For the mathematical formulation of the cost, demand and social optimum equations, see [[Economic Module Mathematical Formulation]]. For the list of parameters, see [[Economic Module Parameters]]. For the required input data, see [[Economic Module Data Requirements]].
+For the mathematical formulation of the cost, demand and social optimum equations, see [[Bioeconomic Module Mathematical Formulation]]. For the list of parameters, see [[Bioeconomic Module Parameters]]. For the required input data, see [[Bioeconomic Module Data Requirements]].
 
 ## Calibration
 
@@ -63,10 +63,10 @@ for species ($i$), size class ($s$) and year ($t$) as indicated.
 
 ## Related pages
 
-- [[Economic Module]]
-- [[Economic Module Concepts and Assumptions]]
-- [[Economic Module Mathematical Formulation]]
-- [[Economic Module Parameters]]
-- [[Economic Module Data Requirements]]
-- [[Economic Module Scenarios and Outputs]]
-- [[Economic Module Examples]]
+- [[Bioeconomic Module]]
+- [[Bioeconomic Module Concepts and Assumptions]]
+- [[Bioeconomic Module Mathematical Formulation]]
+- [[Bioeconomic Module Parameters]]
+- [[Bioeconomic Module Data Requirements]]
+- [[Bioeconomic Module Scenarios and Outputs]]
+- [[Bioeconomic Module Examples]]

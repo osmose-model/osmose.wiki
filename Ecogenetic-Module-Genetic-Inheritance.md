@@ -1,6 +1,6 @@
 # Genetic inheritance
 
-Both functional and neutral loci follow Mendelian inheritance under sexual reproduction. Reproduction is panmictic, which means that all sexually mature individuals can contribute to mating pairs of parents irrespective of their location and phenotype. When a new school is created during the breeding season (see [Reproduction](https://github.com/osmose-model/osmose/wiki/Reproduction)), its two parents are randomly drawn from a multinomial distribution $M(2, p(t'))$ for 2 trials with a probability vector $p(t')$ composed of as many elements $p_i(t')$ as there are schools in the population. The $i^{th}$ element of $p_i(t')$ is defined as the relative fecundity of school $i$ in the population at the initial time step of the breeding season $t$:
+Both functional and neutral loci follow Mendelian inheritance under sexual reproduction. Reproduction is panmictic, which means that all sexually mature individuals can contribute to mating pairs of parents irrespective of their location and phenotype. When a new school is created during the breeding season (see [Reproduction](https://github.com/osmose-model/osmose/wiki/Processes-Reproduction)), its two parents are randomly drawn from a multinomial distribution $M(2, p(t'))$ for 2 trials with a probability vector $p(t')$ composed of as many elements $p_i(t')$ as there are schools in the population. The $i^{th}$ element of $p_i(t')$ is defined as the relative fecundity of school $i$ in the population at the initial time step of the breeding season $t$:
 
 $$
 p_i(t') = \dfrac

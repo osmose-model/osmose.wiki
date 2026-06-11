@@ -7,5 +7,5 @@ In Osmose, there are two implementations of fishing mortality:
 
 The by-gear mortality will be used when the parameter `module.multispecies.fisheries.enabled` is True and when the parameter `simulation.nfisheries` is greater than 0.
 
-- [By species implementation](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-By-species-mortality)
-- [By gear implementation](https://github.com/osmose-model/osmose/wiki/Mortality:-Fishing:-Fisheries)
+- [By species implementation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Fishing:-By-species-mortality)
+- [By gear implementation](https://github.com/osmose-model/osmose/wiki/Processes-Mortality:-Fishing:-Fisheries)

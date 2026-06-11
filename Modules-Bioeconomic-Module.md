@@ -28,7 +28,7 @@ Accessible biomass is the part of the population that can be harvested by a give
 
 Fishing costs increase with harvest and decrease when accessible biomass is higher. This means that fishing becomes more costly when fish are less available, less accessible, or less efficiently retained by the fishing process.
 
-See [[Economic Module Concepts and Assumptions]] and [[Economic Module Mathematical Formulation]] for the assumptions and equations used to represent accessible biomass and harvesting costs.
+See [[Bioeconomic Module Concepts and Assumptions]] and [[Bioeconomic Module Mathematical Formulation]] for the assumptions and equations used to represent accessible biomass and harvesting costs.
 
 ### Consumer demand and prices
 
@@ -36,13 +36,13 @@ Consumers may have preferences for particular species or size classes. The Econo
 
 This means that the price of a given catch component can depend on its own quantity, the availability of substitute products, and the relative preferences of consumers. The demand component is therefore useful when changes in size composition or species composition are expected to affect market value.
 
-See [[Economic Module Concepts and Assumptions]] and [[Economic Module Mathematical Formulation]] for the demand assumptions and inverse demand equations.
+See [[Bioeconomic Module Concepts and Assumptions]] and [[Bioeconomic Module Mathematical Formulation]] for the demand assumptions and inverse demand equations.
 
 ### Revenue, costs and profit
 
 The module calculates revenue from the value of harvested biomass and subtracts harvesting costs to estimate profit. These indicators can be produced by species, size class, time step, or at more aggregated levels, depending on the available inputs and the intended analysis.
 
-See [[Economic Module Scenarios and Outputs]] for the main indicators produced by the module.
+See [[Bioeconomic Module Scenarios and Outputs]] for the main indicators produced by the module.
 
 ### Welfare and optimisation
 
@@ -50,7 +50,7 @@ The module can also be used in a welfare perspective. In this case, the objectiv
 
 This framework can be used to compare alternative harvest strategies, selectivity patterns or management scenarios.
 
-See [[Economic Module Mathematical Formulation]] for the welfare objective and [[Economic Module Scenarios and Outputs]] for example applications.
+See [[Bioeconomic Module Mathematical Formulation]] for the welfare objective and [[Bioeconomic Module Scenarios and Outputs]] for example applications.
 
 ## Typical applications
 
@@ -93,26 +93,26 @@ Typical outputs include:
 * prices;
 * welfare-related indicators.
 
-See [[Economic Module Data Requirements]] for a detailed list of required and optional inputs, and [[Economic Module Parameters]] for a description of model parameters.
+See [[Bioeconomic Module Data Requirements]] for a detailed list of required and optional inputs, and [[Bioeconomic Module Parameters]] for a description of model parameters.
 
 ## Related pages
 
 The Economic Module documentation is organised into specialised pages:
 
-* [[Economic Module Concepts and Assumptions]]
-* [[Economic Module Mathematical Formulation]]
-* [[Economic Module Parameters]]
-* [[Economic Module Data Requirements]]
-* [[Economic Module Calibration]]
-* [[Economic Module Scenarios and Outputs]]
-* [[Economic Module Examples]]
+* [[Bioeconomic Module Concepts and Assumptions]]
+* [[Bioeconomic Module Mathematical Formulation]]
+* [[Bioeconomic Module Parameters]]
+* [[Bioeconomic Module Data Requirements]]
+* [[Bioeconomic Module Calibration and Validation-and-Validation]]
+* [[Bioeconomic Module Scenarios and Outputs]]
+* [[Bioeconomic Module Examples]]
 
 ## Recommended reading order
 
-New users should start with this page and then read [[Economic Module Concepts and Assumptions]].
+New users should start with this page and then read [[Bioeconomic Module Concepts and Assumptions]].
 
-Users implementing or reviewing the equations should continue with [[Economic Module Mathematical Formulation]] and [[Economic Module Parameters]].
+Users implementing or reviewing the equations should continue with [[Bioeconomic Module Mathematical Formulation]] and [[Bioeconomic Module Parameters]].
 
-Users preparing a case study should read [[Economic Module Data Requirements]], [[Economic Module Calibration]] and [[Economic Module Scenarios and Outputs]].
+Users preparing a case study should read [[Bioeconomic Module Data Requirements]], [[Bioeconomic Module Calibration and Validation-and-Validation]] and [[Bioeconomic Module Scenarios and Outputs]].
 
-Users looking for practical guidance should consult [[Economic Module Examples]].
+Users looking for practical guidance should consult [[Bioeconomic Module Examples]].

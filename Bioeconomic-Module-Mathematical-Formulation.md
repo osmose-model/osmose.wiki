@@ -1,6 +1,6 @@
 This page presents the mathematical formulation of the Economic Module. It includes the equations used to represent accessible biomass, size-dependent harvest, fishing costs, profit, consumer demand, prices, social optimum and calibration relationships.
 
-For the conceptual interpretation of these equations, see [[Economic Module Concepts and Assumptions]]. For the list of parameters, see [[Economic Module Parameters]]. For data needs and estimation workflow, see [[Economic Module Data Requirements]] and [[Economic Module Calibration]].
+For the conceptual interpretation of these equations, see [[Bioeconomic Module Concepts and Assumptions]]. For the list of parameters, see [[Bioeconomic Module Parameters]]. For data needs and estimation workflow, see [[Bioeconomic Module Data Requirements]] and [[Bioeconomic Module Calibration]].
 
 ## Costs
 
@@ -112,7 +112,7 @@ A social planner, that accounts for consumer and producer surplus, would maximis
 
 We estimate parameters of the cost function given catch, accessible biomass and profitability data. Species and size class preferences are estimated using the inverse demand function assuming market equilibrium.
 
-The full calibration workflow is described in [[Economic Module Calibration]]. The equations below are included here because they define the mathematical relationships used for parameter estimation.
+The full calibration workflow is described in [[Bioeconomic Module Calibration]]. The equations below are included here because they define the mathematical relationships used for parameter estimation.
 
 ### Cost parameter estimation
 
@@ -185,10 +185,10 @@ of the PNA unassociated-sets purse seine fishery. Fisheries Research, 182:69 –
 
 ## Related pages
 
-* [[Economic Module]]
-* [[Economic Module Concepts and Assumptions]]
-* [[Economic Module Parameters]]
-* [[Economic Module Data Requirements]]
-* [[Economic Module Calibration]]
-* [[Economic Module Scenarios and Outputs]]
-* [[Economic Module Examples]]
+* [[Bioeconomic Module]]
+* [[Bioeconomic Module Concepts and Assumptions]]
+* [[Bioeconomic Module Parameters]]
+* [[Bioeconomic Module Data Requirements]]
+* [[Bioeconomic Module Calibration]]
+* [[Bioeconomic Module Scenarios and Outputs]]
+* [[Bioeconomic Module Examples]]
