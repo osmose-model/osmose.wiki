@@ -1,3 +1,5 @@
+# Getting Started
+
 This page helps new users install OSMOSE, prepare the required software environment, run a first simulation, and identify the next pages to read depending on their needs.
 
 OSMOSE can be used in different ways. Some users only need to run an existing configuration, while others need to prepare input files, modify model parameters, use the OSMOSE R package, run simulations on an HPC cluster, or contribute to the code. The pages below are organised to support these different entry points.
@@ -19,19 +21,19 @@ The Getting Started page provides guidance on:
 * [[Download Requirements|Getting Started Download Requirements]]
   Lists the software required to install and run OSMOSE, including the supported Java/JDK and R versions.
 
-* [[Getting Started Install OSMOSE]]
+* [[Install OSMOSE|Getting Started Install OSMOSE]]
   Explains how to install OSMOSE and check that the installation works.
 
-* [[Getting Started Install OSMOSE R Package]]
+* [[Install OSMOSE R Package|Getting Started Install OSMOSE R Package]]
   Explains how to install the OSMOSE R package, including the recommended use of `pak`, `remotes` or `devtools`, and links to the pkgdown documentation.
 
-* [[Getting Started Running OSMOSE]]
+* [[Running OSMOSE|Getting Started Running OSMOSE]]
   Explains how to run OSMOSE with an existing configuration.
 
-* [[Getting Started Datarmor Install]]
+* [[Datarmor Install|Getting Started Datarmor Install]]
   Provides specific instructions for installing and running OSMOSE on Datarmor.
 
-* [[Getting Started HPC Overview]]
+* [[HPC Overview|Getting Started HPC Overview]]
   Gives a generic introduction to running OSMOSE on high-performance computing systems.
 
 * [[Input]]
@@ -47,8 +49,8 @@ The Getting Started page provides guidance on:
 Start here if you want to install OSMOSE and run an already prepared configuration.
 
 1. [[Download Requirements|Getting Started Download Requirements]]
-2. [[Getting Started Install OSMOSE]]
-3. [[Getting Started Running OSMOSE]]
+2. [[Install OSMOSE|Getting Started Install OSMOSE]]
+3. [[Running OSMOSE|Getting Started Running OSMOSE]]
 4. [[Input]]
 
 ### Users preparing or modifying a configuration
@@ -57,7 +59,7 @@ Start here if you need to understand input files, update parameters, or adapt a 
 
 1. [[Download Requirements|Getting Started Download Requirements]]
 2. [[Input]]
-3. [[Getting Started Running OSMOSE]]
+3. [[Running OSMOSE|Getting Started Running OSMOSE]]
 4. [[Release Notes]]
 
 When updating an old configuration, check the release notes for changes in parameter names and configuration syntax.
@@ -67,10 +69,10 @@ When updating an old configuration, check the release notes for changes in param
 Start here if you want to use R tools to prepare inputs, run workflows, analyse outputs, or interact with OSMOSE from R.
 
 1. [[Download Requirements|Getting Started Download Requirements]]
-2. [[Getting Started Install OSMOSE R Package]]
+2. [[Install OSMOSE R Package|Getting Started Install OSMOSE R Package]]
 3. OSMOSE R package pkgdown documentation
 4. [[Input]]
-5. [[Getting Started Running OSMOSE]]
+5. [[Running OSMOSE|Getting Started Running OSMOSE]]
 
 The R package installation page should describe the recommended installation method and alternatives using `pak`, `remotes` and `devtools`.
 
@@ -79,9 +81,9 @@ The R package installation page should describe the recommended installation met
 Start here if you want to run OSMOSE on Datarmor or another computing cluster.
 
 1. [[Download Requirements|Getting Started Download Requirements]]
-2. [[Getting Started HPC Overview]]
-3. [[Getting Started Datarmor Install]]
-4. [[Getting Started Running OSMOSE]]
+2. [[HPC Overview|Getting Started HPC Overview]]
+3. [[Datarmor Install|Getting Started Datarmor Install]]
+4. [[Running OSMOSE|Getting Started Running OSMOSE]]
 
 The HPC overview gives general concepts that apply to many clusters. The Datarmor page gives specific instructions for the Datarmor environment.
 
@@ -90,8 +92,8 @@ The HPC overview gives general concepts that apply to many clusters. The Datarmo
 Start here if you plan to modify the code, test development versions, or contribute to OSMOSE.
 
 1. [[Download Requirements|Getting Started Download Requirements]]
-2. [[Getting Started Install OSMOSE]]
-3. [[Getting Started Install OSMOSE R Package]]
+2. [[Install OSMOSE|Getting Started Install OSMOSE]]
+3. [[Install OSMOSE R Package|Getting Started Install OSMOSE R Package]]
 4. [[Release Notes]]
 5. Developer documentation
 
@@ -104,8 +106,8 @@ This page is a navigation page. It should stay short and should not duplicate de
 Detailed information should be maintained in the corresponding pages:
 
 * software versions in [[Download Requirements|Getting Started Download Requirements]];
-* Java installation and OSMOSE installation in [[Getting Started Install OSMOSE]];
-* R package installation and pkgdown links in [[Getting Started Install OSMOSE R Package]];
-* cluster-specific instructions in [[Getting Started Datarmor Install]];
-* general HPC concepts in [[Getting Started HPC Overview]];
+* Java installation and OSMOSE installation in [[Install OSMOSE|Getting Started Install OSMOSE]];
+* R package installation and pkgdown links in [[Install OSMOSE R Package|Getting Started Install OSMOSE R Package]];
+* cluster-specific instructions in [[Datarmor Install|Getting Started Datarmor Install]];
+* general HPC concepts in [[HPC Overview|Getting Started HPC Overview]];
 * parameter-name changes in [[Release Notes]].
