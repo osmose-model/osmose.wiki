@@ -13,7 +13,7 @@
     -   [Spatial maps](https://github.com/osmose-model/osmose/wiki/Input-%E2%80%90-Spatial-maps)
     -   [Accessibility and catchability matrix](https://github.com/osmose-model/osmose/wiki/Input-%E2%80%90-Accessibility-and-catchability-matrix)
     -   [Time series](https://github.com/osmose-model/osmose/wiki/Input-%E2%80%90-Time-series)
--   [Initialization](https://github.com/osmose-model/osmose/wiki/Initialization)
+-   [Initialisation](https://github.com/osmose-model/osmose/wiki/Initialisation)
     -   [Seeding](https://github.com/osmose-model/osmose/wiki/Initialization-%E2%80%90-Seeding)
     -   [NetCDF](https://github.com/osmose-model/osmose/wiki/Initialization-%E2%80%90-NetCDF)
     -   [Relative biomass](https://github.com/osmose-model/osmose/wiki/Initialization-%E2%80%90-Relative-biomass)
