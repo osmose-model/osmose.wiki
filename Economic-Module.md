@@ -3,7 +3,13 @@
 
 ## Introduction
 
-The economic model takes into account supply and demand dynamics. Supply depends mainly on fishing costs that are stock-dependent and technology-dependent. Demand is driven by the price that consumers are willing to pay and consumer preferences for different species and different size classes. Since evolutionary change impacts demographic changes within the fish population it is particularly interesting to study economic impacts given consumer preferences for size classes.
+The economic module links the biological dynamics of exploited populations to the economic outcomes of fishing and fish consumption. It is designed to translate changes in abundance, size structure, harvest and selectivity into indicators such as harvesting costs, revenues, profits, prices and social welfare. In doing so, the module provides a framework for evaluating how biological changes, management controls and market preferences interact over time.
+
+The module is structured around two main components. The supply component describes the cost of harvesting fish as a function of harvest and accessible biomass. Accessible biomass depends on the abundance, body weight and size-dependent retention of individuals, allowing fishing costs to respond to both total stock availability and the size structure of the population. The demand component describes how consumers value fish from different species and size classes. Prices are derived from consumer preferences and substitution possibilities, so that changes in the composition of catches can affect economic value as well as total catch.
+
+This structure is particularly relevant for size-structured ecological models, where demographic or evolutionary changes may alter not only total biomass, but also the distribution of individuals among size classes. For example, if fishing or environmental change shifts the population towards smaller individuals, the economic consequences will depend on whether smaller fish are less valuable, whether consumers can substitute between size classes, and whether fishing costs change as accessible biomass changes.
+
+The module can be used for two complementary purposes. First, it can be used diagnostically, to estimate historical costs, prices, revenues and profits from observed or simulated catches. Second, it can be used prospectively, to compare alternative fishing scenarios, selectivity patterns or consumer-preference assumptions. In a management context, this allows biological outcomes to be evaluated alongside economic indicators and, where relevant, social welfare.
 
 ### Costs
 
