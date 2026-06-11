@@ -38,7 +38,7 @@ If you prefer to learn through worked examples, the [[OSMOSE tutorials|Tutorials
 
 ## Release notes
 
-Information on model updates and recent changes are available in the [[release notes|Release Notes]], including notes for specific versions, such as [[v4.4.0|Release-Notes:-v4.4.0]]. This part of the wiki helps track how the model and its documentation evolve over time.
+Information on model updates and recent changes are available in the [[release notes|Release Notes]], including notes for specific versions, such as [[v4.4.0|Release-Notes-OSMOSE-4.4.0]]. This part of the wiki helps track how the model and its documentation evolve over time.
 
 ## Full documentation index
 
