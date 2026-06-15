@@ -4,4 +4,4 @@ This module mechanistically describes somatic growth, sexual maturation, and rep
 
 The maturation process depends on both age and size and is represented by a maturation [reaction norm](https://en.wikipedia.org/wiki/Reaction_norm). Energy fluxes are influenced by temperature and oxygen concentration, allowing plastic responses to environmental conditions.
 
-The bioenergetic module describes the flow of energy from [[Energy Uptake|Bioenergetic Module Energy Uptake]] to [[New Tissue Production|Bioenergetic Module New Tissue Production]].
+The bioenergetic module describes the flow of energy from [[Energy Uptake|Bioenergetic Module Energy Uptake]] to [[New Tissue Production|Bioenergetic Module New Tissue Production]]. After [[uptake|Bioenergetic Module Energy Uptake]], a part of the energy is assimilated and a part is [[mobilized|Bioenergetic Module Energy Uptake]]. The mobilized energy is used to pay [[maintenance costs|Bioenergetic Module Energy Uptake]], to growth [[growth|Bioenergetic Module New Tissue Production]] and [[reproduction costs|Bioenergetic Module Reproduction]], depending on the [[maturation status|Bioenergetic Module Maturation]]. 
