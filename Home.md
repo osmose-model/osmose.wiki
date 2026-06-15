@@ -26,7 +26,7 @@ If you want a more general view, see [[Life cycle overview|Life cycle overview]]
 
 ## Advanced modules
 
-OSMOSE also includes several specialised modules that extend the core model. These are documented in their respective pages: [[Bioenergetic module|Modules Bioenergetic Module]], [[Genetic module|Modules Ecogenetic Module]], [[Economic module|Modules Bioeconomic Module]], [[Initialisation module|Initialisation]], [[Observation module|Modules Observation Module]] and [[Multispecies Fisheries module|Modules Multispecies Fisheries Module]]. These sections are especially useful for users interested in more advanced or specific implementations.
+OSMOSE also includes several specialised modules that extend the core model. These are documented in their respective pages: [[Bioenergetic module|Modules Bioenergetic Module]], [[Ecogenetic module|Modules Ecogenetic Module]], [[Bioeconomic module|Modules Bioeconomic Module]], [[Initialisation module|Initialisation]], [[Observation module|Modules Observation Module]] and [[Multispecies Fisheries module|Modules Multispecies Fisheries Module]]. These sections are especially useful for users interested in more advanced or specific implementations.
 
 ## Calibration
 
