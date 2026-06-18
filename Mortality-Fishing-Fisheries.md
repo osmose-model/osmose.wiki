@@ -1,6 +1,6 @@
 # Fisheries 
 
-Osmose includes a fisheries module that enable the computation of fishing mortality _by-gear_ rather than _by-species_, i.e. by distributing the fishing mortality across multiple species fished by a given fishing gear instead of being  [[species-specific|[Page-name](https://github.com/osmose-model/osmose/wiki/Mortality-Fishing-By-species-mortality)]]. In this mode, each fisheries gear will require to be parameterized. 
+Osmose includes a fisheries module that enable the computation of fishing mortality _by-gear_ rather than _by-species_, i.e. by distributing the fishing mortality across multiple species fished by a given fishing gear instead of being [species-specific](https://github.com/osmose-model/osmose/wiki/Mortality-Fishing-By-species-mortality)]]. In this mode, each fisheries gear will require to be parameterized. 
 
 The fisheries module, is activated by setting the parameter `module.multispecies.fisheries.enabled` to `True` and by setting the `simulation.nfisheries` parameter to the number of fishing gear to account in the model.
 
