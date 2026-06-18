@@ -1,31 +1,30 @@
 # Fisheries 
 
-Osmose includes a fisheries module that allows the computation of by-gear fishing mortality rather than by-species mortality.
+Osmose includes a fisheries module that enable the computation of fishing mortality _by-gear_ rather than _by-species_, i.e. by distributing the fishing mortality across multiple species fished by a given fishing gear instead of being  [[species-specific|[Page-name](https://github.com/osmose-model/osmose/wiki/Mortality-Fishing-By-species-mortality)]]. In this mode, each fisheries gear will require to be parameterized. 
 
-It is activated if the parameter `module.multispecies.fisheries.enabled` is True and if the `simulation.nfisheries` parameter is $> 0$.
-
-In this mode, each fisheries should be parameterised. 
+The fisheries module, is activated by setting the parameter `module.multispecies.fisheries.enabled` to `True` and by setting the `simulation.nfisheries` parameter to the number of fishing gear to account in the model.
 
 >[!CAUTION]
 >Using this mode is compulsory with the new calibration methodology.
+<!-- Sam here: Can this caution statement be more explicit? As it is, I don't really understand if it creates an issue/not to users during the calibration -->
 
 ## Fishing mortality rates
 
-Fisheries mortality time-series for each gear are now the product of three components:
+The time series defining the total fishing mortality $F_{tot}$ induced by each gear are defined by the product of three components:
 
 - A vector of fishing mortality rates associated with fishing periods, $F_{period}$
 - A vector of seasonality, which provides the time-variation of the fishing effort during a given season, $F_{season}$
 - A vector of multipliers, which provides a multiplication factor, $F_{base}$.
 
-Therefore, for a given time-step $t$, the value of the fishing mortality for a given fleet would be:
+Therefore the total fishing mortality induced by a given fleet at a given time-step $t$ is defined as:
 
 $$
-F(t) = F_{period}(t) \times F_{season}(t) \times F_{base}(t)
+F_{tot}(t) = F_{period}(t) \times F_{season}(t) \times F_{base}(t)
 $$
 
-
-Since the parameterisation is a bit tricky, a parameter (`fisheries.check.enabled`) allows to control whether the values of $F$,
-$F_{period}$, $F_{season}$ and $F_{base}$ should be saved. It allows the user to ensure that the given time-series are as expected.
+>[!Note]
+> The parameterisation of $F_{tot}$ can be tricky, with unrealistic values resulting from the product of the components. To be able to control whether the produced time-series $F_{tot}$ behave as expected and to save the values of $F_{tot}$,
+$F_{period}$, $F_{season}$ and $F_{base}$ parameters, users can use and set the `fisheries.check.enabled` parameter to `TRUE`.
 
 ### Fishing base
 
