@@ -2,6 +2,8 @@
 <img src="https://raw.githubusercontent.com/osmose-model/osmose-logos/refs/heads/master/logos-cynara/new-osmose-logo-small-nobkg.png">
 </div>
 
+test toto
+
 # Welcome to the OSMOSE documentation
 
 Welcome to the documentation wiki for [[OSMOSE]], a marine ecosystem model. This wiki is the main place to find: documentation on the model itself; its inputs and outputs; its main processes and modules, and the tools needed to develop, run and understand OSMOSE configurations. It is intended for both new users discovering OSMOSE and more advanced users looking for technical details on a specific component of the model.
