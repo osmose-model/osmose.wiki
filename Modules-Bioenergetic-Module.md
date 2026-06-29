@@ -5,6 +5,6 @@ It describes the flow of energy from [[Energy Uptake|Bioenergetic Module Energy 
 
 The maturation process depends on both age and size and is represented by a maturation [reaction norm](https://en.wikipedia.org/wiki/Reaction_norm). Energy fluxes are influenced by temperature and oxygen concentration, allowing plastic responses to environmental conditions.
 
-The [[mortalities|Bioenergetic Module Mortality]] emmerges from the processes represented in the bioenergetic budget: the predation mortality depends on the ingestion flux; the stravation mortality arises if the entrance of energy is lower than the maintenance needs.
+The [[mortalities|Bioenergetic Module Mortality]] emmerge from the processes represented in the bioenergetic budget: the predation mortality depends on the ingestion flux and the stravation mortality arises if the entrance of energy is lower than the maintenance needs.
 
 
