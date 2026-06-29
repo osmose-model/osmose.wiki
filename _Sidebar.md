@@ -41,7 +41,7 @@
 
 ---
 
-- [Tutorials and Workflows](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows)
+- [Tutorials, Workflows and Examples](https://github.com/osmose-model/osmose/wiki/Tutorials-Workflows-Examples)
     - [Configuration keys](https://github.com/osmose-model/osmose/wiki/Reference-Configuration-Keys)
     - [Input file formats](https://github.com/osmose-model/osmose/wiki/Reference-Input-File-Formats)
     - [Output file formats](https://github.com/osmose-model/osmose/wiki/Reference-Output-File-Formats)
