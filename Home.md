@@ -8,7 +8,7 @@ Welcome to the documentation wiki for [[OSMOSE]], a marine ecosystem model. This
 
 If you are new to OSMOSE, a good place to begin is the [[Getting started]] section. There you will find the main practical information needed to get started, including [[Download requirements|Getting-Started:-Download-Requirements]], [[OSMOSE install|Getting-Started:-Osmose-Install]], [[Running OSMOSE|Getting-Started:-Running-Osmose]], [[Updating a configuration|Getting-Started:-Updating-a-configuration-file]] and [[Datarmor install|Getting-Started:-Datarmor-Install]].
 
-This wiki is also a collaborative space; all contributions are welcome. Whether you want to improve an existing page, add a useful note, clarify a section or start a new topic, please see [[How to contribute|Development-and-Contribution]]. The documentation is meant to grow progressively, and contributors should not hesitate to expand pages, improve explanations or create links to topics that still need to be developed.
+This wiki is also a collaborative space; all contributions are welcome. Whether you want to improve an existing page, add a useful note, clarify a section or start a new topic, please see [[How to contribute|Development-and-Contribution-Wiki-Editing]]. The documentation is meant to grow progressively, and contributors should not hesitate to expand pages, improve explanations or create links to topics that still need to be developed.
 
 ## About OSMOSE
 
