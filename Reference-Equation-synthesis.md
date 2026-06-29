@@ -12,8 +12,8 @@ assumptions made in the model, and their definitions. All parameters
 with their respective configuration terms are listed at the end of the
 document (see
 <a href="#sec-parameters" class="quarto-xref">Section 4</a>). The
-current version is integrated as a page in the \[Osmose
-wiki\]{https://github.com/osmose-model/osmose/wiki} in its `.md` format,
+current version is integrated as a page in the [Osmose
+wiki](https://github.com/osmose-model/osmose/wiki) in its `.md` format,
 but other `.pdf` and `.html` versions are available in the
 [`Osmose guideline`
 repository](https://github.com/osmose-model/osmose-guidelines/tree/main/Osmose_Synthesis_equations-and-parameters)
