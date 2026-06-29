@@ -5,11 +5,11 @@
 - [Model Overview](https://github.com/osmose-model/osmose/wiki/Model-Overview)
     - [Main assumptions](https://github.com/osmose-model/osmose/wiki/Model-Overview-Main-Assumptions)
     - [Schools](https://github.com/osmose-model/osmose/wiki/Model-Overview-Schools)
-    - [Processes](https://github.com/osmose-model/osmose/wiki/Processes)
     - [Species types](https://github.com/osmose-model/osmose/wiki/Model-Overview-Species-Types)
     - [State variables](https://github.com/osmose-model/osmose/wiki/Model-Overview-State-Variables)
     - [Time step](https://github.com/osmose-model/osmose/wiki/Model-Overview-Time-Step)
     - [Spatial domain](https://github.com/osmose-model/osmose/wiki/Model-Overview-Spatial-Domain)
+    - [Processes](https://github.com/osmose-model/osmose/wiki/Processes)
     - [Modules](https://github.com/osmose-model/osmose/wiki/Modules)
 
 ---
@@ -18,6 +18,7 @@
     - [Getting Started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
     - [Software Components](https://github.com/osmose-model/osmose/wiki/Software-Components)
     - [Inputs and Configuration](https://github.com/osmose-model/osmose/wiki/Inputs-and-Configuration)
+    - [Running Simulations](https://github.com/osmose-model/osmose/wiki/Software-Components-Running-Simulations)
     - [Coupling and Environmental Forcing](https://github.com/osmose-model/osmose/wiki/Coupling-and-Environmental-Forcing)
     - [Initialisation](https://github.com/osmose-model/osmose/wiki/Initialisation)
     - [Outputs and Observation](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation)
