@@ -4,7 +4,7 @@ At each time step, a school experiences several mortality sources. The total mor
 mortality caused by other schools, foraging mortality, starvation mortality, fishing mortality and a range of other natural mortalities (i.e. senescence, diseases and non-explicitly modelled predators). Within each time step , the different mortality sources impact a school $i$ in a random order so as to simulate the simultaneous nature of these processes.
 
 The mortality induced by predation emerges from the energy uptake process previously described (see [Energy Uptake](https://github.com/osmose-model/osmose/wiki/Bioen-Energy-Uptake)) and thus is an explicit stochastic size-dependent process depending on the spatial co-occurrence between predators and prey. The predation mortality experienced by school $i$ is simply the sum of biomass losses due to the ingestion
-by all predator schools $j$ present in the same grid cell $c(i, t)$ at time step $t$ and with adequate minimum and maximum predator-to-prey size ratios ($R_{min}(s(j))$ and $R_{max}(s(j))$):
+by all predator schools $j$ present in the same grid cell $c(i, t)$ at time step $t$ and with adequate minimum and maximum predator-to-prey size ratios ($R_{min}(s(j))$ and $R_{max}(s(j))$ ):
 
 $$
 \dfrac{dB}{dt} = \sum_j \dfrac{\gamma(s(j), s(i)) B(i,t)}{P(j, t)} I(j,t)
