@@ -50,7 +50,7 @@
 
 - [Reference](https://github.com/osmose-model/osmose/wiki/Reference)
     - [Glossary](https://github.com/osmose-model/osmose/wiki/Reference-Glossary)
-	- [Equations](https://github.com/osmose-model/osmose/wiki/Reference-Equation-synthesis)
+	- [Equations](https://github.com/osmose-model/osmose/wiki/Reference-Equation)
     - [Parameters](https://github.com/osmose-model/osmose/wiki/Reference-Parameters)
 
 ---
