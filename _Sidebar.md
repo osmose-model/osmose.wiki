@@ -18,10 +18,10 @@
     - [Getting Started](https://github.com/osmose-model/osmose/wiki/Getting-Started)
     - [Software Components](https://github.com/osmose-model/osmose/wiki/Software-Components)
     - [Inputs and Configuration](https://github.com/osmose-model/osmose/wiki/Inputs-and-Configuration)
+    - [Coupling and Environmental Forcing](https://github.com/osmose-model/osmose/wiki/Coupling-and-Environmental-Forcing)
     - [Initialisation](https://github.com/osmose-model/osmose/wiki/Initialisation)
     - [Outputs and Observation](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation)
     - [Calibration and Validation](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation)
-    - [Coupling and Environmental Forcing](https://github.com/osmose-model/osmose/wiki/Coupling-and-Environmental-Forcing)
 
 ---
 
