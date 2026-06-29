@@ -1,5 +1,3 @@
-[[Back to Model Overview|Model Overview]]
-
 # Software Components
 
 This page introduces the main software components used to work with OSMOSE. OSMOSE should be understood as a modelling platform, not only as the core model simulator. In current stable versions, the core simulator is implemented in Java, while the R package provides the main user interface for installing OSMOSE, preparing inputs, running simulations, reading outputs, analysing results, plotting indicators, and supporting calibration workflows.
@@ -42,7 +40,3 @@ Development workflows are different. They may involve the Java source code, Mave
 Users who are new to OSMOSE should first read [[Model Overview|Model Overview]] to understand the basic modelling concepts, then use this page to understand how the software components fit together.
 
 After this page, users preparing a model configuration should continue with [[Inputs and Configuration|Inputs and Configuration]]. Users who want to run an existing configuration can go directly to [[Running simulations|Software Components Running Simulations]] or [[Run an existing configuration|Tutorials and Workflows Run an Existing Configuration]].
-
-
-
-[[Back to Model Overview|Model Overview]]
