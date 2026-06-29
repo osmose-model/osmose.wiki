@@ -40,7 +40,7 @@ $$
 | predation.predPrey.sizeRatio.min.sp# | Array of :math:`R_{min}` values |
 | simulation.resources.computePercent.legacy | True if use the linear implementation of resource predation. If False, the $\log$ implementation will be used. |
 
-> \[!CAUTION\] To make sure that $L_{max} < L_{min}$, the `predation.predPrey.sizeRatio.max.sp#` and `predation.predPrey.sizeRatio.min.sp#` must verify $R_{min} > R_{max}$.
+> \[!CAUTION\] To make sure that $L_{max} > L_{min}$, the `predation.predPrey.sizeRatio.max.sp#` and `predation.predPrey.sizeRatio.min.sp#` must verify $R_{min} > R_{max}$.
 
 Since resource groups are defined by a range of sizes, and not by a single size, the predator will feed on a given percentage of the resource:
 
