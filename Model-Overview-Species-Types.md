@@ -8,5 +8,5 @@ In Osmose, there are three types of species, which are characterized by their `s
 
 Details are provided below:
 
-- [Focal species](https://github.com/osmose-model/osmose/wiki/Species:-Focal-species)
-- [Resource species](https://github.com/osmose-model/osmose/wiki/Species:-LTL-species)
+- [Focal species](https://github.com/osmose-model/osmose/wiki/Species-Focal-species)
+- [Resource species](https://github.com/osmose-model/osmose/wiki/Species-LTL-species)
