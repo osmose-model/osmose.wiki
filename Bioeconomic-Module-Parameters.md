@@ -115,28 +115,6 @@ $$
 
 The stock elasticity parameter $\chi_i$ determines how strongly harvesting costs decrease when accessible biomass increases.
 
-## Preference parameters
-
-Consumer preferences are represented at two levels.
-
-| Parameter | Role |
-|---|---|
-| $\beta_{i,s}$ | Preference for size class $s$ within species $i$ |
-| $\alpha_i$ | Preference for species $i$ |
-
-The size-class preference parameters satisfy:
-
-$$
-\sum_s \beta_{i,s}=1
-$$
-
-The species preference parameters satisfy:
-
-$$
-\sum_i \alpha_i=1
-$$
-
-These parameters determine how consumers value different sizes and species in the demand component of the module.
 
 ## Elasticity parameters
 
@@ -150,13 +128,6 @@ Elasticity parameters describe how easily consumers can substitute among differe
 
 The elasticity of substitution between species should be lower than the elasticity of substitution between sizes, since sizes are better substitutes than species.
 
-## Utility parameter
-
-| Parameter | Role |
-|---|---|
-| $\gamma$ | Weight of fish consumption in total utility |
-
-When $\eta=1$, $\gamma$ is the total expenditure on fish.
 
 ## Control variables
 
