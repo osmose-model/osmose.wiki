@@ -80,8 +80,8 @@ The following parameters are estimated from data.
 
 | Parameter | Description |
 |---|---|
-| $c_{i,0}$ | Baseline costs of harvesting in the year $t_0$ (usually 2020) |
-| $\tau_i$ | Exponential time trend, positive or negative, on costs of harvesting |
+| $c_{i,0}$ | Baseline costs of harvesting in the year $t_0$ |
+| $\tau_i$ | Time trend on fishing costs (positive or negative) |
 | $\chi_i$ | Stock elasticity. If $>1$ the stock is hypersensitive: fishing costs decline fast with accessible biomass. If $<1$ the stock is hyperstable and fishing costs remain relatively constant with the available biomass |
 | $\beta_{i,s}$ | Consumer preferences for different sizes ($s$) of each species ($i$). $\sum_s \beta_{i,s}=1$ |
 | $\alpha_i$ | Consumer preferences for different species ($i$). $\sum_i \alpha_i=1$ |
