@@ -1,6 +1,6 @@
 ﻿# Orphan wiki pages
 
-Generated: 2026-06-29 10:13:43
+Generated: 2026-06-29 10:27:52
 
 Definition: Markdown wiki pages that exist but are not linked from any other Markdown file.
 
@@ -10,9 +10,9 @@ Self-links are ignored.
 
 ## Summary
 
-- Markdown files scanned: 164
-- Candidate pages checked: 162
-- Orphan pages found: 62
+- Markdown files scanned: 163
+- Candidate pages checked: 161
+- Orphan pages found: 54
 
 ## Orphan pages
 
@@ -53,14 +53,7 @@ Self-links are ignored.
 - [Movement-Gradient-Based-Movements.md](https://github.com/osmose-model/osmose/wiki/Movement-Gradient-Based-Movements)
 - [Movement-Map-distribution.md](https://github.com/osmose-model/osmose/wiki/Movement-Map-distribution)
 - [Movement-Random-Distribution.md](https://github.com/osmose-model/osmose/wiki/Movement-Random-Distribution)
-- [Outputs-and-Observation-Aggregation.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Aggregation)
-- [Outputs-and-Observation-Ecosystem-Indicators.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Ecosystem-Indicators)
-- [Outputs-and-Observation-Optional-Outputs.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Optional-Outputs)
-- [Outputs-and-Observation-Population-Indicators.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Population-Indicators)
-- [Outputs-and-Observation-School-Level-Outputs.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-School-Level-Outputs)
 - [Outputs-and-Observation-Selectivity.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Selectivity)
-- [Outputs-and-Observation-Standard-Outputs.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Standard-Outputs)
-- [Outputs-and-Observation-Survey-Filtering.md](https://github.com/osmose-model/osmose/wiki/Outputs-and-Observation-Survey-Filtering)
 - [Processes-Detritus.md](https://github.com/osmose-model/osmose/wiki/Processes-Detritus)
 - [Processes-Fishing.md](https://github.com/osmose-model/osmose/wiki/Processes-Fishing)
 - [Processes-Maturation.md](https://github.com/osmose-model/osmose/wiki/Processes-Maturation)
@@ -69,7 +62,6 @@ Self-links are ignored.
 - [Reference-Algorithms.md](https://github.com/osmose-model/osmose/wiki/Reference-Algorithms)
 - [Reference-Units.md](https://github.com/osmose-model/osmose/wiki/Reference-Units)
 - [Release-Notes-OSMOSE-4.4.2.md](https://github.com/osmose-model/osmose/wiki/Release-Notes-OSMOSE-4.4.2)
-- [Species.md](https://github.com/osmose-model/osmose/wiki/Species)
 - [Species-Focal-species.md](https://github.com/osmose-model/osmose/wiki/Species-Focal-species)
 - [Species-LTL-species.md](https://github.com/osmose-model/osmose/wiki/Species-LTL-species)
 - [Tutorials-and-Workflows-Add-a-Species.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Add-a-Species)
