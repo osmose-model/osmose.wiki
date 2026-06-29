@@ -1,169 +1,57 @@
-The OSMOSE wiki is a shared space and everyone is welcome to help improve it. You do not need to be *the* expert on a topic to make a useful contribution. If you spot something unclear, incomplete, outdated or missing, please feel free to improve it. Small edits are just as valuable as large ones.
 
-The wiki is meant to grow collaboratively over time and contributors should not hesitate to add, revise or reorganise content when it helps make the documentation better.
+# Development and Contribution
 
-## Easy ways to help
+This page gathers information for people who want to contribute to OSMOSE. Contributions can take different forms, from improving the wiki and examples to developing code, testing new features, documenting implementation details, or helping maintain workflows.
 
-There are several good ways to contribute to the wiki:
+For most contributors, the recommended first contribution is to improve the documentation. The wiki is the easiest entry point because it does not require compiling the Java core simulator, modifying the R package, or understanding the full internal code structure. Improving explanations, fixing links, adding examples, clarifying configuration options, and documenting common workflows are all valuable contributions.
 
-- **Expand an existing page.** If a page is incomplete or unclear, you can open it and click **Edit** to add explanations, examples, clarifications, references or missing details.
-- **Fix or improve wording.** If something is hard to follow, feel free to rephrase it to make it clearer and easier to read.
-- **Leave a note for others.** If you are not comfortable editing the text directly, you can leave an HTML comment in the source as a lightweight editorial note, for example: `<!-- This section may need an example -->`
-- **Create a new page.** If a topic deserves its own page, you can create it from the wiki by clicking **New Page**, then adding a title and content.
-- **Create links to missing topics.** Even if you do not want to write the full page yet, adding a link to a page that should exist is already a useful contribution. In GitHub wikis, you can do this with `[[Page-name]]` or with `[[display text|Page-name]]` if you want the link text to read differently. This is a simple way to highlight missing documentation and encourage someone to develop that page later.
-- **Add helpful callouts.** Notes, tips, warnings and similar callouts are also a useful way to improve pages by highlighting key information for readers.
+Development tasks that involve the Java source code, the R package, Maven, testing, or internal implementation details are documented separately in the pages listed below.
 
+## Pages in this topic
 
-> [!IMPORTANT]
-> The wiki is now the main source of OSMOSE documentation, so keeping pages clear, accurate and connected is an important contribution to the model.
+* [[Wiki editing|Development and Contribution Wiki Editing]]  
+  Explains how to edit the OSMOSE wiki, create or update pages, format links, follow naming conventions, and improve documentation.
 
-> [!NOTE]
-> The wiki does not need to be complete from the start. Pages can begin as short notes and improve progressively as more contributors add details, examples and clarifications. 
+* [[Documentation standards|Development and Contribution Documentation Standards]]  
+  Describes conventions for writing and organising documentation, including page structure, terminology, links, examples, and consistency across the wiki.
 
-> [!TIP]
-> You do not need to write a lot to help. Adding one clarification, one example or one missing link is already a valuable contribution.
+* [[GitHub workflow|Development and Contribution GitHub Workflow]]  
+  Describes the basic GitHub workflow for contributing to OSMOSE repositories, including branches, commits, pull requests, and reviews.
 
-> [!WARNING]
-> Before making major changes to a page, make sure you are not accidentally removing information that may still be useful to others.
+* [[Development installation|Development and Contribution Development Installation]]  
+  Explains how to set up a development environment when working with development versions of OSMOSE. This may include Java source code, Maven, and other tools not needed for regular users.
 
-> [!CAUTION]
-> Avoid creating duplicate pages on the same topic, as this can make the documentation harder to navigate and maintain.
+* [[Implementation details|Development and Contribution Implementation Details]]  
+  Links to technical pages that describe how OSMOSE processes and modules are implemented in the code.
 
+* [[Coding conventions|Development and Contribution Coding Conventions]]  
+  Describes code style and conventions used when contributing to the OSMOSE codebase.
 
-## If you do not want to edit directly
+* [[Testing|Development and Contribution Testing]]  
+  Describes testing practices used to check that changes behave as expected and do not break existing functionality.
 
-That is completely fine. A simple way to leave a remark, question or suggested correction is to add an HTML comment in the page source, for example:
+## Recommended first contribution
 
-```html
-<!-- This section may need an example for species parameterisation -->
-```
+A good first contribution is to improve or expand a wiki page. This can include:
 
-This is a practical way to leave editorial notes for other contributors without changing the visible content of the page.
+* fixing outdated links;
+* clarifying confusing explanations;
+* adding examples;
+* documenting a workflow;
+* improving page navigation;
+* adding links between conceptual, configuration, and implementation pages.
 
-## A few simple suggestions
+Start with [[Wiki editing|Development and Contribution Wiki Editing]] and [[Documentation standards|Development and Contribution Documentation Standards]].
 
-Try to keep contributions practical and easy to follow. When possible:
+## Development contributions
 
-- prefer clear headings and short sections;
-- add examples when they help;
-- include references when documenting technical concepts, assumptions or methods;
-- link related pages together;
-- update outdated content instead of duplicating it;
-- keep the tone constructive and welcoming.
+Code-level contributions usually require a development setup. Regular users can install OSMOSE through the R package and use the stable Java `.jar` files distributed with it. Compiling the Java code is mainly needed when working with development versions or contributing to the core simulator.
 
-Perfection is not required. A page can start small and improve over time.
+For code-related work, start with [[Development installation|Development and Contribution Development Installation]], then continue with [[GitHub workflow|Development and Contribution GitHub Workflow]], [[Coding conventions|Development and Contribution Coding Conventions]], and [[Testing|Development and Contribution Testing]].
 
-## Quick GitHub wiki syntax guide
+## Implementation documentation
 
-The OSMOSE wiki uses Markdown, so most edits only need a few simple conventions.
+Implementation pages are intended for advanced users and developers who need to understand how OSMOSE processes are represented in the code. These pages should remain grouped under [[Implementation details|Development and Contribution Implementation Details]], but they can also be linked from the corresponding conceptual pages.
 
-### Headings
+For example, a process page such as [[Growth|Processes Growth]] can link to a detailed implementation page explaining how growth is implemented internally.
 
-```md
-# Main title
-## Section
-### Subsection
-```
-
-### Emphasis
-
-```md
-**bold**
-*italic*
-`code`
-```
-
-### Lists
-
-```md
-- item
-- item
-
-1. first
-2. second
-```
-
-### Links
-
-```md
-[Page title](full-url)
-```
-
-### Internal wiki links
-
-GitHub wikis support the wiki-style syntax:
-
-```md
-[[Installation]]
-[[display text|Page-name]]
-[[Life cycle|Life-cycle]]
-[[How to contribute|Development-and-Contribution]]
-```
-This is especially useful when you want to create a link to a page that does not exist yet, since it helps signal that the topic should eventually be documented.
-
-You can also link to another wiki page with standard Markdown:
-
-```md
-[Installation](Installation)
-[Life cycle](Life-cycle)
-```
-
-### Comments in page source
-
-```md
-<!-- Add an example here -->
-```
-
-### Callout boxes
-
-GitHub wikis also support special callout boxes that are useful for notes, tips, important remarks, warnings and cautions:
-
-```md
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
-
-> [!TIP]
-> Helpful advice for doing things better or more easily.
-
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
-
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
-```
-
-These are a nice way to improve a page without rewriting large sections of text.
-
-### Code blocks
-
-````md
-```r
-plot(x, y)
-```
-````
-
-### Tables
-
-```md
-| Column A | Column B |
-|----------|----------|
-| Text     | Text     |
-```
-
-### Collapsed details
-
-```md
-<details>
-<summary>Click to expand</summary>
-
-Extra details here.
-
-</details>
-```
-
-## In short
-
-If you see something that can be improved, please improve it. If you are unsure, leave a note. If something is missing, create it. The wiki is a collaborative effort and contributions of all sizes are useful.
