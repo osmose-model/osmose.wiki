@@ -1,6 +1,6 @@
-﻿# Orphan wiki pages
+# Orphan wiki pages
 
-Generated: 2026-06-29 10:27:52
+Generated: 2026-06-29 11:09:21
 
 Definition: Markdown wiki pages that exist but are not linked from any other Markdown file.
 
@@ -62,6 +62,7 @@ Self-links are ignored.
 - [Reference-Algorithms.md](https://github.com/osmose-model/osmose/wiki/Reference-Algorithms)
 - [Reference-Units.md](https://github.com/osmose-model/osmose/wiki/Reference-Units)
 - [Release-Notes-OSMOSE-4.4.2.md](https://github.com/osmose-model/osmose/wiki/Release-Notes-OSMOSE-4.4.2)
+- [Reference-Equation-synthesis](https://github.com/osmose-model/osmose/wiki/Reference-Equation-synthesis)
 - [Species-Focal-species.md](https://github.com/osmose-model/osmose/wiki/Species-Focal-species)
 - [Species-LTL-species.md](https://github.com/osmose-model/osmose/wiki/Species-LTL-species)
 - [Tutorials-and-Workflows-Add-a-Species.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Add-a-Species)
