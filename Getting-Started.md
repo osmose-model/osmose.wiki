@@ -27,7 +27,7 @@ The Getting Started page provides guidance on:
 * [[Install OSMOSE R Package|Getting Started Installing OSMOSE R Package]]
   Explains how to install the OSMOSE R package, including the recommended use of `pak`, `remotes` or `devtools`, and links to the pkgdown documentation.
 
-* [[Running OSMOSE|Getting Started Running OSMOSE]]
+* [[Running OSMOSE|Getting Started Running a First Simulation]]
   Explains how to run OSMOSE with an existing configuration.
 
 * [[Using OSMOSE on HPC Systems|Getting Started HPC Overview]]
@@ -36,6 +36,9 @@ The Getting Started page provides guidance on:
 * [[Installing OSMOSE on Datarmor|Getting Started Running OSMOSE on Datarmor]] Datarmor is the [IFREMER](https://www.ifremer.fr/fr/infrastructures-de-recherche/le-centre-datarmor) high-performance computing system. Provides specific instructions for installing and running OSMOSE on Datarmor.
 
 * [[OSMOSE Inputs|Inputs and Configurations-and-Configuration]]
+  Describes the main OSMOSE input files, including configuration files, spatial maps, LTL forcings, accessibility and catchability matrices, and time series.
+
+* [[Updating an OSMOSE configuration|Getting Started Updating a Configuration]]
   Describes the main OSMOSE input files, including configuration files, spatial maps, LTL forcings, accessibility and catchability matrices, and time series.
 
 * [[Release Notes]]
