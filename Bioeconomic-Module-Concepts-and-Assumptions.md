@@ -74,10 +74,11 @@ Consumers have preferences for certain species but also for size classes of fish
 
 The more elastic demand is, the easier it is to substitute. The same holds for different size classes of fish, where demand is likely to be even more elastic. In other words, consumers may not pay an extremely higher price for one large fish than for the same weight of small fish.
 
-The module therefore represents two levels of preference and substitution:
+The module therefore represents two levels of preference and three substitution:
 
 * preferences and substitution among size classes within a species;
 * preferences and substitution among different species.
+* substitution between fish product and another food commodity
 
 ## Consumer preferences
 
@@ -94,6 +95,8 @@ The module assumes that consumers can substitute between different products.
 Substitution among size classes describes how easily consumers replace one size class of a species with another size class of the same species. Higher values of the size-class substitution elasticity indicate easier substitutability.
 
 Substitution among species describes how easily consumers replace one species with another species. This elasticity should usually be lower than the elasticity of substitution between sizes, because sizes are expected to be better substitutes than species.
+
+Substitution among food products describes how easily a consumers can replace fish by another commodity when the preferred fish product is not available. This elasticity should usually be lower than the elasticity of substitution between species and therefore, also lower than the elasticity of substitution between size-classes. 
 
 If a species has only one size class, the consumer cannot substitute between size classes but can still substitute between species.
 
