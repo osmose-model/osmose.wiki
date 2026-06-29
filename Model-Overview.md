@@ -1,5 +1,3 @@
-[[Back to Getting Started|Getting Started]]
-
 # Model Overview
 
 This page introduces the main concepts behind OSMOSE. It is intended for users who want to understand how the model represents marine ecosystems before working with configuration files, inputs, outputs, or calibration.
@@ -36,5 +34,9 @@ The pages below introduce these concepts in more detail.
 * [[State variables|Model Overview State Variables]]  
   Summarises the main variables used to describe the state of schools, populations, and the ecosystem during a simulation.
 
-[[Back to Getting Started|Getting Started]]
+* [[Processes|Processes]]  
+  Introduces the main processes applied during a simulation, including movement, mortality, predation, starvation, fishing, growth, maturation, reproduction, and detritus.
+
+* [[Modules|Modules]]  
+  Describes optional or specialised OSMOSE modules, including the bioenergetic, ecogenetic, bioeconomic, fisheries, stable isotopes, and observation modules.
 
