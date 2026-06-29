@@ -1,6 +1,6 @@
 ﻿# Orphan wiki pages
 
-Generated: 2026-06-11 23:00:39
+Generated: 2026-06-29 09:34:12
 
 Definition: Markdown wiki pages that exist but are not linked from any other Markdown file.
 
@@ -10,16 +10,15 @@ Self-links are ignored.
 
 ## Summary
 
-- Markdown files scanned: 162
-- Candidate pages checked: 160
-- Orphan pages found: 79
+- Markdown files scanned: 164
+- Candidate pages checked: 162
+- Orphan pages found: 76
 
 ## Orphan pages
 
+- [Allocating-Java-memory-for-OSMOSE-experiments.md](https://github.com/osmose-model/osmose/wiki/Allocating-Java-memory-for-OSMOSE-experiments)
 - [Bioenergetic-Module-Maintenance.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-Maintenance)
-- [Bioenergetic-Module-Maturation.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-Maturation)
 - [Bioenergetic-Module-Mortality.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-Mortality)
-- [Bioenergetic-Module-Reproduction.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-Reproduction)
 - [Bioenergetic-module-Simplified-equations.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module-Simplified-equations)
 - [Calibration-and-Validation-Data-Requirements.md](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation-Data-Requirements)
 - [Calibration-and-Validation-Diagnostics.md](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation-Diagnostics)
@@ -54,7 +53,6 @@ Self-links are ignored.
 - [Mortality-Additional-mortality.md](https://github.com/osmose-model/osmose/wiki/Mortality-Additional-mortality)
 - [Mortality-Additional-mortality-Adult-mortality.md](https://github.com/osmose-model/osmose/wiki/Mortality-Additional-mortality-Adult-mortality)
 - [Mortality-Additional-mortality-Larva-mortality.md](https://github.com/osmose-model/osmose/wiki/Mortality-Additional-mortality-Larva-mortality)
-- [Mortality-Fishing-By-species-mortality.md](https://github.com/osmose-model/osmose/wiki/Mortality-Fishing-By-species-mortality)
 - [Mortality-Fishing-Fisheries.md](https://github.com/osmose-model/osmose/wiki/Mortality-Fishing-Fisheries)
 - [Mortality-Post‐reproduction-mortality.md](https://github.com/osmose-model/osmose/wiki/Mortality-Post%E2%80%90reproduction-mortality)
 - [Movement-Gradient-Based-Movements.md](https://github.com/osmose-model/osmose/wiki/Movement-Gradient-Based-Movements)
@@ -91,7 +89,6 @@ Self-links are ignored.
 - [Tutorials-and-Workflows-Add-Fishing.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Add-Fishing)
 - [Tutorials-and-Workflows-Add-Resource-Forcing.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Add-Resource-Forcing)
 - [Tutorials-and-Workflows-Analyse-Outputs.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Analyse-Outputs)
-- [Tutorials-and-Workflows-Build-a-New-Configuration.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Build-a-New-Configuration)
 - [Tutorials-and-Workflows-Calibrate-a-Model.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Calibrate-a-Model)
 - [Tutorials-and-Workflows-Run-an-Existing-Configuration.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Run-an-Existing-Configuration)
 - [Tutorials-and-Workflows-Run-Scenarios.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Run-Scenarios)
