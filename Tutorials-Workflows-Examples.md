@@ -32,6 +32,13 @@ Some extended tutorials and examples are also available in the [OSMOSE guideline
 * [[Analyse outputs|Tutorials and Workflows Analyse Outputs]]  
   Explains how to read, summarise, plot, and interpret OSMOSE outputs.
 
+## Practical tips
+
+These pages provide short guidance on specific technical aspects of running OSMOSE.
+
+* [[Allocating Java memory for OSMOSE experiments|Allocating Java memory for OSMOSE experiments]]  
+  Explains how to adjust Java memory settings when running OSMOSE experiments, especially for large simulations, calibration runs, or memory-intensive configurations.
+
 ## How to use this page
 
 New users should start with [[Run an existing configuration|Tutorials and Workflows Run an Existing Configuration]] before trying to build or modify a configuration.
