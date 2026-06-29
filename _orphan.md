@@ -1,6 +1,6 @@
 ﻿# Orphan wiki pages
 
-Generated: 2026-06-29 09:34:12
+Generated: 2026-06-29 10:13:43
 
 Definition: Markdown wiki pages that exist but are not linked from any other Markdown file.
 
@@ -12,13 +12,11 @@ Self-links are ignored.
 
 - Markdown files scanned: 164
 - Candidate pages checked: 162
-- Orphan pages found: 76
+- Orphan pages found: 62
 
 ## Orphan pages
 
 - [Allocating-Java-memory-for-OSMOSE-experiments.md](https://github.com/osmose-model/osmose/wiki/Allocating-Java-memory-for-OSMOSE-experiments)
-- [Bioenergetic-Module-Maintenance.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-Maintenance)
-- [Bioenergetic-Module-Mortality.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-Module-Mortality)
 - [Bioenergetic-module-Simplified-equations.md](https://github.com/osmose-model/osmose/wiki/Bioenergetic-module-Simplified-equations)
 - [Calibration-and-Validation-Data-Requirements.md](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation-Data-Requirements)
 - [Calibration-and-Validation-Diagnostics.md](https://github.com/osmose-model/osmose/wiki/Calibration-and-Validation-Diagnostics)
@@ -39,9 +37,6 @@ Self-links are ignored.
 - [Development-and-Contribution-Implementation-Details.md](https://github.com/osmose-model/osmose/wiki/Development-and-Contribution-Implementation-Details)
 - [Development-and-Contribution-Testing.md](https://github.com/osmose-model/osmose/wiki/Development-and-Contribution-Testing)
 - [Development-and-Contribution-Wiki-Editing.md](https://github.com/osmose-model/osmose/wiki/Development-and-Contribution-Wiki-Editing)
-- [Ecogenetic-Module-Genetic-Inheritance.md](https://github.com/osmose-model/osmose/wiki/Ecogenetic-Module-Genetic-Inheritance)
-- [Ecogenetic-Module-Genetic-Structure.md](https://github.com/osmose-model/osmose/wiki/Ecogenetic-Module-Genetic-Structure)
-- [Ecogenetic-Module-Trait-Determinism.md](https://github.com/osmose-model/osmose/wiki/Ecogenetic-Module-Trait-Determinism)
 - [Getting-Started-Running-a-First-Simulation.md](https://github.com/osmose-model/osmose/wiki/Getting-Started-Running-a-First-Simulation)
 - [Getting-Started-Updating-a-Configuration.md](https://github.com/osmose-model/osmose/wiki/Getting-Started-Updating-a-Configuration)
 - [Initialisation-Egg-Seeding.md](https://github.com/osmose-model/osmose/wiki/Initialisation-Egg-Seeding)
@@ -73,15 +68,7 @@ Self-links are ignored.
 - [Processes-Starvation.md](https://github.com/osmose-model/osmose/wiki/Processes-Starvation)
 - [Reference-Algorithms.md](https://github.com/osmose-model/osmose/wiki/Reference-Algorithms)
 - [Reference-Units.md](https://github.com/osmose-model/osmose/wiki/Reference-Units)
-- [Release-Notes-OSMOSE-4.4.1.md](https://github.com/osmose-model/osmose/wiki/Release-Notes-OSMOSE-4.4.1)
 - [Release-Notes-OSMOSE-4.4.2.md](https://github.com/osmose-model/osmose/wiki/Release-Notes-OSMOSE-4.4.2)
-- [Software-Components-Analysing-and-Plotting-Results.md](https://github.com/osmose-model/osmose/wiki/Software-Components-Analysing-and-Plotting-Results)
-- [Software-Components-Core-Simulator.md](https://github.com/osmose-model/osmose/wiki/Software-Components-Core-Simulator)
-- [Software-Components-Input-Pre-Processing.md](https://github.com/osmose-model/osmose/wiki/Software-Components-Input-Pre-Processing)
-- [Software-Components-Overview.md](https://github.com/osmose-model/osmose/wiki/Software-Components-Overview)
-- [Software-Components-Reading-Outputs.md](https://github.com/osmose-model/osmose/wiki/Software-Components-Reading-Outputs)
-- [Software-Components-R-Package.md](https://github.com/osmose-model/osmose/wiki/Software-Components-R-Package)
-- [Software-Components-Running-Simulations.md](https://github.com/osmose-model/osmose/wiki/Software-Components-Running-Simulations)
 - [Species.md](https://github.com/osmose-model/osmose/wiki/Species)
 - [Species-Focal-species.md](https://github.com/osmose-model/osmose/wiki/Species-Focal-species)
 - [Species-LTL-species.md](https://github.com/osmose-model/osmose/wiki/Species-LTL-species)
@@ -90,5 +77,4 @@ Self-links are ignored.
 - [Tutorials-and-Workflows-Add-Resource-Forcing.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Add-Resource-Forcing)
 - [Tutorials-and-Workflows-Analyse-Outputs.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Analyse-Outputs)
 - [Tutorials-and-Workflows-Calibrate-a-Model.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Calibrate-a-Model)
-- [Tutorials-and-Workflows-Run-an-Existing-Configuration.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Run-an-Existing-Configuration)
 - [Tutorials-and-Workflows-Run-Scenarios.md](https://github.com/osmose-model/osmose/wiki/Tutorials-and-Workflows-Run-Scenarios)
