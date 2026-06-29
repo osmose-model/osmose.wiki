@@ -18,9 +18,6 @@ It is intended as the main entry point for users who want to use OSMOSE in pract
 * [[Initialisation|Initialisation]]  
   Explains how populations, schools, eggs, and restart files can be used to initialise an OSMOSE simulation.
 
-* [[Modules|Modules]]  
-  Describes optional or specialised OSMOSE modules, including the bioenergetic, ecogenetic, bioeconomic, fisheries, stable isotopes, and observation modules.
-
 * [[Outputs and Observation|Outputs and Observation]]  
   Describes the outputs produced by OSMOSE and the tools used to transform simulated ecosystem states into quantities that can be analysed or compared with data.
 
