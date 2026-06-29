@@ -1,7 +1,7 @@
 # Model Overview Main Assumptions
 
-OSMOSE is a spatial multispecies size-structured model based on opportunistic predation between a predator and its prey. This individual-based model represents the whole life cycle of several species from eggs and larvae up to juveniles and adults. This model focuses primarily on fish, but also includes elasmobranchs, cephalopods, and crustaceans. 
-The model core element is called a “school” and represents a group of identical fish, i.e., individual fish sharing identical values for their state variable (e.g. size, age, trophic level, location, species, weight). 
+OSMOSE is a spatial multispecies size-structured model based on opportunistic predation between a predator and its prey. This individual-based model represents the whole life cycle of several [[species|Species]] from eggs and larvae up to juveniles and adults. This model focuses primarily on fish, but also includes elasmobranchs, cephalopods, and crustaceans. 
+The model core element is called a “[[school|School]]” and represents a group of identical fish, i.e., individual fish sharing identical values for their state variables: primarily size, age, trophic level, location, species, weight but also gonadic weight, maturity state and genome structure when required. 
 
 During each time step, each school undergoes different processes: movement, interactions with the environment and other schools, growth and reproduction. 
 
